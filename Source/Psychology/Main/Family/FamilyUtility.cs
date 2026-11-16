@@ -14,11 +14,12 @@ namespace Psychology;
 ///     (Romantic, Compassionate, Pure and Nostalgic raise it; Independent, Adventurous and Ambitious lower it);
 ///   - Matriarch/Patriarch: squeezed into 0.8-1; Child-free: squeezed into 0-0.15.
 /// With Biotech, each pawn has their own pregnancy approach, the same towards anyone (PersonalApproach: avoid, normal or
-/// try for a baby, from the family drive), and each pairing gets the more careful of the two (PairApproach). It's set
-/// the first time anything reads a pairing's approach (OnApproachRead, from a Harmony postfix), so it also covers
-/// hookups and other mods' pairings, and is brought up to date every 12 hours (UpdatePregnancyApproaches, from
-/// PsychologyGameComponent) unless the player has changed it since. Child-free pawns always avoid pregnancy, whatever
-/// the player or the setting says.
+/// try for a baby, from the family drive), which their ideology may change for a given partner (IdeoApproach, a hook
+/// for a precept to come), and each pairing gets the more careful of the two (PairApproach). It's set the first time
+/// anything reads a pairing's approach (OnApproachRead, from a Harmony postfix), so it also covers hookups and other
+/// mods' pairings, and is brought up to date every 12 hours (UpdatePregnancyApproaches, from PsychologyGameComponent)
+/// and right before each pregnancy roll (the PregnancyChanceForPartners prefix), unless the player has changed it
+/// since. Child-free pawns always avoid pregnancy, whatever the player or the setting says.
 /// </summary>
 public static class FamilyUtility
 {
@@ -121,12 +122,33 @@ public static class FamilyUtility
     return drive < AvoidBelow ? PregnancyApproach.AvoidPregnancy : drive >= TryForBabyFrom ? PregnancyApproach.TryForBaby : PregnancyApproach.Normal;
   }
 
+  // The approach a pawn wants with this partner: their own (PersonalApproach), then what their ideology makes of it
+  // with this partner (IdeoApproach). Child-free pawns always avoid, whatever their ideology says.
+  public static PregnancyApproach ApproachWith(Pawn pawn, Pawn partner)
+  {
+    PregnancyApproach personal = PersonalApproach(pawn);
+    return IsChildFree(pawn) ? personal : IdeoApproach(pawn, partner, personal);
+  }
+
+  // Hook for an ideological precept on having children (to come: e.g. only with a spouse). Takes the pawn's own
+  // approach and returns what their ideology asks for with this partner. Every approach Psychology sets goes through
+  // here (PairApproach, used by the first read, the 12-hourly pass and the refresh before each pregnancy roll). No
+  // precept yet, so it's unchanged.
+  public static PregnancyApproach IdeoApproach(Pawn pawn, Pawn partner, PregnancyApproach personal)
+  {
+    if (!ModsConfig.IdeologyActive || pawn.Ideo == null)
+    {
+      return personal;
+    }
+    return personal;
+  }
+
   // A pair's approach: the more careful of their two (avoid, then normal, then trying), so someone who avoids
   // pregnancy avoids it with everyone, and a pair only tries for a baby if both want to.
   public static PregnancyApproach PairApproach(Pawn a, Pawn b)
   {
-    PregnancyApproach approachA = PersonalApproach(a);
-    PregnancyApproach approachB = PersonalApproach(b);
+    PregnancyApproach approachA = ApproachWith(a, b);
+    PregnancyApproach approachB = ApproachWith(b, a);
     return Carefulness(approachA) <= Carefulness(approachB) ? approachA : approachB;
   }
 
@@ -210,8 +232,27 @@ public static class FamilyUtility
     if (desired != current)
     {
       a.relations.SetPregnancyApproach(b, desired);
-      PsychologyDebug.Log($"Pregnancy approach of {a} and {b}: {current} -> {desired} ({a.LabelShort} wants {PersonalApproach(a)}, drive {ApproachDrive(a):0.00} with {ChildCount(a, youngOnly: true)} young child(ren); {b.LabelShort} wants {PersonalApproach(b)}, drive {ApproachDrive(b):0.00} with {ChildCount(b, youngOnly: true)} young child(ren))");
+      PsychologyDebug.Log($"Pregnancy approach of {a} and {b}: {current} -> {desired} ({a.LabelShort} wants {ApproachWith(a, b)}, drive {ApproachDrive(a):0.00} with {ChildCount(a, youngOnly: true)} young child(ren); {b.LabelShort} wants {ApproachWith(b, a)}, drive {ApproachDrive(b):0.00} with {ChildCount(b, youngOnly: true)} young child(ren))");
     }
+  }
+
+  // Debug log at each pregnancy roll (the PregnancyChanceForPartners prefix, after the refresh): the approach the roll
+  // uses (the woman's for the man, as vanilla reads it), whose choice it is, and what each pawn wants with the other.
+  public static void LogRollApproach(Pawn woman, Pawn man)
+  {
+    if (!PsychologyDebug.Enabled)
+    {
+      return;
+    }
+    PregnancyApproach current = woman.relations.GetPregnancyApproachForPartner(man);
+    if (!PsycheHelper.PsychologyEnabled(woman) || !PsycheHelper.PsychologyEnabled(man))
+    {
+      PsychologyDebug.Log($"Pregnancy roll for {woman} and {man}: {current} (no psyche, left to vanilla)");
+      return;
+    }
+    bool chosen = PsycheHelper.Comp(woman).Sexuality.pregnancyApproachChoices.TryGetValue(man, out PregnancyApproach lastChoice);
+    string source = !chosen ? "not chosen by them" : lastChoice == current ? "their choice" : $"player's choice (they chose {lastChoice})";
+    PsychologyDebug.Log($"Pregnancy roll for {woman} and {man}: {current}, {source} ({woman.LabelShort} wants {ApproachWith(woman, man)}, drive {ApproachDrive(woman):0.00} with {ChildCount(woman, youngOnly: true)} young child(ren); {man.LabelShort} wants {ApproachWith(man, woman)}, drive {ApproachDrive(man):0.00} with {ChildCount(man, youngOnly: true)} young child(ren))");
   }
 
   // Love partners plus everyone the pawn already has an approach for.
@@ -251,7 +292,9 @@ public static class FamilyUtility
         AcceptanceReport canHave = PregnancyUtility.CanEverProduceChild(pawn, partner);
         string partnerTag = LovePartnerRelationUtility.LovePartnerRelationExists(pawn, partner) ? " (partner)" : "";
         string cant = canHave.Accepted ? "" : $" (can't have children: {canHave.Reason})";
-        lines.Add($"    with {partner.LabelShort}{partnerTag}: {current}, {source}; they'd pick {PairApproach(pawn, partner)}{cant}");
+        PregnancyApproach withPartner = ApproachWith(pawn, partner);
+        string ideo = withPartner == PersonalApproach(pawn) ? "" : $" ({pawn.LabelShort}'s ideology: {withPartner})";
+        lines.Add($"    with {partner.LabelShort}{partnerTag}: {current}, {source}; they'd pick {PairApproach(pawn, partner)}{ideo}{cant}");
       }
     }
     return string.Join(System.Environment.NewLine, lines);

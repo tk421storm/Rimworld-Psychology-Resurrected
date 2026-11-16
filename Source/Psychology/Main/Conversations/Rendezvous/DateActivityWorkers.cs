@@ -47,7 +47,7 @@ namespace Psychology
                 games.Remove(game);
                 Job job = game.Worker.TryGiveJob(leader);
                 Thing building = job?.targetA.Thing;
-                if (building != null && partner.CanReserve(building, game.jobDef.joyMaxParticipants) && tryGivePlayJob((JoyGiver_InteractBuilding)game.Worker, partner, building) != null
+                if (building != null && HasRoomForBoth(building, game.jobDef.joyMaxParticipants, leader, partner) && tryGivePlayJob((JoyGiver_InteractBuilding)game.Worker, partner, building) != null
                     && (!(game.Worker is JoyGiver_WatchBuilding) || TryFindSpotNear(job.targetB.Cell, building.Map, WatchCells(building), c => CanWatchFrom(partner, c, game.desireSit), out _)))
                 {
                     activity.joyGiver = game;
@@ -68,7 +68,9 @@ namespace Psychology
             // Both jobs are made when each pawn asks, not in TryStart: the job reserves its seat or watch cell only
             // when started, so a job made earlier and started after the other pawn's can pick the same cell.
             Thing building = activity.target.Thing;
-            Job job = building != null && building.Spawned ? tryGivePlayJob((JoyGiver_InteractBuilding)activity.joyGiver.Worker, pawn, building) : null;
+            // Someone else may have taken the last place since the game was picked (a pawn on their own recreation):
+            // no job then, which ends the activity so the two pick another, instead of a failed reservation.
+            Job job = building != null && building.Spawned && pawn.CanReserve(building, activity.joyGiver.jobDef.joyMaxParticipants) ? tryGivePlayJob((JoyGiver_InteractBuilding)activity.joyGiver.Worker, pawn, building) : null;
             // Games watched from a spot (horseshoes, hoopstone, TV...) can put the two on opposite sides: keep them close.
             bool desireSit = activity.joyGiver.desireSit;
             if (job != null && activity.joyGiver.Worker is JoyGiver_WatchBuilding
@@ -78,6 +80,25 @@ namespace Psychology
                 job.targetC = desireSit ? cell.GetEdifice(building.Map) : null;
             }
             return job;
+        }
+
+        private static readonly HashSet<Pawn> tmpReservers = new HashSet<Pawn>();
+
+        // Whether the game has a free place for each of the two (billiards takes 2: one other player leaves room for one
+        // of them only). Vanilla's check (CanReserve) only asks whether there's a place for one pawn.
+        private static bool HasRoomForBoth(Thing building, int maxPawns, Pawn leader, Pawn partner)
+        {
+            if (!leader.CanReserve(building, maxPawns) || !partner.CanReserve(building, maxPawns))
+            {
+                return false;
+            }
+            tmpReservers.Clear();
+            building.Map.reservationManager.ReserversOf(building, tmpReservers);
+            tmpReservers.Remove(leader);
+            tmpReservers.Remove(partner);
+            int others = tmpReservers.Count;
+            tmpReservers.Clear();
+            return others + 2 <= maxPawns;
         }
 
         private static IEnumerable<IntVec3> WatchCells(Thing building)
