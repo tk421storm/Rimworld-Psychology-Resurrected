@@ -231,6 +231,9 @@
 		<durationDays>180</durationDays>
 		<stackLimit>300</stackLimit>
 		<stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+		<requiredTraits>
+			<li>Codependent</li>
+		</requiredTraits>
 		<stages>
 			<li>
 				<label>divorced me</label>
@@ -243,6 +246,9 @@
 		<defName>DivorcedMeCodependentMood</defName>
 		<durationDays>60</durationDays>
 		<stackLimit>2</stackLimit>
+		<requiredTraits>
+			<li>Codependent</li>
+		</requiredTraits>
 		<stages>
 			<li>
 				<label>divorced by {0}</label>
@@ -259,6 +265,9 @@
 		<stackLimit>300</stackLimit>
 		<stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
 		<stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+		<requiredTraits>
+			<li>Codependent</li>
+		</requiredTraits>
 		<stages>
 			<li>
 				<label>rejected my proposal</label>
@@ -272,6 +281,9 @@
 		<durationDays>50</durationDays>
 		<stackLimit>5</stackLimit>
 		<stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+		<requiredTraits>
+			<li>Codependent</li>
+		</requiredTraits>
 		<stages>
 			<li>
 				<label>my proposal was rejected by {0}</label>

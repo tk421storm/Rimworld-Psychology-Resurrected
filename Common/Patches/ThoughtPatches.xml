@@ -408,6 +408,17 @@
 		</value>
 	</Operation>
 
+	<!-- CheatedOnMeMood: vanilla only reaches it through CheatedOnMe (thoughtToMake), so nullifying CheatedOnMe used to cover
+	     it, but Psychology's GainCheatedOnMe gives the mood thought directly. Codependent pawns get CheatedOnMeCodependentMood
+	     instead. -->
+	<Operation Class="Psychology.PatchOperationAddOrCreate">
+		<xpath>Defs/ThoughtDef[defName="CheatedOnMeMood"]/nullifyingTraits</xpath>
+		<value>
+			<li>Polygamous</li>
+			<li>Codependent</li>
+		</value>
+	</Operation>
+
 	<!-- Affair nullifying traits -->
 	<Operation Class="Psychology.PatchOperationAddOrCreate">
 		<xpath>Defs/ThoughtDef[defName="Affair"]/nullifyingTraits</xpath>
