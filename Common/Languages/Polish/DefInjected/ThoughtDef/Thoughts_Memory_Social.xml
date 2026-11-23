@@ -46,6 +46,10 @@
   <RebuffedMyDateRequest.stages.0.label>odrzucił moją randkę</RebuffedMyDateRequest.stages.0.label>
   <HungOut.stages.0.label>wspólnie spędzony czas</HungOut.stages.0.label>
   <MissedDate.stages.0.label>nie przyszedł na randkę</MissedDate.stages.0.label>
+  <DatedBehindMyBack.stages.0.label>poszedł/poszła na randkę za moimi plecami</DatedBehindMyBack.stages.0.label>
+  <DatedMyPartner.stages.0.label>poszedł/poszła na randkę z moim partnerem</DatedMyPartner.stages.0.label>
+  <SawPartnerOnDate.stages.0.label>widziałem/am {0} na randce</SawPartnerOnDate.stages.0.label>
+  <SawPartnerOnDate.stages.0.description>Widziałem/am ich razem na własne oczy.</SawPartnerOnDate.stages.0.description>
   <Hug.stages.0.label>uścisk z {0}</Hug.stages.0.label>
   <Hug.stages.0.description>Dobry uścisk od kogoś, na kim mi zależy.</Hug.stages.0.description>
   <HugDeclined.stages.0.label>odrzucił mój uścisk</HugDeclined.stages.0.label>

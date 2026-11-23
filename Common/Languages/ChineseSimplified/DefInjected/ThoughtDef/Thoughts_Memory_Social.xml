@@ -46,6 +46,10 @@
   <RebuffedMyDateRequest.stages.0.label>拒绝了我的约会</RebuffedMyDateRequest.stages.0.label>
   <HungOut.stages.0.label>一起消磨了时光</HungOut.stages.0.label>
   <MissedDate.stages.0.label>错过了我们的约会</MissedDate.stages.0.label>
+  <DatedBehindMyBack.stages.0.label>背着我去约会</DatedBehindMyBack.stages.0.label>
+  <DatedMyPartner.stages.0.label>和我的伴侣约会</DatedMyPartner.stages.0.label>
+  <SawPartnerOnDate.stages.0.label>看到{0}在约会</SawPartnerOnDate.stages.0.label>
+  <SawPartnerOnDate.stages.0.description>我亲眼看到他们在一起。</SawPartnerOnDate.stages.0.description>
   <Hug.stages.0.label>和{0}拥抱</Hug.stages.0.label>
   <Hug.stages.0.description>来自在乎的人的一个好拥抱。</Hug.stages.0.description>
   <HugDeclined.stages.0.label>拒绝了我的拥抱</HugDeclined.stages.0.label>

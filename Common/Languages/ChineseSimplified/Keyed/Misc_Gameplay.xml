@@ -30,6 +30,8 @@
   <DateReasonAway>{0_labelShort}不在这里</DateReasonAway>
   <DateReasonLeft>{0_labelShort}不得不离开</DateReasonLeft>
   <DateReasonBusy>{0_labelShort}很忙</DateReasonBusy>
+  <DateReasonCaught>{0_labelShort}撞见了他们</DateReasonCaught>
+  <DateCaughtFight>{PAWN1_labelShort}撞见{PAWN2_labelShort}在约会，打了起来！</DateCaughtFight>
   <RitualDateWillClash>{PAWN_labelShort}在这个仪式期间的{HOUR}点（{IN}后）和{PARTNER_labelShort}有一场{KIND}。约会将被推迟，如果仪式拖得太久则会被取消。</RitualDateWillClash>
   <RitualDateMightClash>{PAWN_labelShort}和{PARTNER_labelShort}在{HOUR}点（{IN}后）的{KIND}可能与这个仪式冲突。约会将被推迟，如果仪式拖得太久则会被取消。</RitualDateMightClash>
   <ConversationStage>对话主题：</ConversationStage>
@@ -39,4 +41,8 @@
   <DrugFreeDescriptionNoTrait>{PAWN_labelShort}保持着远离毒品的生活。</DrugFreeDescriptionNoTrait>
   <EdBPrepareCarefullyPsycheTooltip>查看和编辑此角色的心理。Prepare Carefully的预设和保存的殖民者不会保存心理；加载后，角色会获得一个新的随机心理。</EdBPrepareCarefullyPsycheTooltip>
   <ChildFreePregnancyApproach>{PAWN_labelShort}是丁克，不想要孩子。</ChildFreePregnancyApproach>
+	<SocialFightCompatVeryHigh>{MESSAGE}他们平时明明相处得那么好！</SocialFightCompatVeryHigh>
+	<SocialFightCompatHigh>{MESSAGE}他们平时相处得还不错。</SocialFightCompatHigh>
+	<SocialFightCompatLow>{MESSAGE}他们一直都合不来。</SocialFightCompatLow>
+	<SocialFightCompatVeryLow>{MESSAGE}他们彼此厌恶。</SocialFightCompatVeryLow>
 </LanguageData>

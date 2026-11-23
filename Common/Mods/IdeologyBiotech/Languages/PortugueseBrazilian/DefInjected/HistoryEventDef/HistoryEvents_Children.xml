@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_ConceivedChild.label>concebeu um filho</Psychology_ConceivedChild.label>
+  <Psychology_ConceivedChild_NonPartner.label>concebeu um filho com um parceiro casual</Psychology_ConceivedChild_NonPartner.label>
+  <Psychology_ConceivedChild_NonSpouse.label>concebeu um filho fora do casamento</Psychology_ConceivedChild_NonSpouse.label>
+  <Psychology_ConceivedChild_NotProgenitor.label>concebeu um filho sem o progenitor</Psychology_ConceivedChild_NotProgenitor.label>
+  <Psychology_ProgenitorChildBorn.label>nasceu o filho do progenitor</Psychology_ProgenitorChildBorn.label>
+</LanguageData>

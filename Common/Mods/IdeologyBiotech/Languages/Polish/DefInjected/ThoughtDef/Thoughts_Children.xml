@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Conceived_NonPartner.stages.0.label>przygodne poczęcie</Psychology_Conceived_NonPartner.stages.0.label>
+  <Psychology_Conceived_NonPartner.stages.0.description>Poczęło się moje dziecko z kimś, z kim nawet nie jestem. Nie tak dziecko powinno przychodzić na świat.</Psychology_Conceived_NonPartner.stages.0.description>
+  <Psychology_Conceived_NonPartner_Know.stages.0.label>przygodne poczęcie</Psychology_Conceived_NonPartner_Know.stages.0.label>
+  <Psychology_Conceived_NonSpouse.stages.0.label>dziecko pozamałżeńskie</Psychology_Conceived_NonSpouse.stages.0.label>
+  <Psychology_Conceived_NonSpouse.stages.0.description>Poczęło się moje dziecko poza małżeństwem. To złe.</Psychology_Conceived_NonSpouse.stages.0.description>
+  <Psychology_Conceived_NonSpouse_Know.stages.0.label>dziecko pozamałżeńskie</Psychology_Conceived_NonSpouse_Know.stages.0.label>
+  <Psychology_Conceived_NotProgenitor.stages.0.label>zakazane dziecko</Psychology_Conceived_NotProgenitor.stages.0.label>
+  <Psychology_Conceived_NotProgenitor.stages.0.description>Tylko {ROLE_labelDef} może sprowadzać dzieci na świat, a mimo to poczęło się moje dziecko.</Psychology_Conceived_NotProgenitor.stages.0.description>
+  <Psychology_Conceived_NotProgenitor_Know.stages.0.label>zakazane dziecko</Psychology_Conceived_NotProgenitor_Know.stages.0.label>
+  <Psychology_Conceived_Forbidden.stages.0.label>zakazane poczęcie</Psychology_Conceived_Forbidden.stages.0.label>
+  <Psychology_Conceived_Forbidden.stages.0.description>Poczęło się moje dziecko. To nigdy nie powinno się zdarzyć.</Psychology_Conceived_Forbidden.stages.0.description>
+  <Psychology_Conceived_Forbidden_Know.stages.0.label>zakazane poczęcie</Psychology_Conceived_Forbidden_Know.stages.0.label>
+  <Psychology_ProgenitorChildBorn.stages.0.label>dziecko protoplasty</Psychology_ProgenitorChildBorn.stages.0.label>
+  <Psychology_ProgenitorChildBorn.stages.0.description>{ROLE_labelDef} sprowadza na świat nowe dziecko. Nasza przyszłość jest bezpieczna.</Psychology_ProgenitorChildBorn.stages.0.description>
+  <Psychology_ProgenitorHolder.stages.0.label>powierzona przyszłość</Psychology_ProgenitorHolder.stages.0.label>
+  <Psychology_ProgenitorHolder.stages.0.description>Powierzono mi sprowadzenie na świat następnego pokolenia. To moje największe pragnienie.</Psychology_ProgenitorHolder.stages.0.description>
+  <Psychology_ProgenitorHolder.stages.1.label>niechciane powołanie</Psychology_ProgenitorHolder.stages.1.label>
+  <Psychology_ProgenitorHolder.stages.1.description>Wszyscy liczą, że będę mieć dzieci, a nie wiem nawet, czy ich chcę.</Psychology_ProgenitorHolder.stages.1.description>
+  <Psychology_NoProgenitor.stages.0.label>brak: {ROLE_label}</Psychology_NoProgenitor.stages.0.label>
+  <Psychology_NoProgenitor.stages.0.description>Nie mamy nikogo w roli: {ROLE_label}. Kto sprowadzi na świat następne pokolenie?</Psychology_NoProgenitor.stages.0.description>
+  <Psychology_LongingForChildren.stages.0.label>tęsknota za dziećmi</Psychology_LongingForChildren.stages.0.label>
+  <Psychology_LongingForChildren.stages.0.description>Chcę mieć własne dzieci, ale nasze wierzenia na to nie pozwalają.</Psychology_LongingForChildren.stages.0.description>
+  <Psychology_LongingForChildren.stages.1.label>tęsknota za dziećmi</Psychology_LongingForChildren.stages.1.label>
+  <Psychology_LongingForChildren.stages.1.description>Chcę mieć własne dzieci, ale nasze wierzenia na to nie pozwalają.</Psychology_LongingForChildren.stages.1.description>
+</LanguageData>

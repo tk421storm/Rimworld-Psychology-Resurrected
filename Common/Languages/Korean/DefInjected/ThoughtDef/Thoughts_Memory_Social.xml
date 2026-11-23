@@ -46,6 +46,10 @@
   <RebuffedMyDateRequest.stages.0.label>내 데이트를 거절함</RebuffedMyDateRequest.stages.0.label>
   <HungOut.stages.0.label>함께 시간을 보냄</HungOut.stages.0.label>
   <MissedDate.stages.0.label>우리 데이트를 놓침</MissedDate.stages.0.label>
+  <DatedBehindMyBack.stages.0.label>내 뒤에서 데이트를 했음</DatedBehindMyBack.stages.0.label>
+  <DatedMyPartner.stages.0.label>내 연인과 데이트를 했음</DatedMyPartner.stages.0.label>
+  <SawPartnerOnDate.stages.0.label>{0}의 데이트를 목격함</SawPartnerOnDate.stages.0.label>
+  <SawPartnerOnDate.stages.0.description>두 사람이 함께 있는 걸 내 눈으로 봤어.</SawPartnerOnDate.stages.0.description>
   <Hug.stages.0.label>{0}와(과) 포옹</Hug.stages.0.label>
   <Hug.stages.0.description>소중한 사람과의 따뜻한 포옹.</Hug.stages.0.description>
   <HugDeclined.stages.0.label>내 포옹을 거절함</HugDeclined.stages.0.label>

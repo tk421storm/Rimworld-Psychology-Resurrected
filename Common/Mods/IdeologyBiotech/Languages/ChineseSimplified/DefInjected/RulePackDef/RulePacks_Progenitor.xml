@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.0>r_roleName(supremeGender==Female)-&gt;[motherName]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.0>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.1>r_roleName(supremeGender==Male)-&gt;[fatherName]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.1>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.2>r_roleName(supremeGender==None)-&gt;[parentName]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.2>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.3>motherName-&gt;圣母</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.3>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.4>motherName-&gt;大地之母</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.4>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.5>motherName-&gt;万物之母</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.5>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.6>motherName-&gt;蒙福之母</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.6>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.7>motherName-&gt;始母</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.7>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.8>motherName-&gt;众生之母</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.8>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.9>motherName-&gt;[keyDeity]的天选之母</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.9>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.10>fatherName-&gt;圣父</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.10>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.11>fatherName-&gt;天父</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.11>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.12>fatherName-&gt;万物之父</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.12>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.13>fatherName-&gt;蒙福之父</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.13>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.14>fatherName-&gt;始父</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.14>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.15>fatherName-&gt;众生之父</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.15>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.16>fatherName-&gt;[keyDeity]的天选之父</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.16>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.17>parentName-&gt;始祖</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.17>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.18>parentName-&gt;圣亲</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.18>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.19>parentName-&gt;赐命者</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.19>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.20>parentName-&gt;携命者</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.20>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.21>parentName-&gt;血脉守护者</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.21>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.22>parentName-&gt;血脉承载者</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.22>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.23>parentName-&gt;[memeAdjective]始祖</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.23>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.24>parentName-&gt;[keyDeity]的始祖</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.24>
+</LanguageData>

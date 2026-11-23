@@ -29,7 +29,8 @@ namespace Psychology.Harmony;
 //   - confidence: 2 x Confident + Aggressive (1.5/1.6 change)
 // Then the router (RomanceAttemptRouter) decides what the attempt becomes; it gets no weight if that can't happen now.
 // Routed to courtship, it also gets the courtship weight (InteractionWorker_AskOutOnDate.AskWeight), as the romance
-// attempt is the one random way to ask someone out. Partners only get a weight on a date together, where the attempt
+// attempt is the one random way to ask someone out, and both parts get the "children" precept's push for a single
+// pawn who wants children their ideoligion only allows with a partner (ChildrenPrecept.SeekFactor, up to x1.5). Partners only get a weight on a date together, where the attempt
 // is an invitation to lovin' (RomanceAttemptRouter.DateLovinWeight).
 [HarmonyPatch(typeof(InteractionWorker_RomanceAttempt), nameof(InteractionWorker_RomanceAttempt.RandomSelectionWeight))]
 public static class InteractionWorker_RomanceAttempt_SelectionWeightPatch
@@ -176,7 +177,14 @@ public static class InteractionWorker_RomanceAttempt_SelectionWeightPatch
     }
     if (type == RomanceAttemptType.Courtship)
     {
-      __result += InteractionWorker_AskOutOnDate.AskWeight(initiator, recipient, false, out _);
+      // A single pawn who wants children their ideoligion only allows with a partner looks harder (the "children"
+      // precept, ChildrenPrecept.SeekFactor; AskWeight applies it to its own part). Not for hookups or affairs.
+      __result = __result * ChildrenPrecept.SeekFactor(initiator, out _) + InteractionWorker_AskOutOnDate.AskWeight(initiator, recipient, false, out _);
+    }
+    else if (type == RomanceAttemptType.Hookup || type == RomanceAttemptType.Cheating)
+    {
+      // A lovin' precept that disapproves of lovin' outside marriage holds them back (LovinPrecept.RestraintFactor).
+      __result *= LovinPrecept.RestraintFactor(initiator, recipient, out _);
     }
     return false;
   }
@@ -286,6 +294,8 @@ public static class InteractionWorker_RomanceAttempt_SuccessChancePatch
         __result = 1f;
       }
     }
+    // A single recipient who wants children their ideoligion only allows with a partner is more open (ChildrenPrecept).
+    __result *= ChildrenPrecept.OpenFactor(recipient, out _);
     __result *= PsychologySettings.romanceChanceMultiplier;
     // Always prevent 100% chance, not sure whether to do this
     __result = 1f - Mathf.Exp(-__result);

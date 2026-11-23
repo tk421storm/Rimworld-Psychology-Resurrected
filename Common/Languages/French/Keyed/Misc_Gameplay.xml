@@ -30,6 +30,8 @@
   <DateReasonAway>{0_labelShort} n'est pas là</DateReasonAway>
   <DateReasonLeft>{0_labelShort} a dû partir</DateReasonLeft>
   <DateReasonBusy>{0_labelShort} est occupé(e)</DateReasonBusy>
+  <DateReasonCaught>{0_labelShort} les a surpris</DateReasonCaught>
+  <DateCaughtFight>{PAWN1_labelShort} a surpris {PAWN2_labelShort} en plein rendez-vous et a déclenché une bagarre !</DateCaughtFight>
   <RitualDateWillClash>{PAWN_labelShort} a {KIND} avec {PARTNER_labelShort} à {HOUR} h (dans {IN}), pendant ce rituel. Ce sera reporté, ou annulé si le rituel dure trop longtemps.</RitualDateWillClash>
   <RitualDateMightClash>{KIND} de {PAWN_labelShort} avec {PARTNER_labelShort} à {HOUR} h (dans {IN}) pourrait tomber pendant ce rituel. Ce serait reporté, ou annulé si le rituel dure trop longtemps.</RitualDateMightClash>
   <ConversationStage>conversation à propos de</ConversationStage>
@@ -39,4 +41,8 @@
   <DrugFreeDescriptionNoTrait>{PAWN_labelShort} s'en tient à un mode de vie sans drogue.</DrugFreeDescriptionNoTrait>
   <EdBPrepareCarefullyPsycheTooltip>Voir et modifier la psyché de ce pion. Les préréglages et colons sauvegardés de Prepare Carefully ne conservent pas la psyché ; en charger un donne au pion une nouvelle psyché aléatoire.</EdBPrepareCarefullyPsycheTooltip>
   <ChildFreePregnancyApproach>{PAWN_labelShort} est sans enfant par choix et n'en veut pas.</ChildFreePregnancyApproach>
+	<SocialFightCompatVeryHigh>{MESSAGE} D'habitude, ils s'entendent si bien !</SocialFightCompatVeryHigh>
+	<SocialFightCompatHigh>{MESSAGE} Ils s'entendent bien, d'habitude.</SocialFightCompatHigh>
+	<SocialFightCompatLow>{MESSAGE} Ils ne se sont jamais vraiment entendus.</SocialFightCompatLow>
+	<SocialFightCompatVeryLow>{MESSAGE} Ils se détestent.</SocialFightCompatVeryLow>
 </LanguageData>

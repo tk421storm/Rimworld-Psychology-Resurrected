@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Children_Free.label>dowolnie</Psychology_Children_Free.label>
+  <Psychology_Children_Free.description>Każdy może mieć dzieci, z kim zechce.</Psychology_Children_Free.description>
+  <Psychology_Children_PartnersOnly.label>tylko w związku</Psychology_Children_PartnersOnly.label>
+  <Psychology_Children_PartnersOnly.description>Dzieci powinny rodzić się parom, które dzielą życie. Posiadanie dziecka z przygodnym partnerem jest złe. Członkowie unikają ciąży, chyba że z kochankiem, narzeczonym lub małżonkiem.</Psychology_Children_PartnersOnly.description>
+  <Psychology_Children_PartnersOnly.comps.0.description>Poczęcie dziecka z przygodnym partnerem</Psychology_Children_PartnersOnly.comps.0.description>
+  <Psychology_Children_SpousesOnly.label>tylko małżonkowie</Psychology_Children_SpousesOnly.label>
+  <Psychology_Children_SpousesOnly.description>Dzieci powinny rodzić się tylko w małżeństwie. Członkowie unikają ciąży, chyba że z małżonkiem.</Psychology_Children_SpousesOnly.description>
+  <Psychology_Children_SpousesOnly.comps.0.description>Poczęcie dziecka poza małżeństwem</Psychology_Children_SpousesOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.label>tylko protoplasta</Psychology_Children_ProgenitorOnly.label>
+  <Psychology_Children_ProgenitorOnly.description>Następne pokolenie powierza się jednej wybranej osobie. Nikt inny nie może mieć dzieci. Tylko protoplasta i jego partnerzy starają się o dzieci; wszyscy inni unikają ciąży.</Psychology_Children_ProgenitorOnly.description>
+  <Psychology_Children_ProgenitorOnly.comps.0.description>Poczęcie dziecka bez protoplasty</Psychology_Children_ProgenitorOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.comps.2.description>Protoplasta ma dziecko</Psychology_Children_ProgenitorOnly.comps.2.description>
+  <Psychology_Children_ProgenitorOnly.comps.3.description>Bycie protoplastą</Psychology_Children_ProgenitorOnly.comps.3.description>
+  <Psychology_Children_ProgenitorOnly.comps.4.description>Pragnienie dzieci</Psychology_Children_ProgenitorOnly.comps.4.description>
+  <Psychology_Children_ProgenitorOnly.comps.5.description>Brak protoplasty</Psychology_Children_ProgenitorOnly.comps.5.description>
+  <Psychology_Children_Forbidden.label>zakazane</Psychology_Children_Forbidden.label>
+  <Psychology_Children_Forbidden.description>Nikt nie powinien sprowadzać dziecka na świat własnym ciałem. Członkowie zawsze unikają ciąży.</Psychology_Children_Forbidden.description>
+  <Psychology_Children_Forbidden.comps.0.description>Poczęcie dziecka</Psychology_Children_Forbidden.comps.0.description>
+  <Psychology_Children_Forbidden.comps.2.description>Pragnienie dzieci</Psychology_Children_Forbidden.comps.2.description>
+  <Psychology_IdeoRole_Progenitor.label>protoplasta</Psychology_IdeoRole_Progenitor.label>
+  <Psychology_IdeoRole_Progenitor.description>Osoba wybrana, by sprowadzić na świat następne pokolenie. Tylko protoplasta i jego partnerzy mogą mieć dzieci.</Psychology_IdeoRole_Progenitor.description>
+</LanguageData>

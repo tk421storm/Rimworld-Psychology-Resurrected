@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Conceived_NonPartner.stages.0.label>concepción casual</Psychology_Conceived_NonPartner.stages.0.label>
+  <Psychology_Conceived_NonPartner.stages.0.description>He concebido un hijo con alguien con quien ni siquiera estoy. Así no debería llegar un hijo al mundo.</Psychology_Conceived_NonPartner.stages.0.description>
+  <Psychology_Conceived_NonPartner_Know.stages.0.label>concepción casual</Psychology_Conceived_NonPartner_Know.stages.0.label>
+  <Psychology_Conceived_NonSpouse.stages.0.label>hijo fuera del matrimonio</Psychology_Conceived_NonSpouse.stages.0.label>
+  <Psychology_Conceived_NonSpouse.stages.0.description>He concebido un hijo fuera del matrimonio. Está mal.</Psychology_Conceived_NonSpouse.stages.0.description>
+  <Psychology_Conceived_NonSpouse_Know.stages.0.label>hijo fuera del matrimonio</Psychology_Conceived_NonSpouse_Know.stages.0.label>
+  <Psychology_Conceived_NotProgenitor.stages.0.label>hijo prohibido</Psychology_Conceived_NotProgenitor.stages.0.label>
+  <Psychology_Conceived_NotProgenitor.stages.0.description>Solo {ROLE_labelDef} puede traer hijos al mundo, y aun así he concebido uno.</Psychology_Conceived_NotProgenitor.stages.0.description>
+  <Psychology_Conceived_NotProgenitor_Know.stages.0.label>hijo prohibido</Psychology_Conceived_NotProgenitor_Know.stages.0.label>
+  <Psychology_Conceived_Forbidden.stages.0.label>concepción prohibida</Psychology_Conceived_Forbidden.stages.0.label>
+  <Psychology_Conceived_Forbidden.stages.0.description>He concebido un hijo. Eso nunca debió pasar.</Psychology_Conceived_Forbidden.stages.0.description>
+  <Psychology_Conceived_Forbidden_Know.stages.0.label>concepción prohibida</Psychology_Conceived_Forbidden_Know.stages.0.label>
+  <Psychology_ProgenitorChildBorn.stages.0.label>el hijo del progenitor</Psychology_ProgenitorChildBorn.stages.0.label>
+  <Psychology_ProgenitorChildBorn.stages.0.description>{ROLE_labelDef} ha traído un nuevo hijo al mundo. Nuestro futuro está asegurado.</Psychology_ProgenitorChildBorn.stages.0.description>
+  <Psychology_ProgenitorHolder.stages.0.label>elegido para llevar nuestro futuro</Psychology_ProgenitorHolder.stages.0.label>
+  <Psychology_ProgenitorHolder.stages.0.description>Me han confiado traer al mundo a la próxima generación. Es lo que siempre he querido.</Psychology_ProgenitorHolder.stages.0.description>
+  <Psychology_ProgenitorHolder.stages.1.label>una vocación no deseada</Psychology_ProgenitorHolder.stages.1.label>
+  <Psychology_ProgenitorHolder.stages.1.description>Todos cuentan con que tenga hijos, y ni siquiera sé si los quiero.</Psychology_ProgenitorHolder.stages.1.description>
+  <Psychology_NoProgenitor.stages.0.label>sin {ROLE_label}</Psychology_NoProgenitor.stages.0.label>
+  <Psychology_NoProgenitor.stages.0.description>No tenemos {ROLE_label}. ¿Quién traerá al mundo a la próxima generación?</Psychology_NoProgenitor.stages.0.description>
+  <Psychology_LongingForChildren.stages.0.label>anhelo de hijos</Psychology_LongingForChildren.stages.0.label>
+  <Psychology_LongingForChildren.stages.0.description>Quiero tener hijos propios, pero nuestras creencias no lo permiten.</Psychology_LongingForChildren.stages.0.description>
+  <Psychology_LongingForChildren.stages.1.label>anhelo de hijos</Psychology_LongingForChildren.stages.1.label>
+  <Psychology_LongingForChildren.stages.1.description>Quiero tener hijos propios, pero nuestras creencias no lo permiten.</Psychology_LongingForChildren.stages.1.description>
+</LanguageData>

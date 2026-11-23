@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Who members may have children with. Psychology turns a member's pregnancy approach to "avoid" with anyone their
+       ideoligion doesn't allow (Psychology.ChildrenPrecept). Loaded only with both Ideology and Biotech. -->
+
+  <IssueDef>
+    <defName>Psychology_Children</defName>
+    <label>childbirth</label>
+    <iconPath>UI/Icons/Rituals/GiveBirth</iconPath>
+  </IssueDef>
+
+  <PreceptDef>
+    <defName>Psychology_Children_Free</defName>
+    <issue>Psychology_Children</issue>
+    <label>free</label>
+    <description>Anyone may have children, with whoever they choose.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>50</displayOrderInIssue>
+    <defaultSelectionWeight>1</defaultSelectionWeight>
+    <associatedMemes>
+      <li>Individualist</li>
+      <li>HighLife</li>
+      <li>Transhumanist</li>
+    </associatedMemes>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>Psychology_Children_PartnersOnly</defName>
+    <issue>Psychology_Children</issue>
+    <label>partners only</label>
+    <description>Children should be born to a couple who share their lives. Having a child with a casual partner is wrong. Members avoid pregnancy except with a lover, fiancé(e) or spouse.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>40</displayOrderInIssue>
+    <defaultSelectionWeight>0.5</defaultSelectionWeight>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>Psychology_ConceivedChild_NonPartner</eventDef>
+        <thought>Psychology_Conceived_NonPartner</thought>
+        <description>Conceived a child with a casual partner</description>
+      </li>
+      <li Class="Psychology.PreceptComp_KnowsMemoryThoughtNotPartner">
+        <eventDef>Psychology_ConceivedChild_NonPartner</eventDef>
+        <thought>Psychology_Conceived_NonPartner_Know</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>Psychology_Children_SpousesOnly</defName>
+    <issue>Psychology_Children</issue>
+    <label>spouses only</label>
+    <description>Children should only be born within a marriage. Members avoid pregnancy except with a spouse.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>30</displayOrderInIssue>
+    <defaultSelectionWeight>0.4</defaultSelectionWeight>
+    <associatedMemes>
+      <li>MaleSupremacy</li>
+      <li>FemaleSupremacy</li>
+    </associatedMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>Psychology_ConceivedChild_NonSpouse</eventDef>
+        <thought>Psychology_Conceived_NonSpouse</thought>
+        <description>Conceived a child outside of marriage</description>
+      </li>
+      <li Class="Psychology.PreceptComp_KnowsMemoryThoughtNotPartner">
+        <eventDef>Psychology_ConceivedChild_NonSpouse</eventDef>
+        <thought>Psychology_Conceived_NonSpouse_Know</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>Psychology_Children_ProgenitorOnly</defName>
+    <issue>Psychology_Children</issue>
+    <label>progenitor only</label>
+    <description>The next generation is entrusted to one chosen person. Everyone else must not have children. Only the progenitor and their partners try for children; everyone else avoids pregnancy.</description>
+    <impact>Medium</impact>
+    <displayOrderInIssue>20</displayOrderInIssue>
+    <defaultSelectionWeight>0.2</defaultSelectionWeight>
+    <alsoAdds>Psychology_IdeoRole_Progenitor</alsoAdds>
+    <associatedMemes>
+      <li>MaleSupremacy</li>
+      <li>FemaleSupremacy</li>
+      <li>Collectivist</li>
+    </associatedMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>Psychology_ConceivedChild_NotProgenitor</eventDef>
+        <thought>Psychology_Conceived_NotProgenitor</thought>
+        <description>Conceived a child without the progenitor</description>
+      </li>
+      <li Class="Psychology.PreceptComp_KnowsMemoryThoughtNotPartner">
+        <eventDef>Psychology_ConceivedChild_NotProgenitor</eventDef>
+        <thought>Psychology_Conceived_NotProgenitor_Know</thought>
+      </li>
+      <li Class="PreceptComp_KnowsMemoryThought">
+        <eventDef>Psychology_ProgenitorChildBorn</eventDef>
+        <thought>Psychology_ProgenitorChildBorn</thought>
+        <doerMustBeMyIdeo>true</doerMustBeMyIdeo>
+        <description>The progenitor had a child</description>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>Psychology_ProgenitorHolder</thought>
+        <description>Being the progenitor</description>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>Psychology_LongingForChildren</thought>
+        <description>Wanting children</description>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>Psychology_NoProgenitor</thought>
+        <description>No progenitor</description>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>Psychology_Children_Forbidden</defName>
+    <issue>Psychology_Children</issue>
+    <label>forbidden</label>
+    <description>No one should bring a child into the world through their own body. Members always avoid pregnancy.</description>
+    <impact>High</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+    <defaultSelectionWeight>0.1</defaultSelectionWeight>
+    <associatedMemes>
+      <li>Transhumanist</li>
+    </associatedMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>Psychology_ConceivedChild</eventDef>
+        <thought>Psychology_Conceived_Forbidden</thought>
+        <description>Conceived a child</description>
+      </li>
+      <li Class="Psychology.PreceptComp_KnowsMemoryThoughtNotPartner">
+        <eventDef>Psychology_ConceivedChild</eventDef>
+        <thought>Psychology_Conceived_Forbidden_Know</thought>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>Psychology_LongingForChildren</thought>
+        <description>Wanting children</description>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <!-- The role that comes with "progenitor only" (alsoAdds) and goes with it (Ideo.RemovePrecept postfix). One holder,
+       restricted to the ideoligion's supreme gender if it has one; default names follow that gender. -->
+  <PreceptDef ParentName="PreceptRoleSingleBase">
+    <defName>Psychology_IdeoRole_Progenitor</defName>
+    <label>progenitor</label>
+    <description>The one chosen to bring the next generation into the world. Only the progenitor and their partners may have children.</description>
+    <preceptClass>Psychology.Precept_Progenitor</preceptClass>
+    <iconPath>UI/Icons/Genes/Gene_Fertile</iconPath>
+    <nameMaker>Psychology_NamerRoleProgenitor</nameMaker>
+    <displayOrderInImpact>90</displayOrderInImpact>
+    <restrictToSupremeGenderChance>1</restrictToSupremeGenderChance>
+    <activationBelieverCount>1</activationBelieverCount>
+    <deactivationBelieverCount>0</deactivationBelieverCount>
+    <canGenerateAsSpecialPrecept>false</canGenerateAsSpecialPrecept>
+    <visibleOnAddFloatMenu>false</visibleOnAddFloatMenu>
+    <canRemoveInUI>false</canRemoveInUI>
+    <createsRoleEmptyThought>false</createsRoleEmptyThought>
+    <classicExtra>false</classicExtra>
+    <roleRequirements>
+      <li Class="Psychology.RoleRequirement_CanHaveChildren">
+        <labelKey>Psychology_RoleRequirementCanHaveChildren</labelKey>
+      </li>
+    </roleRequirements>
+    <roleEffects>
+      <li Class="RoleEffect_PawnStatOffset">
+        <statDef>Fertility</statDef>
+        <modifier>0.2</modifier>
+      </li>
+    </roleEffects>
+  </PreceptDef>
+
+</Defs>

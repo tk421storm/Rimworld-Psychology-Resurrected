@@ -14,4 +14,8 @@
 	<DrugFreeDescription>戒毒的生活方式缓解了 {PAWN_labelShort} 的{TRAIT}。</DrugFreeDescription>
 	<DrugFreeDescriptionNoTrait>{PAWN_labelShort} 正坚持着戒毒的生活方式。</DrugFreeDescriptionNoTrait>
 
+	<SocialFightCompatVeryHigh>{MESSAGE}他們平時明明相處得那麼好！</SocialFightCompatVeryHigh>
+	<SocialFightCompatHigh>{MESSAGE}他們平時相處得還不錯。</SocialFightCompatHigh>
+	<SocialFightCompatLow>{MESSAGE}他們一直都合不來。</SocialFightCompatLow>
+	<SocialFightCompatVeryLow>{MESSAGE}他們彼此厭惡。</SocialFightCompatVeryLow>
 </LanguageData>

@@ -46,6 +46,10 @@
   <RebuffedMyDateRequest.stages.0.label>a refusé mon rendez-vous</RebuffedMyDateRequest.stages.0.label>
   <HungOut.stages.0.label>a passé du temps ensemble</HungOut.stages.0.label>
   <MissedDate.stages.0.label>a manqué notre rendez-vous</MissedDate.stages.0.label>
+  <DatedBehindMyBack.stages.0.label>a eu un rendez-vous dans mon dos</DatedBehindMyBack.stages.0.label>
+  <DatedMyPartner.stages.0.label>a eu un rendez-vous avec mon partenaire</DatedMyPartner.stages.0.label>
+  <SawPartnerOnDate.stages.0.label>a vu {0} en rendez-vous</SawPartnerOnDate.stages.0.label>
+  <SawPartnerOnDate.stages.0.description>Je les ai vus ensemble de mes propres yeux.</SawPartnerOnDate.stages.0.description>
   <Hug.stages.0.label>câlin avec {0}</Hug.stages.0.label>
   <Hug.stages.0.description>Un bon câlin de quelqu'un qui compte pour moi.</Hug.stages.0.description>
   <HugDeclined.stages.0.label>a refusé mon câlin</HugDeclined.stages.0.label>

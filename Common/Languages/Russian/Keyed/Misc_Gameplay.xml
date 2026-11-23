@@ -30,6 +30,8 @@
   <DateReasonAway>{0_labelShort} нет на месте</DateReasonAway>
   <DateReasonLeft>{0_labelShort} {0_gender ? должен был : должна была} уйти</DateReasonLeft>
   <DateReasonBusy>{0_labelShort} {0_gender ? занят : занята}</DateReasonBusy>
+  <DateReasonCaught>{0_labelShort} застал(а) их</DateReasonCaught>
+  <DateCaughtFight>{PAWN1_labelShort} застал(а) {PAWN2_labelShort} на свидании и затеял(а) драку!</DateCaughtFight>
   <RitualDateWillClash>У {PAWN_labelShort} {KIND} с {PARTNER_labelShort} в {HOUR} ч. (через {IN}) — во время этого ритуала. Его перенесут или отменят, если ритуал затянется.</RitualDateWillClash>
   <RitualDateMightClash>{KIND} {PAWN_labelShort} с {PARTNER_labelShort} в {HOUR} ч. (через {IN}) может прийтись на этот ритуал. Его перенесут или отменят, если ритуал затянется.</RitualDateMightClash>
   <ConversationStage>беседа о</ConversationStage>
@@ -39,4 +41,8 @@
   <DrugFreeDescriptionNoTrait>{PAWN_labelShort} придерживается жизни без наркотиков.</DrugFreeDescriptionNoTrait>
   <EdBPrepareCarefullyPsycheTooltip>Просмотреть и изменить психику этой пешки. Шаблоны Prepare Carefully и сохранённые колонисты психику не сохраняют; при загрузке пешка получает новую случайную психику.</EdBPrepareCarefullyPsycheTooltip>
   <ChildFreePregnancyApproach>{PAWN_labelShort} не хочет детей.</ChildFreePregnancyApproach>
+	<SocialFightCompatVeryHigh>{MESSAGE} А ведь обычно они так хорошо ладят!</SocialFightCompatVeryHigh>
+	<SocialFightCompatHigh>{MESSAGE} Обычно они ладят.</SocialFightCompatHigh>
+	<SocialFightCompatLow>{MESSAGE} Они никогда особо не ладили.</SocialFightCompatLow>
+	<SocialFightCompatVeryLow>{MESSAGE} Они терпеть друг друга не могут.</SocialFightCompatVeryLow>
 </LanguageData>

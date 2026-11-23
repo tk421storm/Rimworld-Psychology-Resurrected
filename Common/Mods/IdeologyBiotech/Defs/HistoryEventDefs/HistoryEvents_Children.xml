@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Raised by Psychology.ChildrenPrecept for each parent of a conception (doer = that parent, PARTNER = the other). -->
+
+  <HistoryEventDef>
+    <defName>Psychology_ConceivedChild</defName>
+    <label>conceived a child</label>
+  </HistoryEventDef>
+
+  <HistoryEventDef>
+    <defName>Psychology_ConceivedChild_NonPartner</defName>
+    <label>conceived a child with a casual partner</label>
+  </HistoryEventDef>
+
+  <HistoryEventDef>
+    <defName>Psychology_ConceivedChild_NonSpouse</defName>
+    <label>conceived a child outside of marriage</label>
+  </HistoryEventDef>
+
+  <HistoryEventDef>
+    <defName>Psychology_ConceivedChild_NotProgenitor</defName>
+    <label>conceived a child without the progenitor</label>
+  </HistoryEventDef>
+
+  <HistoryEventDef>
+    <defName>Psychology_ProgenitorChildBorn</defName>
+    <label>progenitor's child born</label>
+  </HistoryEventDef>
+
+</Defs>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Conceived_NonPartner.stages.0.label>随意的怀孕</Psychology_Conceived_NonPartner.stages.0.label>
+  <Psychology_Conceived_NonPartner.stages.0.description>我和一个根本没在交往的人有了孩子。孩子不该这样来到世上。</Psychology_Conceived_NonPartner.stages.0.description>
+  <Psychology_Conceived_NonPartner_Know.stages.0.label>随意的怀孕</Psychology_Conceived_NonPartner_Know.stages.0.label>
+  <Psychology_Conceived_NonSpouse.stages.0.label>婚外子女</Psychology_Conceived_NonSpouse.stages.0.label>
+  <Psychology_Conceived_NonSpouse.stages.0.description>我在婚外有了孩子。这是错的。</Psychology_Conceived_NonSpouse.stages.0.description>
+  <Psychology_Conceived_NonSpouse_Know.stages.0.label>婚外子女</Psychology_Conceived_NonSpouse_Know.stages.0.label>
+  <Psychology_Conceived_NotProgenitor.stages.0.label>禁忌之子</Psychology_Conceived_NotProgenitor.stages.0.label>
+  <Psychology_Conceived_NotProgenitor.stages.0.description>只有{ROLE_labelDef}可以将孩子带到世上，而我还是有了孩子。</Psychology_Conceived_NotProgenitor.stages.0.description>
+  <Psychology_Conceived_NotProgenitor_Know.stages.0.label>禁忌之子</Psychology_Conceived_NotProgenitor_Know.stages.0.label>
+  <Psychology_Conceived_Forbidden.stages.0.label>禁忌的怀孕</Psychology_Conceived_Forbidden.stages.0.label>
+  <Psychology_Conceived_Forbidden.stages.0.description>我有了孩子。这本不该发生。</Psychology_Conceived_Forbidden.stages.0.description>
+  <Psychology_Conceived_Forbidden_Know.stages.0.label>禁忌的怀孕</Psychology_Conceived_Forbidden_Know.stages.0.label>
+  <Psychology_ProgenitorChildBorn.stages.0.label>始祖之子</Psychology_ProgenitorChildBorn.stages.0.label>
+  <Psychology_ProgenitorChildBorn.stages.0.description>{ROLE_labelDef}将一个新生命带到了世上。我们的未来有了保障。</Psychology_ProgenitorChildBorn.stages.0.description>
+  <Psychology_ProgenitorHolder.stages.0.label>肩负我们的未来</Psychology_ProgenitorHolder.stages.0.label>
+  <Psychology_ProgenitorHolder.stages.0.description>我被托付将下一代带到世上。这正是我一直想要的。</Psychology_ProgenitorHolder.stages.0.description>
+  <Psychology_ProgenitorHolder.stages.1.label>不情愿的使命</Psychology_ProgenitorHolder.stages.1.label>
+  <Psychology_ProgenitorHolder.stages.1.description>所有人都指望我生孩子，可我都不确定自己想不想要。</Psychology_ProgenitorHolder.stages.1.description>
+  <Psychology_NoProgenitor.stages.0.label>没有{ROLE_label}</Psychology_NoProgenitor.stages.0.label>
+  <Psychology_NoProgenitor.stages.0.description>我们没有{ROLE_label}。谁来将下一代带到世上？</Psychology_NoProgenitor.stages.0.description>
+  <Psychology_LongingForChildren.stages.0.label>渴望孩子</Psychology_LongingForChildren.stages.0.label>
+  <Psychology_LongingForChildren.stages.0.description>我想要自己的孩子，但我们的信仰不允许。</Psychology_LongingForChildren.stages.0.description>
+  <Psychology_LongingForChildren.stages.1.label>渴望孩子</Psychology_LongingForChildren.stages.1.label>
+  <Psychology_LongingForChildren.stages.1.description>我想要自己的孩子，但我们的信仰不允许。</Psychology_LongingForChildren.stages.1.description>
+</LanguageData>

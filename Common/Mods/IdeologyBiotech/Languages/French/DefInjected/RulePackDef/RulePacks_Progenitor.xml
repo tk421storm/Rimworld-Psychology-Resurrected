@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.0>r_roleName(supremeGender==Female)-&gt;[motherName]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.0>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.1>r_roleName(supremeGender==Male)-&gt;[fatherName]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.1>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.2>r_roleName(supremeGender==None)-&gt;[parentName]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.2>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.3>motherName-&gt;sainte mère</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.3>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.4>motherName-&gt;mère suprême</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.4>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.5>motherName-&gt;mère de tous</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.5>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.6>motherName-&gt;mère bénie</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.6>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.7>motherName-&gt;première mère</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.7>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.8>motherName-&gt;mère des multitudes</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.8>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.9>motherName-&gt;mère élue de [keyDeity]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.9>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.10>fatherName-&gt;saint père</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.10>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.11>fatherName-&gt;père suprême</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.11>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.12>fatherName-&gt;père de tous</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.12>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.13>fatherName-&gt;père béni</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.13>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.14>fatherName-&gt;premier père</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.14>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.15>fatherName-&gt;père des multitudes</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.15>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.16>fatherName-&gt;père élu de [keyDeity]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.16>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.17>parentName-&gt;géniteur</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.17>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.18>parentName-&gt;saint parent</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.18>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.19>parentName-&gt;donneur de vie</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.19>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.20>parentName-&gt;porteur de vie</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.20>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.21>parentName-&gt;gardien de la lignée</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.21>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.22>parentName-&gt;porteur de la lignée</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.22>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.23>parentName-&gt;géniteur [memeAdjective]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.23>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.24>parentName-&gt;géniteur de [keyDeity]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.24>
+</LanguageData>

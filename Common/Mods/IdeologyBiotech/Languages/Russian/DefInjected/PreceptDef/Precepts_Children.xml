@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Children_Free.label>свободно</Psychology_Children_Free.label>
+  <Psychology_Children_Free.description>Каждый может заводить детей с кем пожелает.</Psychology_Children_Free.description>
+  <Psychology_Children_PartnersOnly.label>только в паре</Psychology_Children_PartnersOnly.label>
+  <Psychology_Children_PartnersOnly.description>Дети должны рождаться у пары, которая делит жизнь. Заводить ребёнка со случайным партнёром — неправильно. Последователи избегают беременности, кроме как с возлюбленным, женихом или невестой либо супругом.</Psychology_Children_PartnersOnly.description>
+  <Psychology_Children_PartnersOnly.comps.0.description>Зачатие ребёнка со случайным партнёром</Psychology_Children_PartnersOnly.comps.0.description>
+  <Psychology_Children_SpousesOnly.label>только в браке</Psychology_Children_SpousesOnly.label>
+  <Psychology_Children_SpousesOnly.description>Дети должны рождаться только в браке. Последователи избегают беременности, кроме как с супругом.</Psychology_Children_SpousesOnly.description>
+  <Psychology_Children_SpousesOnly.comps.0.description>Зачатие ребёнка вне брака</Psychology_Children_SpousesOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.label>только прародитель</Psychology_Children_ProgenitorOnly.label>
+  <Psychology_Children_ProgenitorOnly.description>Следующее поколение доверено одному избранному. Остальным нельзя заводить детей. Только прародитель и его партнёры стараются завести детей; все остальные избегают беременности.</Psychology_Children_ProgenitorOnly.description>
+  <Psychology_Children_ProgenitorOnly.comps.0.description>Зачатие ребёнка без прародителя</Psychology_Children_ProgenitorOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.comps.2.description>У прародителя родился ребёнок</Psychology_Children_ProgenitorOnly.comps.2.description>
+  <Psychology_Children_ProgenitorOnly.comps.3.description>Быть прародителем</Psychology_Children_ProgenitorOnly.comps.3.description>
+  <Psychology_Children_ProgenitorOnly.comps.4.description>Желание иметь детей</Psychology_Children_ProgenitorOnly.comps.4.description>
+  <Psychology_Children_ProgenitorOnly.comps.5.description>Нет прародителя</Psychology_Children_ProgenitorOnly.comps.5.description>
+  <Psychology_Children_Forbidden.label>запрещено</Psychology_Children_Forbidden.label>
+  <Psychology_Children_Forbidden.description>Никто не должен приводить ребёнка в мир через собственное тело. Последователи всегда избегают беременности.</Psychology_Children_Forbidden.description>
+  <Psychology_Children_Forbidden.comps.0.description>Зачатие ребёнка</Psychology_Children_Forbidden.comps.0.description>
+  <Psychology_Children_Forbidden.comps.2.description>Желание иметь детей</Psychology_Children_Forbidden.comps.2.description>
+  <Psychology_IdeoRole_Progenitor.label>прародитель</Psychology_IdeoRole_Progenitor.label>
+  <Psychology_IdeoRole_Progenitor.description>Тот, кому доверено привести в мир следующее поколение. Только прародитель и его партнёры могут иметь детей.</Psychology_IdeoRole_Progenitor.description>
+</LanguageData>

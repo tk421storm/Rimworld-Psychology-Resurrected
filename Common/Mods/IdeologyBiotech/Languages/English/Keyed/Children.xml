@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- "childbirth" precept: the progenitor role's requirement -->
+  <Psychology_RoleRequirementCanHaveChildren>Adult who can have children and isn't child-free</Psychology_RoleRequirementCanHaveChildren>
+
+</LanguageData>

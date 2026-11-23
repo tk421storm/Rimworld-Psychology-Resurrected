@@ -48,6 +48,9 @@ public static class ThoughtDefOfPsychology
   /* Dating related thoughts */
   public static ThoughtDef WentOnDate;
   public static ThoughtDef MissedDate;
+  public static ThoughtDef DatedBehindMyBack;
+  public static ThoughtDef DatedMyPartner;
+  public static ThoughtDef SawPartnerOnDate;
   public static ThoughtDef DateCancelled;
   public static ThoughtDef DateWentWell;
   public static ThoughtDef DateWentBadly;

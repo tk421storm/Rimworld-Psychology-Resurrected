@@ -52,7 +52,7 @@
 	<MentalBreakAnxietyChanceTitle>精神崩溃焦虑几率</MentalBreakAnxietyChanceTitle>
 	<MentalBreakAnxietyChanceTooltip>设置小人在严重精神崩溃后患上焦虑症的平均几率。轻微崩溃时几率减半，极端崩溃时几率翻倍。几率还取决于殖民者的心理特质。注意，焦虑症也可能作为随年龄增长的随机疾病出现。需要重启游戏才能完全生效。</MentalBreakAnxietyChanceTooltip>
 	<ConvoMaxOpinionChangeTitle>对话最大意见变化</ConvoMaxOpinionChangeTitle>
-	<ConvoMaxOpinionChangeTooltip>单次对话所能造成的最大意见变化（默认40）。数值越大，对话的影响越大。</ConvoMaxOpinionChangeTooltip>
+	<ConvoMaxOpinionChangeTooltip>单次对话所能造成的最大意见变化（默认18）。每次談話的影響取決於兩人的契合度以及他們在話題上是否意見一致。與每個人最近的10次談話會被記住，因此隨著時間推移，談話帶來的好感會趨向於兩人的契合度。数值越大，对话的影响越大。</ConvoMaxOpinionChangeTooltip>
 	<ConvoMeanHoursTitle>预期对话时长</ConvoMeanHoursTitle>
 	<ConvoMeanHoursTooltip>对话的平均持续时间，单位为小时（默认1.3）。</ConvoMeanHoursTooltip>
 	<ConvoTimeScaleHoursTitle>对话时间尺度</ConvoTimeScaleHoursTitle>
@@ -82,6 +82,8 @@
   <DateRomanceChanceTooltip>双方都满意的约会结束时，其中一人请求对方成为恋人（普通的浪漫追求，仍可能失败）的几率。根据两人的心情乘以0.5到1.5，根据对彼此的好感乘以0.5到2；如果任何一方的好感低于最低浪漫好感，则没有机会。</DateRomanceChanceTooltip>
   <DateRomanceBonusTitle>每次愉快约会的浪漫加成（%）</DateRomanceBonusTitle>
   <DateRomanceBonusTooltip>两人之前的每次愉快约会为约会后的浪漫追求几率增加的百分比。默认值的例子：之前有2次愉快约会，且心情和好感都不错时，几率约为15%×2=30%。</DateRomanceBonusTooltip>
+  <DateCaughtFightChanceTitle>約會被撞見時打架 (%)</DateCaughtFightChanceTitle>
+  <DateCaughtFightChanceTooltip>當小人在伴侶會介意的情況下去約會時，伴侶無論身在何處都會得知此事，並對兩人的印象變差。如果伴侶親眼看到約會，會感到難過，約會也會結束。這是伴侶同時與兩人中現在更討厭的那一個打架的機率（依賴的小人總是找另一方）。機率取決於其攻擊性：最溫和的為零，最好鬥的加倍。設為0可關閉打架。</DateCaughtFightChanceTooltip>
 
   <PrintDebugInfoTitle>输出调试信息</PrintDebugInfoTitle>
   <PrintDebugInfoTooltip>将 Psychology 的决定和几率（约会、追求、约会后的浪漫追求、临时约会中的出轨）写入日志，以 [Psychology] 开头。适用于测试或报告问题；正常游戏时请保持关闭。开启开发者模式时，殖民者还会有一个“DEV: Romance”按钮，可强制进行约会和临时约会。</PrintDebugInfoTooltip>

@@ -30,6 +30,8 @@
   <DateReasonAway>{0_labelShort} jest {0_gender ? nieobecny : nieobecna}</DateReasonAway>
   <DateReasonLeft>{0_labelShort} {0_gender ? musiał : musiała} odejść</DateReasonLeft>
   <DateReasonBusy>{0_labelShort} jest {0_gender ? zajęty : zajęta}</DateReasonBusy>
+  <DateReasonCaught>{0_labelShort} ich przyłapał(a)</DateReasonCaught>
+  <DateCaughtFight>{PAWN1_labelShort} przyłapał(a) {PAWN2_labelShort} na randce i wszczął(-ęła) bójkę!</DateCaughtFight>
   <RitualDateWillClash>{PAWN_labelShort} ma randkę ({KIND}) z {PARTNER_labelShort} o {HOUR}:00 (za {IN}), w trakcie tego rytuału. Zostanie przesunięta lub odwołana, jeśli rytuał się przeciągnie.</RitualDateWillClash>
   <RitualDateMightClash>Randka ({KIND}) {PAWN_labelShort} z {PARTNER_labelShort} o {HOUR}:00 (za {IN}) może kolidować z tym rytuałem. Zostałaby przesunięta lub odwołana, jeśli rytuał się przeciągnie.</RitualDateMightClash>
   <ConversationStage>rozmowa na temat</ConversationStage>
@@ -39,4 +41,8 @@
   <DrugFreeDescriptionNoTrait>{PAWN_labelShort} żyje bez narkotyków.</DrugFreeDescriptionNoTrait>
   <EdBPrepareCarefullyPsycheTooltip>Wyświetl i edytuj psychikę tej postaci. Presety i zapisani koloniści z Prepare Carefully nie przechowują psychiki; po wczytaniu postać otrzymuje nową, losową psychikę.</EdBPrepareCarefullyPsycheTooltip>
   <ChildFreePregnancyApproach>{PAWN_labelShort} jest childfree i nie chce dzieci.</ChildFreePregnancyApproach>
+	<SocialFightCompatVeryHigh>{MESSAGE} A zwykle tak dobrze się dogadują!</SocialFightCompatVeryHigh>
+	<SocialFightCompatHigh>{MESSAGE} Zwykle się dogadują.</SocialFightCompatHigh>
+	<SocialFightCompatLow>{MESSAGE} Nigdy się specjalnie nie dogadywali.</SocialFightCompatLow>
+	<SocialFightCompatVeryLow>{MESSAGE} Nie znoszą się nawzajem.</SocialFightCompatVeryLow>
 </LanguageData>

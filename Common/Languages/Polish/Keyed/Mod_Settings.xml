@@ -18,7 +18,7 @@
   <ConversationDurationTitle>Czas pamiętania rozmów</ConversationDurationTitle>
   <ConversationDurationTooltip>Jak długo ludzie pamiętają rozmowy. Domyślnie 60 dni, czyli rok. Minimum to 15 dni, jeden kwartał, a maksimum 180 dni, trzy lata. Mniejsza wartość sprawia, że relacje między kolonistami są bardziej ulotne, a większa, że trwalsze. Wymaga ponownego uruchomienia.</ConversationDurationTooltip>
   <ConvoMaxOpinionChangeTitle>Maks. zmiana opinii na rozmowę</ConvoMaxOpinionChangeTitle>
-  <ConvoMaxOpinionChangeTooltip>Największa zmiana opinii, jaką może wywołać jedna rozmowa (domyślnie 40). Wyższe wartości sprawiają, że rozmowy znaczą więcej.</ConvoMaxOpinionChangeTooltip>
+  <ConvoMaxOpinionChangeTooltip>Największa zmiana opinii, jaką może wywołać jedna rozmowa (domyślnie 18). Każda rozmowa liczy się według tego, jak bardzo obie osoby do siebie pasują i czy zgadzają się w danym temacie. Pamiętanych jest 10 ostatnich rozmów z każdą osobą, więc z czasem opinia z rozmów odpowiada ich dopasowaniu. Wyższe wartości sprawiają, że rozmowy znaczą więcej.</ConvoMaxOpinionChangeTooltip>
   <ConvoMeanHoursTitle>Oczekiwana długość rozmów</ConvoMeanHoursTitle>
   <ConvoMeanHoursTooltip>Średnia długość rozmowy w godzinach (domyślnie 1,3).</ConvoMeanHoursTooltip>
   <ConvoTimeScaleHoursTitle>Skala czasowa rozmów</ConvoTimeScaleHoursTitle>
@@ -83,6 +83,8 @@
   <DateRomanceChanceTooltip>Szansa, że randka zapoznawcza udana dla obojga zakończy się tym, że jedno poprosi drugie o bycie kochankami (zwykła próba romansu, która nadal może się nie udać). Skalowana od x0,5 do x1,5 przez ich nastrój i od x0,5 do x2 przez wzajemną opinię; brak szansy, jeśli któraś opinia jest poniżej minimalnej opinii do romansu.</DateRomanceChanceTooltip>
   <DateRomanceBonusTitle>Premia do romansu za udaną randkę (%)</DateRomanceBonusTitle>
   <DateRomanceBonusTooltip>Ile każda wcześniejsza udana randka pary dodaje do szansy na romans po randce, jako procent tej szansy. Przykład z wartościami domyślnymi: po 2 wcześniejszych udanych randkach, przy dobrym nastroju i dobrych opiniach, szansa wynosi 15% x 2 = 30%.</DateRomanceBonusTooltip>
+  <DateCaughtFightChanceTitle>Bójki o przyłapane randki (%)</DateCaughtFightChanceTitle>
+  <DateCaughtFightChanceTooltip>Gdy pionek idzie na randkę, choć jego partner miałby coś przeciwko, partner dowiaduje się o tym, gdziekolwiek jest, i gorzej myśli o obojgu. Jeśli partner zobaczy randkę, jest zdenerwowany i randka się kończy. To szansa, że wszczyna też bójkę z tym z dwojga, kogo teraz mniej lubi (współuzależnieni zawsze atakują tę drugą osobę). Zależy od tego, jak bardzo jest agresywny: zero dla najłagodniejszych, podwójna dla najbardziej agresywnych. Ustaw 0, aby wyłączyć bójki.</DateCaughtFightChanceTooltip>
   <PrintDebugInfoTitle>Pokaż informacje debugowania</PrintDebugInfoTitle>
   <PrintDebugInfoTooltip>Zapisuje w logu decyzje i szanse Psychology (randki, zaloty, romans po randkach, zdrady w przygodach) z prefiksem [Psychology]. Przydatne do testów i zgłaszania błędów; w zwykłej grze zostaw wyłączone. W trybie deweloperskim koloniści mają też przycisk „DEV: Romance” do wymuszania randek i przygód.</PrintDebugInfoTooltip>
 </LanguageData>

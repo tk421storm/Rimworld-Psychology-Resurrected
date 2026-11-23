@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_ConceivedChild.label>a conçu un enfant</Psychology_ConceivedChild.label>
+  <Psychology_ConceivedChild_NonPartner.label>a conçu un enfant avec un partenaire de passage</Psychology_ConceivedChild_NonPartner.label>
+  <Psychology_ConceivedChild_NonSpouse.label>a conçu un enfant hors mariage</Psychology_ConceivedChild_NonSpouse.label>
+  <Psychology_ConceivedChild_NotProgenitor.label>a conçu un enfant sans le géniteur</Psychology_ConceivedChild_NotProgenitor.label>
+  <Psychology_ProgenitorChildBorn.label>naissance de l'enfant du géniteur</Psychology_ProgenitorChildBorn.label>
+</LanguageData>

@@ -86,6 +86,26 @@ namespace Psychology
             return state != null && state != MentalStateDefOf.SocialFighting;
         }
 
+        // The partners of dater who mind dater going out with other (RomanceUtility.IsThisCheating), as for hookups
+        // (JobDriver_DoLovinCasual.NoticeCheating): not other itself, nobody dead or without a mood, and not those whose
+        // ideoligion approves of free love. Empty for a date night between partners.
+        public static List<Pawn> PartnersWhoMind(Pawn dater, Pawn other)
+        {
+            RomanceUtility.IsThisCheating(dater, other, out List<Pawn> cheatedOn);
+            cheatedOn.RemoveAll(p => p == other || p.Dead || p.needs?.mood == null
+                || (PreceptDefOfPsychology.Lovin_FreeApproved != null && p.Ideo?.HasPrecept(PreceptDefOfPsychology.Lovin_FreeApproved) == true));
+            return cheatedOn;
+        }
+
+        // watcher can see target right now: both on the same map, watcher awake, able to see and in their right mind (not
+        // downed, drafted or in a mental state), within range and with a clear line of sight.
+        public static bool CanSee(Pawn watcher, Pawn target, float range)
+        {
+            return watcher.Spawned && target.Spawned && watcher.Map == target.Map && !watcher.Downed && !watcher.Drafted
+                && !watcher.InMentalState && watcher.Awake() && watcher.health.capacities.CapableOf(PawnCapacityDefOf.Sight)
+                && watcher.Position.InHorDistOf(target.Position, range) && GenSight.LineOfSight(watcher.Position, target.Position, watcher.Map);
+        }
+
         // When a planned date starts (absolute ticks): the first time from `from` on that it's `hour` on the map, which is
         // the next day when that hour has already passed on `from`'s day (see Hediff_PlannedDate.Tick).
         public static int DateStartTick(int from, int hour, Map map)

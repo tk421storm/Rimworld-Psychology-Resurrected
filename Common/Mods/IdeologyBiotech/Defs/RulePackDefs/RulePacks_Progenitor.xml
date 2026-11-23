@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Default names for the progenitor role (Psychology.Precept_Progenitor sets supremeGender to the ideoligion's
+       supreme gender: Female, Male or None). -->
+  <RulePackDef>
+    <defName>Psychology_NamerRoleProgenitor</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_roleName(supremeGender==Female)->[motherName]</li>
+        <li>r_roleName(supremeGender==Male)->[fatherName]</li>
+        <li>r_roleName(supremeGender==None)->[parentName]</li>
+
+        <li>motherName->holy mother</li>
+        <li>motherName->great mother</li>
+        <li>motherName->all-mother</li>
+        <li>motherName->blessed mother</li>
+        <li>motherName->first mother</li>
+        <li>motherName->mother of many</li>
+        <li>motherName->[keyDeity]'s chosen mother</li>
+
+        <li>fatherName->holy father</li>
+        <li>fatherName->great father</li>
+        <li>fatherName->all-father</li>
+        <li>fatherName->blessed father</li>
+        <li>fatherName->first father</li>
+        <li>fatherName->father of many</li>
+        <li>fatherName->[keyDeity]'s chosen father</li>
+
+        <li>parentName->progenitor</li>
+        <li>parentName->holy parent</li>
+        <li>parentName->lifegiver</li>
+        <li>parentName->life-bringer</li>
+        <li>parentName->keeper of the line</li>
+        <li>parentName->bearer of the line</li>
+        <li>parentName->[memeAdjective] progenitor</li>
+        <li>parentName->progenitor of [keyDeity]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+</Defs>

@@ -468,6 +468,49 @@
 		</stages>
 	</ThoughtDef>
 
+	<!-- Cheating dates (LordJob_Date): a partner who minds hears of the date wherever they are (an opinion of each dater),
+	     and is upset if they see it. Lighter than vanilla's "cheated on me", since there was no lovin'. -->
+	<ThoughtDef>
+		<defName>DatedBehindMyBack</defName>
+		<thoughtClass>Thought_MemorySocial</thoughtClass>
+		<durationDays>20.0</durationDays>
+		<stackLimit>300</stackLimit>
+		<stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+		<stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+		<stages>
+			<li>
+				<label>went on a date behind my back</label>
+				<baseOpinionOffset>-20</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+	<ThoughtDef>
+		<defName>DatedMyPartner</defName>
+		<thoughtClass>Thought_MemorySocial</thoughtClass>
+		<durationDays>30.0</durationDays>
+		<stackLimit>300</stackLimit>
+		<stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+		<stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+		<stages>
+			<li>
+				<label>went on a date with my partner</label>
+				<baseOpinionOffset>-25</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+	<ThoughtDef>
+		<defName>SawPartnerOnDate</defName>
+		<durationDays>3.0</durationDays>
+		<stackLimit>1</stackLimit>
+		<stages>
+			<li>
+				<label>saw {0} on a date</label>
+				<description>I saw them together with my own eyes.</description>
+				<baseMoodEffect>-8</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
 	<!-- Hugs (Psychology.InteractionWorker_Hug). While either memory lasts, that pair won't try again. -->
 	<ThoughtDef>
 		<defName>Hug</defName>

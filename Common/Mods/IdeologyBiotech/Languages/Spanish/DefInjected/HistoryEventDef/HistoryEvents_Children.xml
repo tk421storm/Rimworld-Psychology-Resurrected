@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_ConceivedChild.label>concibió un hijo</Psychology_ConceivedChild.label>
+  <Psychology_ConceivedChild_NonPartner.label>concibió un hijo con una pareja ocasional</Psychology_ConceivedChild_NonPartner.label>
+  <Psychology_ConceivedChild_NonSpouse.label>concibió un hijo fuera del matrimonio</Psychology_ConceivedChild_NonSpouse.label>
+  <Psychology_ConceivedChild_NotProgenitor.label>concibió un hijo sin el progenitor</Psychology_ConceivedChild_NotProgenitor.label>
+  <Psychology_ProgenitorChildBorn.label>nació el hijo del progenitor</Psychology_ProgenitorChildBorn.label>
+</LanguageData>

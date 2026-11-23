@@ -46,6 +46,10 @@
   <RebuffedMyDateRequest.stages.0.label>recusou meu encontro</RebuffedMyDateRequest.stages.0.label>
   <HungOut.stages.0.label>passamos tempo juntos</HungOut.stages.0.label>
   <MissedDate.stages.0.label>faltou ao nosso encontro</MissedDate.stages.0.label>
+  <DatedBehindMyBack.stages.0.label>saiu num encontro pelas minhas costas</DatedBehindMyBack.stages.0.label>
+  <DatedMyPartner.stages.0.label>saiu num encontro com meu parceiro</DatedMyPartner.stages.0.label>
+  <SawPartnerOnDate.stages.0.label>vi {0} num encontro</SawPartnerOnDate.stages.0.label>
+  <SawPartnerOnDate.stages.0.description>Eu vi os dois juntos com meus próprios olhos.</SawPartnerOnDate.stages.0.description>
   <Hug.stages.0.label>abraço com {0}</Hug.stages.0.label>
   <Hug.stages.0.description>Um bom abraço de alguém de quem gosto.</Hug.stages.0.description>
   <HugDeclined.stages.0.label>recusou meu abraço</HugDeclined.stages.0.label>

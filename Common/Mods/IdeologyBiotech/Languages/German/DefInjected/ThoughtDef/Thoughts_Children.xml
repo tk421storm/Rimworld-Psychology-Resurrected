@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Conceived_NonPartner.stages.0.label>flüchtige Zeugung</Psychology_Conceived_NonPartner.stages.0.label>
+  <Psychology_Conceived_NonPartner.stages.0.description>Ich habe ein Kind mit jemandem gezeugt, mit dem ich nicht einmal zusammen bin. So sollte ein Kind nicht auf die Welt kommen.</Psychology_Conceived_NonPartner.stages.0.description>
+  <Psychology_Conceived_NonPartner_Know.stages.0.label>flüchtige Zeugung</Psychology_Conceived_NonPartner_Know.stages.0.label>
+  <Psychology_Conceived_NonSpouse.stages.0.label>uneheliches Kind</Psychology_Conceived_NonSpouse.stages.0.label>
+  <Psychology_Conceived_NonSpouse.stages.0.description>Ich habe ein Kind außerhalb der Ehe gezeugt. Das ist falsch.</Psychology_Conceived_NonSpouse.stages.0.description>
+  <Psychology_Conceived_NonSpouse_Know.stages.0.label>uneheliches Kind</Psychology_Conceived_NonSpouse_Know.stages.0.label>
+  <Psychology_Conceived_NotProgenitor.stages.0.label>verbotenes Kind</Psychology_Conceived_NotProgenitor.stages.0.label>
+  <Psychology_Conceived_NotProgenitor.stages.0.description>Nur {ROLE_labelDef} darf Kinder zur Welt bringen, und ich habe trotzdem eines gezeugt.</Psychology_Conceived_NotProgenitor.stages.0.description>
+  <Psychology_Conceived_NotProgenitor_Know.stages.0.label>verbotenes Kind</Psychology_Conceived_NotProgenitor_Know.stages.0.label>
+  <Psychology_Conceived_Forbidden.stages.0.label>verbotene Zeugung</Psychology_Conceived_Forbidden.stages.0.label>
+  <Psychology_Conceived_Forbidden.stages.0.description>Ich habe ein Kind gezeugt. Das hätte nie passieren dürfen.</Psychology_Conceived_Forbidden.stages.0.description>
+  <Psychology_Conceived_Forbidden_Know.stages.0.label>verbotene Zeugung</Psychology_Conceived_Forbidden_Know.stages.0.label>
+  <Psychology_ProgenitorChildBorn.stages.0.label>Kind des Progenitors</Psychology_ProgenitorChildBorn.stages.0.label>
+  <Psychology_ProgenitorChildBorn.stages.0.description>{ROLE_labelDef} hat ein neues Kind zur Welt gebracht. Unsere Zukunft ist gesichert.</Psychology_ProgenitorChildBorn.stages.0.description>
+  <Psychology_ProgenitorHolder.stages.0.label>auserwählt, unsere Zukunft zu tragen</Psychology_ProgenitorHolder.stages.0.label>
+  <Psychology_ProgenitorHolder.stages.0.description>Mir wurde anvertraut, die nächste Generation zur Welt zu bringen. Das habe ich mir immer gewünscht.</Psychology_ProgenitorHolder.stages.0.description>
+  <Psychology_ProgenitorHolder.stages.1.label>eine ungewollte Berufung</Psychology_ProgenitorHolder.stages.1.label>
+  <Psychology_ProgenitorHolder.stages.1.description>Alle zählen darauf, dass ich Kinder bekomme, und ich weiß nicht einmal, ob ich welche will.</Psychology_ProgenitorHolder.stages.1.description>
+  <Psychology_NoProgenitor.stages.0.label>ohne {ROLE_label}</Psychology_NoProgenitor.stages.0.label>
+  <Psychology_NoProgenitor.stages.0.description>Wir haben niemanden als {ROLE_label}. Wer bringt die nächste Generation zur Welt?</Psychology_NoProgenitor.stages.0.description>
+  <Psychology_LongingForChildren.stages.0.label>Kinderwunsch</Psychology_LongingForChildren.stages.0.label>
+  <Psychology_LongingForChildren.stages.0.description>Ich wünsche mir eigene Kinder, aber unser Glaube erlaubt es nicht.</Psychology_LongingForChildren.stages.0.description>
+  <Psychology_LongingForChildren.stages.1.label>Kinderwunsch</Psychology_LongingForChildren.stages.1.label>
+  <Psychology_LongingForChildren.stages.1.description>Ich wünsche mir eigene Kinder, aber unser Glaube erlaubt es nicht.</Psychology_LongingForChildren.stages.1.description>
+</LanguageData>

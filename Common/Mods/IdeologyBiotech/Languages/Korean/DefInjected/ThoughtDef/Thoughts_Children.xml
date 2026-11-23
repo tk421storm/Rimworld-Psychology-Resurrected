@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Conceived_NonPartner.stages.0.label>가벼운 임신</Psychology_Conceived_NonPartner.stages.0.label>
+  <Psychology_Conceived_NonPartner.stages.0.description>사귀지도 않는 사람과 아이를 가졌어. 아이는 이렇게 세상에 오면 안 되는데.</Psychology_Conceived_NonPartner.stages.0.description>
+  <Psychology_Conceived_NonPartner_Know.stages.0.label>가벼운 임신</Psychology_Conceived_NonPartner_Know.stages.0.label>
+  <Psychology_Conceived_NonSpouse.stages.0.label>혼외 자식</Psychology_Conceived_NonSpouse.stages.0.label>
+  <Psychology_Conceived_NonSpouse.stages.0.description>결혼하지 않고 아이를 가졌어. 잘못된 일이야.</Psychology_Conceived_NonSpouse.stages.0.description>
+  <Psychology_Conceived_NonSpouse_Know.stages.0.label>혼외 자식</Psychology_Conceived_NonSpouse_Know.stages.0.label>
+  <Psychology_Conceived_NotProgenitor.stages.0.label>금지된 아이</Psychology_Conceived_NotProgenitor.stages.0.label>
+  <Psychology_Conceived_NotProgenitor.stages.0.description>{ROLE_labelDef}만이 아이를 세상에 내보낼 수 있는데, 그래도 아이를 가지고 말았어.</Psychology_Conceived_NotProgenitor.stages.0.description>
+  <Psychology_Conceived_NotProgenitor_Know.stages.0.label>금지된 아이</Psychology_Conceived_NotProgenitor_Know.stages.0.label>
+  <Psychology_Conceived_Forbidden.stages.0.label>금지된 임신</Psychology_Conceived_Forbidden.stages.0.label>
+  <Psychology_Conceived_Forbidden.stages.0.description>아이를 가졌어. 절대 있어서는 안 될 일이었는데.</Psychology_Conceived_Forbidden.stages.0.description>
+  <Psychology_Conceived_Forbidden_Know.stages.0.label>금지된 임신</Psychology_Conceived_Forbidden_Know.stages.0.label>
+  <Psychology_ProgenitorChildBorn.stages.0.label>시조의 아이</Psychology_ProgenitorChildBorn.stages.0.label>
+  <Psychology_ProgenitorChildBorn.stages.0.description>{ROLE_labelDef}(이)가 새 아이를 세상에 내보냈어. 우리의 미래는 든든해.</Psychology_ProgenitorChildBorn.stages.0.description>
+  <Psychology_ProgenitorHolder.stages.0.label>우리의 미래를 짊어질 자</Psychology_ProgenitorHolder.stages.0.label>
+  <Psychology_ProgenitorHolder.stages.0.description>다음 세대를 세상에 내보내는 일을 맡았어. 내가 늘 바라던 일이야.</Psychology_ProgenitorHolder.stages.0.description>
+  <Psychology_ProgenitorHolder.stages.1.label>원치 않는 소명</Psychology_ProgenitorHolder.stages.1.label>
+  <Psychology_ProgenitorHolder.stages.1.description>모두가 내가 아이를 낳길 기대하는데, 난 아이를 원하는지조차 모르겠어.</Psychology_ProgenitorHolder.stages.1.description>
+  <Psychology_NoProgenitor.stages.0.label>{ROLE_label} 없음</Psychology_NoProgenitor.stages.0.label>
+  <Psychology_NoProgenitor.stages.0.description>우리에겐 {ROLE_label}(이)가 없어. 누가 다음 세대를 세상에 내보내지?</Psychology_NoProgenitor.stages.0.description>
+  <Psychology_LongingForChildren.stages.0.label>아이에 대한 갈망</Psychology_LongingForChildren.stages.0.label>
+  <Psychology_LongingForChildren.stages.0.description>내 아이를 갖고 싶지만, 우리 신념이 허락하지 않아.</Psychology_LongingForChildren.stages.0.description>
+  <Psychology_LongingForChildren.stages.1.label>아이에 대한 갈망</Psychology_LongingForChildren.stages.1.label>
+  <Psychology_LongingForChildren.stages.1.description>내 아이를 갖고 싶지만, 우리 신념이 허락하지 않아.</Psychology_LongingForChildren.stages.1.description>
+</LanguageData>

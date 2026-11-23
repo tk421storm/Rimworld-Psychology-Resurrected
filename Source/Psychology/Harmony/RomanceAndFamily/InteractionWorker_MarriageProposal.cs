@@ -15,6 +15,8 @@ namespace Psychology.Harmony;
 // 0.8 x (Romantic + Pure - 1) using relativistic addition in the -1..1 space (romantic, traditional pawns accept more).
 // With Kinsey on, the recipient's age-adjusted romantic drive shifts it again by 0.4 x (drive - 0.7), capped at +/-0.3:
 // neutral at a typical drive of 0.7, about +14 points at a 50% base for a very high drive, about -12 for a very low one.
+// A recipient whose ideoligion only allows children between spouses and who wants children gets up to +0.3 more
+// (ChildrenPrecept.ProposalAcceptShift; about +15 points at a 50% base).
 [HarmonyPatch(typeof(InteractionWorker_MarriageProposal), nameof(InteractionWorker_MarriageProposal.AcceptanceChance))]
 public static class InteractionWorker_MarriageProposal_AcceptanceChancePatch
 {
@@ -52,7 +54,28 @@ public static class InteractionWorker_MarriageProposal_AcceptanceChancePatch
             float driveShift = Mathf.Clamp(0.4f * (recipientComp.Sexuality.AdjustedRomanticDrive - 0.7f), -0.3f, 0.3f);
             num = PsycheHelper.RelativisticAddition(num, driveShift);
         }
+        float familyShift = ChildrenPrecept.ProposalAcceptShift(recipient);
+        if (familyShift > 0f)
+        {
+            num = PsycheHelper.RelativisticAddition(num, familyShift);
+        }
         __result = Mathf.Clamp01(0.5f * (1f + num));
+    }
+}
+
+// How often a pawn proposes to their lover: vanilla's weight, x up to 4 for a pawn whose ideoligion only allows
+// children between spouses and who wants children, less the more Independent they are (ChildrenPrecept.ProposalFactor:
+// 1 + 2 x strength x (1.5 - Independent)).
+[HarmonyPatch(typeof(InteractionWorker_MarriageProposal), nameof(InteractionWorker_MarriageProposal.RandomSelectionWeight))]
+public static class InteractionWorker_MarriageProposal_RandomSelectionWeightPatch
+{
+    [HarmonyPostfix]
+    public static void FamilyMotive(Pawn initiator, ref float __result)
+    {
+        if (__result > 0f)
+        {
+            __result *= ChildrenPrecept.ProposalFactor(initiator);
+        }
     }
 }
 

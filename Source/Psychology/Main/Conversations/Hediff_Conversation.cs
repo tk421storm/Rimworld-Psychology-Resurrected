@@ -215,15 +215,38 @@ public class Hediff_Conversation : HediffWithComps
     }
   }
 
+  // Share of a conversation's score from the pair's compatibility; the rest is agreement on the talk's topic.
+  private const float CompatibilityWeight = 0.6f;
+
   /// <summary>
-  /// Builds a one-off ThoughtDef holding the opinion change from this conversation. In outline:
-  ///   1. Agreement in [-1, 1] = SaddleShapeFunction(my rating, their rating) on the topic node. Close ratings agree, opposite
-  ///      ratings disagree; the more controversial the topic, the faster agreement turns into disagreement.
-  ///   2. A personality multiplier from Judgmental, Passionate (other), and depending on the sign Friendly/Trusting/Cool
-  ///      (positive) or Friendly/Aggressive/Polite (negative). Codependent pawns are extra sensitive to their lover.
-  ///   3. The size grows with |agreement| x multiplier x controversiality, the conversation length (relative to the
-  ///      "conversation time scale" setting) and a seeded random term, saturating at "max opinion change".
-  ///   4. Negative results are scaled down in colonies with fewer than 8 colonists (PopulationModifier).
+  /// Builds a one-off ThoughtDef holding the opinion change from this conversation:
+  ///   opinion = max opinion change x P x L(t) x clamp(score, -1, 1), score = 0.6 x C + 0.4 x A
+  ///   - C: the pair's personality compatibility (Pawn_PsycheTracker.PersonalityCompatibilityWith, -1 to 1, 0 = a
+  ///     typical pair). It decides where the pair's opinion from conversations settles over many talks.
+  ///   - A: agreement on this talk's topic, SaddleShapeFunction(my rating, their rating) in [-1, 1]. Close ratings agree,
+  ///     opposite ratings disagree; the more controversial the topic, the faster agreement turns into disagreement. It
+  ///     varies talk to talk, so a well-matched pair can still have a sour talk and the reverse.
+  ///   - P: a personality multiplier from Judgmental, Passionate (other), and depending on the sign of the score
+  ///     Friendly/Trusting/Cool (positive) or Friendly/Aggressive/Polite (negative). Codependent pawns are extra
+  ///     sensitive to their lover. About 1 for an average pair.
+  ///   - L(t) = 0.4 + 0.6 x (1 - e^-t), t the talk's length over the "conversation time scale" setting: a short chat
+  ///     counts 45%, an hour about 78% (default scale), a long talk nearly all of it.
+  ///   Negative results are scaled down in colonies with fewer than 8 colonists (PopulationModifier).
+  ///
+  /// Why compatibility and not just the topic: within one pair, agreement swings a lot from topic to topic (standard
+  /// deviation about 0.5), while pairs differ on average by much less (about 0.09). With topic agreement alone, the
+  /// remembered talks are mostly the luck of which topics came up: in a simulation of random pairs, 10 talks tracked
+  /// compatibility with a correlation of only 0.46 (0.66 after 30 talks), and 1 in 6 clearly matched or clearly
+  /// mismatched pairs ended up on the wrong side of zero. With 0.6 x C + 0.4 x A it is 0.96, and the topic still gives
+  /// each talk its own flavour. (The old formula also added a random term and a length bonus regardless of agreement,
+  /// so nearly every talk was +/-10 to 25 whatever the pair.)
+  ///
+  /// Scale: TryGainThought keeps a pair's 10 most recent talks, so their total is about
+  ///   10 talks x max opinion change x average L (about 0.79 at the default lengths) x average score per point of C
+  ///   (0.6 + 0.4 x 0.27 = about 0.71, since a pair's average topic agreement is about 0.27 x C - 0.03).
+  /// With the default max opinion change of 18 that is about 100 x C: a perfectly matched pair that talks often ends
+  /// up around +100 from conversations, a C of 0.5 around +50, a C of -0.5 around -50. Pairs who have talked fewer
+  /// than 10 times get proportionally less, and P moves individual pawns up or down a little.
   /// </summary>
   private ThoughtDef CreateSocialThought(out float opinionMod)
   {
@@ -242,8 +265,10 @@ public class Hediff_Conversation : HediffWithComps
     float opin2 = Mathf.Clamp01(PsycheHelper.Comp(otherPawn).Psyche.GetPersonalityRating(topic));
 
     float controversiality = topic.controversiality;
-    // Baseline opinion modifier ranges from -1 to +1. It's expected value should be positive for low controversiality (less than 1), and negative otherwise
-    float opinionModRaw = PsycheHelper.SaddleShapeFunction(opin1, opin2, 1f - 0.5f * controversiality, 4f * controversiality * controversiality);
+    // Agreement on the topic, -1 to +1. Its expected value is positive for low controversiality (less than 1), and negative otherwise
+    float topicAgreement = PsycheHelper.SaddleShapeFunction(opin1, opin2, 1f - 0.5f * controversiality, 4f * controversiality * controversiality);
+    float compatibility = PsycheHelper.Comp(pawn).Psyche.PersonalityCompatibilityWith(otherPawn);
+    float score = CompatibilityWeight * compatibility + (1f - CompatibilityWeight) * topicAgreement;
 
     Pawn_PsycheTracker pawnPT = PsycheHelper.Comp(pawn).Psyche;
     float pawnJudgmental = -0.5f + pawnPT.GetPersonalityRating(PersonalityNodeDefOf.Judgmental);
@@ -264,9 +289,9 @@ public class Hediff_Conversation : HediffWithComps
     // All conversations are affected by how passionate the other pawn is
     personalityModifier += 0.5f * otherPawnPassionate;
 
-    bool opinionModRawPositive = opinionModRaw > 0f;
+    bool positive = score > 0f;
     // Positive opinions
-    if (opinionModRawPositive)
+    if (positive)
     {
       // Positive opinions are enhanced by how Friendly the pawn is
       personalityModifier += pawnFriendly;
@@ -303,24 +328,14 @@ public class Hediff_Conversation : HediffWithComps
     // For example, if personalityModifier = -2, i.e. a 200% decrease, opinionMod will be 1/3 of its original value. Note that a 200% increase of 1/3 is 1.
     float personalityMultiplier = personalityModifier > 0f ? 1f + personalityModifier : 1f / (1f - personalityModifier);
 
-    float x = personalityMultiplier * (0.25f + controversiality * controversiality) * Mathf.Abs(opinionModRaw);
-    float t = ((float)ageTicks) / ((float)GenDate.TicksPerHour);
-    float r = Rand.ValueSeeded(PsycheHelper.PawnSeed(pawn) + PsycheHelper.PawnSeed(otherPawn) + topic.GetHashCode());
+    float t = ((float)ageTicks) / ((float)GenDate.TicksPerHour) / PsychologySettings.convoTimeScaleHours;
+    float length = 0.4f + 0.6f * Func(t);
+    float y = PsychologySettings.convoMaxOpinionChange * length * Mathf.Min(1f, personalityMultiplier * Mathf.Abs(score));
 
-    t /= PsychologySettings.convoTimeScaleHours;
-
-    float yr = 5f;
-    float y0x = 10f;
-    float y0t = 5f;
-    float y1 = 10f;
-    float y2 = 10f;
-
-    // Added time minimum to baseline to opinionMod because conversations often end very quickly
-    float y = yr * r + y0x * Func(x) + y0t * Func(t) + y1 * Func(x) * Func(t) + y2 * Func(x * (1f + t));
-    y *= PsychologySettings.convoMaxOpinionChange / (yr + y0x + y0t + y1 + y2);
-
-    // In low-population colonies, pawns will put aside their differences.
-    opinionMod = opinionModRawPositive ? Mathf.Ceil(y) : -Mathf.Ceil(y * PopulationModifier);
+    // In low-population colonies, pawns will put aside their differences. At least 1 either way, so a talk always counts.
+    opinionMod = positive ? Mathf.Max(1f, Mathf.Round(y)) : -Mathf.Max(1f, Mathf.Round(y * PopulationModifier));
+    if (PsychologyDebug.Enabled)
+      PsychologyDebug.Log($"Conversation {pawn} -> {otherPawn} about {topic.defName}, {t * PsychologySettings.convoTimeScaleHours:0.00} h: {CompatibilityWeight:0.0} x compatibility {compatibility:0.00} + {1f - CompatibilityWeight:0.0} x topic {topicAgreement:0.00} = {score:0.00}, x personality {personalityMultiplier:0.00} x length {length:0.00} -> {opinionMod:+0;-0}");
 
     stage.label = "ConversationStage".Translate() + " " + convoTopic;
     stage.baseOpinionOffset = opinionMod;
@@ -354,32 +369,16 @@ public class Hediff_Conversation : HediffWithComps
     PsychologyDebug.Log($"{this.pawn} and {this.otherPawn} talked for {ageTicks / (float)GenDate.TicksPerHour:0.00} h: +{amount:P1} intimacy each");
   }
 
-  // Keeps at most ~10 conversation memories per pair: once full, a new one is only added if it's stronger than the
-  // strongest of the overflow, and the overflow memories are expired; the 9 strongest are kept.
+  // Keeps the 10 most recent conversation memories per pair: once full, the oldest are expired to make room, so the
+  // pair's total is a moving average of their recent talks (keeping the strongest instead picked out the extremes).
+  // Always adds the new memory and returns true.
   private bool TryGainThought(ThoughtDef def, int opinionOffset)
   {
-    ThoughtStage stage = def.stages.First();
-    IEnumerable<Thought_MemorySocialDynamic> convoMemories;
-    /* The more they know about someone, the less likely small thoughts are to have an impact on their opinion.
-     * This helps declutter the Social card without preventing pawns from having conversations.
-     * They just won't change their mind about the colonist as a result.
-     */
-
-    float totalThoughtOpinion = PsycheHelper.Comp(pawn).Psyche.TotalThoughtOpinion(this.otherPawn, out convoMemories);
-    int maxConvoOpinions = 10;
-
-    if (convoMemories.EnumerableCount() < maxConvoOpinions)
-    {
-      this.pawn.needs.mood.thoughts.memories.TryGainMemory(def, this.otherPawn);
-      return true;
-    }
-    List<Thought_MemorySocialDynamic> removedMemories = convoMemories.OrderByDescending(m => Mathf.Abs(m.OpinionOffset())).Skip(maxConvoOpinions - 1).ToList();
-
-    Thought_MemorySocialDynamic lastMemory = removedMemories.MaxBy(m => Mathf.Abs(m.OpinionOffset()));
-    if (Mathf.Abs(opinionOffset) < Mathf.Abs(lastMemory.OpinionOffset()))
-    {
-      return false;
-    }
+    const int maxConvoOpinions = 10;
+    PsycheHelper.Comp(pawn).Psyche.TotalThoughtOpinion(this.otherPawn, out IEnumerable<Thought_MemorySocialDynamic> convoMemories);
+    // Skip memories already expired below but not yet cleaned up by the memory handler.
+    List<Thought_MemorySocialDynamic> removedMemories = convoMemories.Where(m => m.age < m.DurationTicks)
+      .OrderBy(m => m.age).Skip(maxConvoOpinions - 1).ToList();
     this.pawn.needs.mood.thoughts.memories.TryGainMemory(def, this.otherPawn);
 
     foreach (Thought_MemorySocialDynamic m in removedMemories)

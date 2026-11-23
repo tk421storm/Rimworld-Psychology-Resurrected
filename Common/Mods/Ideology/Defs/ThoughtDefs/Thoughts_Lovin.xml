@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Vanilla's strict spouse-only lovin' precept (Patches/LovinPrecept.xml): unmarried members with a high (stage 1)
+       or extreme (stage 2) sex drive. Psychology.ThoughtWorker_Precept_LongingForLovin. -->
+  <ThoughtDef>
+    <defName>Psychology_LongingForLovin</defName>
+    <workerClass>Psychology.ThoughtWorker_Precept_LongingForLovin</workerClass>
+    <developmentalStageFilter>Adult</developmentalStageFilter>
+    <doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+    <stages>
+      <li>
+        <label>longing for lovin'</label>
+        <description>I want someone to share a bed with, but our beliefs say I have to be married first.</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>longing for lovin'</label>
+        <description>I can't stop thinking about it. Our beliefs say I have to be married first, and I don't know how much longer I can wait.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

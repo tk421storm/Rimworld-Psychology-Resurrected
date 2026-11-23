@@ -316,6 +316,7 @@ public static class SettingsWindowUtility{
       FloatSliderEntry(nameof(PsychologySettings.dateOpinionBad), -PsychologySettings.dateOpinionMax, 0f, 0);
       FloatSliderEntry(nameof(PsychologySettings.dateRomanceChance), 0f, 100f, 0);
       FloatSliderEntry(nameof(PsychologySettings.dateRomanceBonus), 0f, 100f, 0);
+      FloatSliderEntry(nameof(PsychologySettings.dateCaughtFightChance), 0f, 100f, 0);
     }
 
     if (Widgets.ButtonText(buttonRect, "Conversations"))

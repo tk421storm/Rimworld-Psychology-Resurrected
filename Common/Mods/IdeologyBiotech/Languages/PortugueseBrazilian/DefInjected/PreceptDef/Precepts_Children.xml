@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Children_Free.label>livre</Psychology_Children_Free.label>
+  <Psychology_Children_Free.description>Qualquer um pode ter filhos, com quem quiser.</Psychology_Children_Free.description>
+  <Psychology_Children_PartnersOnly.label>só com parceiros</Psychology_Children_PartnersOnly.label>
+  <Psychology_Children_PartnersOnly.description>Filhos devem nascer de um casal que compartilha a vida. Ter um filho com um parceiro casual é errado. Os membros evitam a gravidez, exceto com um amante, noivo(a) ou cônjuge.</Psychology_Children_PartnersOnly.description>
+  <Psychology_Children_PartnersOnly.comps.0.description>Concebeu um filho com um parceiro casual</Psychology_Children_PartnersOnly.comps.0.description>
+  <Psychology_Children_SpousesOnly.label>só cônjuges</Psychology_Children_SpousesOnly.label>
+  <Psychology_Children_SpousesOnly.description>Filhos só devem nascer dentro do casamento. Os membros evitam a gravidez, exceto com o cônjuge.</Psychology_Children_SpousesOnly.description>
+  <Psychology_Children_SpousesOnly.comps.0.description>Concebeu um filho fora do casamento</Psychology_Children_SpousesOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.label>só o progenitor</Psychology_Children_ProgenitorOnly.label>
+  <Psychology_Children_ProgenitorOnly.description>A próxima geração é confiada a uma única pessoa escolhida. Ninguém mais deve ter filhos. Apenas o progenitor e seus parceiros tentam ter filhos; todos os outros evitam a gravidez.</Psychology_Children_ProgenitorOnly.description>
+  <Psychology_Children_ProgenitorOnly.comps.0.description>Concebeu um filho sem o progenitor</Psychology_Children_ProgenitorOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.comps.2.description>O progenitor teve um filho</Psychology_Children_ProgenitorOnly.comps.2.description>
+  <Psychology_Children_ProgenitorOnly.comps.3.description>Ser o progenitor</Psychology_Children_ProgenitorOnly.comps.3.description>
+  <Psychology_Children_ProgenitorOnly.comps.4.description>Querer filhos</Psychology_Children_ProgenitorOnly.comps.4.description>
+  <Psychology_Children_ProgenitorOnly.comps.5.description>Sem progenitor</Psychology_Children_ProgenitorOnly.comps.5.description>
+  <Psychology_Children_Forbidden.label>proibidos</Psychology_Children_Forbidden.label>
+  <Psychology_Children_Forbidden.description>Ninguém deve trazer uma criança ao mundo pelo próprio corpo. Os membros sempre evitam a gravidez.</Psychology_Children_Forbidden.description>
+  <Psychology_Children_Forbidden.comps.0.description>Concebeu um filho</Psychology_Children_Forbidden.comps.0.description>
+  <Psychology_Children_Forbidden.comps.2.description>Querer filhos</Psychology_Children_Forbidden.comps.2.description>
+  <Psychology_IdeoRole_Progenitor.label>progenitor</Psychology_IdeoRole_Progenitor.label>
+  <Psychology_IdeoRole_Progenitor.description>A pessoa escolhida para trazer a próxima geração ao mundo. Apenas o progenitor e seus parceiros podem ter filhos.</Psychology_IdeoRole_Progenitor.description>
+</LanguageData>

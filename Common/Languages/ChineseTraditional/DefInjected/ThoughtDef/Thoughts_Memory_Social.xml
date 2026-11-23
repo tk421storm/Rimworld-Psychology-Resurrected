@@ -22,6 +22,10 @@
   <WentOnDate.stages.0.label>参加约会</WentOnDate.stages.0.label>
   <HungOut.stages.0.label>一起游玩</HungOut.stages.0.label>
   <MissedDate.stages.0.label>放了鸽子</MissedDate.stages.0.label>
+  <DatedBehindMyBack.stages.0.label>背著我去約會</DatedBehindMyBack.stages.0.label>
+  <DatedMyPartner.stages.0.label>和我的伴侶約會</DatedMyPartner.stages.0.label>
+  <SawPartnerOnDate.stages.0.label>看到{0}在約會</SawPartnerOnDate.stages.0.label>
+  <SawPartnerOnDate.stages.0.description>我親眼看到他們在一起。</SawPartnerOnDate.stages.0.description>
 
   <DateWentWell.stages.0.label>愉快的约会</DateWentWell.stages.0.label>
   <DateWentBadly.stages.0.label>糟糕的约会</DateWentBadly.stages.0.label>

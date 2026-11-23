@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- Strict spouse-only lovin': unmarried members with a high sex drive long for lovin' (Thoughts_Lovin.xml). -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PreceptDef[defName="Lovin_SpouseOnly_Strict"]/comps</xpath>
+    <value>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>Psychology_LongingForLovin</thought>
+        <description>Unmarried, with a high sex drive</description>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

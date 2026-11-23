@@ -14,8 +14,8 @@ namespace Psychology;
 ///     (Romantic, Compassionate, Pure and Nostalgic raise it; Independent, Adventurous and Ambitious lower it);
 ///   - Matriarch/Patriarch: squeezed into 0.8-1; Child-free: squeezed into 0-0.15.
 /// With Biotech, each pawn has their own pregnancy approach, the same towards anyone (PersonalApproach: avoid, normal or
-/// try for a baby, from the family drive), which their ideology may change for a given partner (IdeoApproach, a hook
-/// for a precept to come), and each pairing gets the more careful of the two (PairApproach). It's set the first time
+/// try for a baby, from the family drive), which their ideology may change for a given partner (IdeoApproach, the
+/// "children" precept in ChildrenPrecept), and each pairing gets the more careful of the two (PairApproach). It's set the first time
 /// anything reads a pairing's approach (OnApproachRead, from a Harmony postfix), so it also covers hookups and other
 /// mods' pairings, and is brought up to date every 12 hours (UpdatePregnancyApproaches, from PsychologyGameComponent)
 /// and right before each pregnancy roll (the PregnancyChanceForPartners prefix), unless the player has changed it
@@ -130,17 +130,32 @@ public static class FamilyUtility
     return IsChildFree(pawn) ? personal : IdeoApproach(pawn, partner, personal);
   }
 
-  // Hook for an ideological precept on having children (to come: e.g. only with a spouse). Takes the pawn's own
-  // approach and returns what their ideology asks for with this partner. Every approach Psychology sets goes through
-  // here (PairApproach, used by the first read, the 12-hourly pass and the refresh before each pregnancy roll). No
-  // precept yet, so it's unchanged.
+  // The "children" precept (ChildrenPrecept): takes the pawn's own approach and returns what their ideoligion asks for
+  // with this partner, avoid when it doesn't allow children with them. Every approach Psychology sets goes through here
+  // (PairApproach, used by the first read, the 12-hourly pass and the refresh before each pregnancy roll).
   public static PregnancyApproach IdeoApproach(Pawn pawn, Pawn partner, PregnancyApproach personal)
   {
     if (!ModsConfig.IdeologyActive || pawn.Ideo == null)
     {
       return personal;
     }
-    return personal;
+    return ChildrenPrecept.Allows(ChildrenPrecept.RuleFor(pawn.Ideo), pawn, partner) ? personal : PregnancyApproach.AvoidPregnancy;
+  }
+
+  // For the debug log: the ideoligion's verdict on this pair, e.g. "spouses only -> avoid (not spouses)".
+  public static string IdeoVerdict(Pawn pawn, Pawn partner)
+  {
+    ChildrenPrecept.Rule rule = ChildrenPrecept.RuleFor(pawn.Ideo);
+    if (!ModsConfig.IdeologyActive || rule == ChildrenPrecept.Rule.Free)
+    {
+      return "";
+    }
+    if (ChildrenPrecept.Allows(rule, pawn, partner))
+    {
+      return $"; {pawn.LabelShort}'s ideoligion: {ChildrenPrecept.Label(rule)} -> allowed";
+    }
+    string why = rule == ChildrenPrecept.Rule.PartnersOnly ? "not partners" : rule == ChildrenPrecept.Rule.SpousesOnly ? "not spouses" : rule == ChildrenPrecept.Rule.ProgenitorOnly ? "not the progenitor and their partner" : "no one";
+    return $"; {pawn.LabelShort}'s ideoligion: {ChildrenPrecept.Label(rule)} -> avoid ({why})";
   }
 
   // A pair's approach: the more careful of their two (avoid, then normal, then trying), so someone who avoids
@@ -252,7 +267,7 @@ public static class FamilyUtility
     }
     bool chosen = PsycheHelper.Comp(woman).Sexuality.pregnancyApproachChoices.TryGetValue(man, out PregnancyApproach lastChoice);
     string source = !chosen ? "not chosen by them" : lastChoice == current ? "their choice" : $"player's choice (they chose {lastChoice})";
-    PsychologyDebug.Log($"Pregnancy roll for {woman} and {man}: {current}, {source} ({woman.LabelShort} wants {ApproachWith(woman, man)}, drive {ApproachDrive(woman):0.00} with {ChildCount(woman, youngOnly: true)} young child(ren); {man.LabelShort} wants {ApproachWith(man, woman)}, drive {ApproachDrive(man):0.00} with {ChildCount(man, youngOnly: true)} young child(ren))");
+    PsychologyDebug.Log($"Pregnancy roll for {woman} and {man}: {current}, {source} ({woman.LabelShort} wants {ApproachWith(woman, man)}, drive {ApproachDrive(woman):0.00} with {ChildCount(woman, youngOnly: true)} young child(ren); {man.LabelShort} wants {ApproachWith(man, woman)}, drive {ApproachDrive(man):0.00} with {ChildCount(man, youngOnly: true)} young child(ren){IdeoVerdict(woman, man)}{IdeoVerdict(man, woman)})");
   }
 
   // Love partners plus everyone the pawn already has an approach for.
@@ -267,6 +282,20 @@ public static class FamilyUtility
     return partners.Where(p => p != null && !p.Dead && p != pawn).Distinct().ToList();
   }
 
+  // The "children" precept's push towards a partner and marriage, for the report.
+  private static string MotiveReport(Pawn pawn)
+  {
+    float strength = ChildrenPrecept.FamilyMotive(pawn, out ChildrenPrecept.Rule rule);
+    if (strength <= 0f)
+    {
+      return "";
+    }
+    bool partnered = LovePartnerRelationUtility.HasAnyLovePartner(pawn);
+    string seek = partnered ? "has a partner, no romance push" : $"romance x{1f + ChildrenPrecept.SeekBonus * strength:0.00}, accepting x{1f + ChildrenPrecept.OpenBonus * strength:0.00}";
+    string marry = rule == ChildrenPrecept.Rule.SpousesOnly ? $", proposing x{ChildrenPrecept.ProposalFactor(pawn):0.00}, accepting a proposal +{ChildrenPrecept.ProposalAcceptShift(pawn):0.00}" : "";
+    return $"; ideoligion {ChildrenPrecept.Label(rule)}: {seek}{marry}";
+  }
+
   // For the dev menu: each colonist's family drive, own approach and children, and each pairing's approach.
   public static string Report(Map map)
   {
@@ -274,7 +303,7 @@ public static class FamilyUtility
     foreach (Pawn pawn in map.mapPawns.FreeColonistsSpawned.Where(PsycheHelper.PsychologyEnabled).OrderBy(p => p.LabelShort))
     {
       string trait = IsMatriarch(pawn) ? $", {TraitDefOfPsychology.Matriarch.DataAtDegree(0).GetLabelFor(pawn)}" : IsChildFree(pawn) ? ", child-free" : "";
-      lines.Add($"  {pawn.LabelShort}: family drive {FamilyDrive(pawn):0.00} (raw {PsycheHelper.Comp(pawn).Sexuality.familyDrive:0.00}{trait}), children {ChildCount(pawn)} ({ChildCount(pawn, youngOnly: true)} young), approach drive {ApproachDrive(pawn):0.00}, wants {PersonalApproach(pawn)}");
+      lines.Add($"  {pawn.LabelShort}: family drive {FamilyDrive(pawn):0.00} (raw {PsycheHelper.Comp(pawn).Sexuality.familyDrive:0.00}{trait}), children {ChildCount(pawn)} ({ChildCount(pawn, youngOnly: true)} young), approach drive {ApproachDrive(pawn):0.00}, wants {PersonalApproach(pawn)}{MotiveReport(pawn)}");
       if (!ModsConfig.BiotechActive)
       {
         continue;

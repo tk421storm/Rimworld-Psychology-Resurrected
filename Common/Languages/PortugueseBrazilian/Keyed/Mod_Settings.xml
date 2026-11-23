@@ -18,7 +18,7 @@
   <ConversationDurationTitle>Duração da memória de conversas</ConversationDurationTitle>
   <ConversationDurationTooltip>Por quanto tempo as pessoas lembrarão das conversas. O padrão é 60 dias, ou seja, um ano. O mínimo é 15 dias, um quadrimestre, e o máximo 180 dias, três anos. Um valor menor torna as interações entre colonos mais passageiras, e um maior as torna mais duradouras. Requer reinício.</ConversationDurationTooltip>
   <ConvoMaxOpinionChangeTitle>Mudança máxima de opinião por conversa</ConvoMaxOpinionChangeTitle>
-  <ConvoMaxOpinionChangeTooltip>A maior mudança de opinião que uma única conversa pode causar (40 por padrão). Valores maiores fazem as conversas importarem mais.</ConvoMaxOpinionChangeTooltip>
+  <ConvoMaxOpinionChangeTooltip>A maior mudança de opinião que uma única conversa pode causar (18 por padrão). Cada conversa conta conforme a compatibilidade dos dois e se concordam sobre o assunto. As 10 conversas mais recentes com cada pessoa são lembradas, então com o tempo a opinião vinda das conversas acompanha a compatibilidade deles. Valores maiores fazem as conversas importarem mais.</ConvoMaxOpinionChangeTooltip>
   <ConvoMeanHoursTitle>Duração esperada das conversas</ConvoMeanHoursTitle>
   <ConvoMeanHoursTooltip>A duração média de uma conversa, em horas (1,3 por padrão).</ConvoMeanHoursTooltip>
   <ConvoTimeScaleHoursTitle>Escala de tempo das conversas</ConvoTimeScaleHoursTitle>
@@ -83,6 +83,8 @@
   <DateRomanceChanceTooltip>Chance de um encontro de paquera que foi bom para os dois terminar com um pedindo ao outro para serem amantes (uma tentativa de romance normal, que ainda pode falhar). É ajustada de x0,5 a x1,5 pelo humor deles e de x0,5 a x2 pela opinião mútua, e não há chance se alguma opinião estiver abaixo da opinião mínima para romance.</DateRomanceChanceTooltip>
   <DateRomanceBonusTitle>Bônus de romance por bom encontro (%)</DateRomanceBonusTitle>
   <DateRomanceBonusTooltip>Quanto cada bom encontro anterior do par soma à chance de romance após encontro, como porcentagem dela. Exemplo com os padrões: depois de 2 bons encontros anteriores, com bom humor e boas opiniões, a chance é de 15% x 2 = 30%.</DateRomanceBonusTooltip>
+  <DateCaughtFightChanceTitle>Brigas por encontros flagrados (%)</DateCaughtFightChanceTitle>
+  <DateCaughtFightChanceTooltip>Quando um peão sai num encontro mesmo que seu parceiro se importe, o parceiro fica sabendo onde quer que esteja e passa a pensar pior dos dois. Se o parceiro vê o encontro, fica chateado e o encontro termina. Esta é a chance de ele também começar uma briga com aquele dos dois de quem agora gosta menos (codependentes sempre vão atrás do outro). Depende de quão agressivo ele é: nenhuma para os mais gentis, o dobro para os mais agressivos. Defina 0 para desativar as brigas.</DateCaughtFightChanceTooltip>
   <PrintDebugInfoTitle>Mostrar informações de depuração</PrintDebugInfoTitle>
   <PrintDebugInfoTooltip>Registra no log as decisões e chances do Psychology (encontros, paquera, romance após encontros, traição em casos), com o prefixo [Psychology]. Útil para testes ou relatórios de erros; deixe desativado em partidas normais. Com o modo de desenvolvedor, os colonos também têm um botão "DEV: Romance" para forçar encontros e casos.</PrintDebugInfoTooltip>
 </LanguageData>

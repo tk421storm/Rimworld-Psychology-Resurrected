@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.0>r_roleName(supremeGender==Female)-&gt;[motherName]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.0>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.1>r_roleName(supremeGender==Male)-&gt;[fatherName]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.1>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.2>r_roleName(supremeGender==None)-&gt;[parentName]</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.2>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.3>motherName-&gt;성모</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.3>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.4>motherName-&gt;위대한 어머니</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.4>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.5>motherName-&gt;만물의 어머니</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.5>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.6>motherName-&gt;축복받은 어머니</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.6>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.7>motherName-&gt;최초의 어머니</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.7>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.8>motherName-&gt;많은 이의 어머니</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.8>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.9>motherName-&gt;[keyDeity]의 선택받은 어머니</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.9>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.10>fatherName-&gt;성부</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.10>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.11>fatherName-&gt;위대한 아버지</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.11>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.12>fatherName-&gt;만물의 아버지</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.12>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.13>fatherName-&gt;축복받은 아버지</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.13>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.14>fatherName-&gt;최초의 아버지</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.14>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.15>fatherName-&gt;많은 이의 아버지</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.15>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.16>fatherName-&gt;[keyDeity]의 선택받은 아버지</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.16>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.17>parentName-&gt;시조</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.17>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.18>parentName-&gt;성스러운 부모</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.18>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.19>parentName-&gt;생명을 주는 자</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.19>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.20>parentName-&gt;생명을 가져오는 자</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.20>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.21>parentName-&gt;혈통의 수호자</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.21>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.22>parentName-&gt;혈통을 잇는 자</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.22>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.23>parentName-&gt;[memeAdjective] 시조</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.23>
+  <Psychology_NamerRoleProgenitor.rulePack.rulesStrings.24>parentName-&gt;[keyDeity]의 시조</Psychology_NamerRoleProgenitor.rulePack.rulesStrings.24>
+</LanguageData>

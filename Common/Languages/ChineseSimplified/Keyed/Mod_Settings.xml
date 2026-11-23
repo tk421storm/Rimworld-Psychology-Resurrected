@@ -18,7 +18,7 @@
   <ConversationDurationTitle>对话记忆时长</ConversationDurationTitle>
   <ConversationDurationTooltip>人们记住对话的时长。默认为60天，即一年。最少15天（一个季度），最多180天（三年）。数值越低，殖民者之间的互动越短暂；越高则越持久。需要重启。</ConversationDurationTooltip>
   <ConvoMaxOpinionChangeTitle>每次对话的最大好感变化</ConvoMaxOpinionChangeTitle>
-  <ConvoMaxOpinionChangeTooltip>单次对话可造成的最大好感变化（默认40）。数值越高，对话越重要。</ConvoMaxOpinionChangeTooltip>
+  <ConvoMaxOpinionChangeTooltip>单次对话可造成的最大好感变化（默认18）。每次谈话的影响取决于两人的契合度以及他们在话题上是否意见一致。与每个人最近的10次谈话会被记住，因此随着时间推移，谈话带来的好感会趋向于两人的契合度。数值越高，对话越重要。</ConvoMaxOpinionChangeTooltip>
   <ConvoMeanHoursTitle>预期对话时长</ConvoMeanHoursTitle>
   <ConvoMeanHoursTooltip>对话的平均时长，以小时计（默认1.3）。</ConvoMeanHoursTooltip>
   <ConvoTimeScaleHoursTitle>对话时间尺度</ConvoTimeScaleHoursTitle>
@@ -83,6 +83,8 @@
   <DateRomanceChanceTooltip>对双方都很顺利的追求约会以一方请求另一方成为恋人而结束的几率（一次普通的恋爱尝试，仍可能失败）。按心情在x0.5到x1.5之间调整，按彼此好感在x0.5到x2之间调整；若任一方好感低于恋爱最低好感则没有几率。</DateRomanceChanceTooltip>
   <DateRomanceBonusTitle>美好约会恋爱加成（%）</DateRomanceBonusTitle>
   <DateRomanceBonusTooltip>这对伴侣之前每一次美好约会为约会后恋爱几率增加的比例，以该几率的百分比表示。默认值示例：之前有2次美好约会，心情和好感都不错时，几率为15% x 2 = 30%。</DateRomanceBonusTooltip>
+  <DateCaughtFightChanceTitle>约会被撞见时打架 (%)</DateCaughtFightChanceTitle>
+  <DateCaughtFightChanceTooltip>当小人在伴侣会介意的情况下去约会时，伴侣无论身在何处都会得知此事，并对两人的印象变差。如果伴侣亲眼看到约会，会感到难过，约会也会结束。这是伴侣同时与两人中现在更讨厌的那一个打架的几率（共依存的小人总是找另一方）。几率取决于其攻击性：最温和的为零，最好斗的翻倍。设为0可关闭打架。</DateCaughtFightChanceTooltip>
   <PrintDebugInfoTitle>显示调试信息</PrintDebugInfoTitle>
   <PrintDebugInfoTooltip>将Psychology的决策和几率（约会、追求、约会后恋爱、一夜情出轨）记录到日志中，前缀为[Psychology]。适用于测试或报告错误；普通游戏中请保持关闭。在开发者模式下，殖民者还会有一个“DEV: Romance”按钮，用于强制约会和一夜情。</PrintDebugInfoTooltip>
 </LanguageData>

@@ -30,6 +30,8 @@
   <DateReasonAway>{0_labelShort} não está aqui</DateReasonAway>
   <DateReasonLeft>{0_labelShort} teve que sair</DateReasonLeft>
   <DateReasonBusy>{0_labelShort} está ocupado</DateReasonBusy>
+  <DateReasonCaught>{0_labelShort} pegou os dois</DateReasonCaught>
+  <DateCaughtFight>{PAWN1_labelShort} pegou {PAWN2_labelShort} num encontro e começou uma briga!</DateCaughtFight>
   <RitualDateWillClash>{PAWN_labelShort} tem um {KIND} com {PARTNER_labelShort} às {HOUR}h (em {IN}), durante este ritual. Ele será adiado, ou cancelado se o ritual se estender.</RitualDateWillClash>
   <RitualDateMightClash>O {KIND} de {PAWN_labelShort} com {PARTNER_labelShort} às {HOUR}h (em {IN}) pode coincidir com este ritual. Ele seria adiado, ou cancelado se o ritual se estender.</RitualDateMightClash>
   <ConversationStage>conversa sobre</ConversationStage>
@@ -39,4 +41,8 @@
   <DrugFreeDescriptionNoTrait>{PAWN_labelShort} mantém uma vida livre de drogas.</DrugFreeDescriptionNoTrait>
   <EdBPrepareCarefullyPsycheTooltip>Ver e editar a psique deste personagem. Predefinições e colonos salvos do Prepare Carefully não guardam a psique; ao carregar um, o personagem recebe uma nova psique aleatória.</EdBPrepareCarefullyPsycheTooltip>
   <ChildFreePregnancyApproach>{PAWN_labelShort} é childfree e não quer filhos.</ChildFreePregnancyApproach>
+	<SocialFightCompatVeryHigh>{MESSAGE} E normalmente eles se dão tão bem!</SocialFightCompatVeryHigh>
+	<SocialFightCompatHigh>{MESSAGE} Normalmente eles se dão bem.</SocialFightCompatHigh>
+	<SocialFightCompatLow>{MESSAGE} Eles nunca se deram muito bem.</SocialFightCompatLow>
+	<SocialFightCompatVeryLow>{MESSAGE} Eles se detestam.</SocialFightCompatVeryLow>
 </LanguageData>

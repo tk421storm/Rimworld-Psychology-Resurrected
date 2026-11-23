@@ -27,7 +27,7 @@
 	<ConversationDurationTooltip>Set how long people will remember conversations for. The default is 60 days, i.e. one year. The minimum is 15 day, one quadrum, and the maximum is 180 days, three years. Setting it lower will make colonists' interactions with each other more ephemeral, and setting it higher will make them more lasting. Requires restart.</ConversationDurationTooltip>
 
 	<ConvoMaxOpinionChangeTitle>Max opinion change from conversations</ConvoMaxOpinionChangeTitle>
-	<ConvoMaxOpinionChangeTooltip>The largest opinion change a single conversation can cause (default 40). Higher values make conversations matter more.</ConvoMaxOpinionChangeTooltip>
+	<ConvoMaxOpinionChangeTooltip>The largest opinion change a single conversation can cause (default 18). Each talk counts by how compatible the two are and whether they agree on the topic. The 10 most recent talks with each person are remembered, so over time a pair's opinion from conversations follows how compatible they are. Higher values make conversations matter more.</ConvoMaxOpinionChangeTooltip>
 
 	<!--<ConvoOpinionMultiplierTitle>Conversation opinion multiplier</ConvoOpinionMultiplierTitle>
 	<ConvoOpinionMultiplierTooltip>This multiplier controls how large the opinion changes will be from conversations.</ConvoOpinionMultiplierTooltip>-->
@@ -131,6 +131,8 @@
 	<DateRomanceChanceTooltip>Chance that a courtship date that went well for both ends with one of them asking the other to be lovers (a normal romance attempt, which can still fail). It's scaled from x0.5 to x1.5 by their moods and from x0.5 to x2 by their opinions of each other, and there's no chance if either opinion is below the minimum romance opinion.</DateRomanceChanceTooltip>
 	<DateRomanceBonusTitle>Romance bonus per good date (%)</DateRomanceBonusTitle>
 	<DateRomanceBonusTooltip>How much each earlier good date between the pair adds to the romance chance after a date, as a percentage of it. Example at the defaults: after 2 earlier good dates, with good moods and opinions, the chance is about 15% x 2 = 30%.</DateRomanceBonusTooltip>
+	<DateCaughtFightChanceTitle>Fights over caught dates (%)</DateCaughtFightChanceTitle>
+	<DateCaughtFightChanceTooltip>When a pawn goes on a date while their partner would mind, the partner hears of it wherever they are and thinks less of both of them. If the partner sees the date, they're upset and the date ends. This is the chance that they also start a social fight with whichever of the two they now like less (Codependent pawns always go for the other one). It's scaled by how aggressive they are, from none for the gentlest pawns to double for the most aggressive. Set to 0 to turn the fights off.</DateCaughtFightChanceTooltip>
 
 	<PrintDebugInfoTitle>Print debug info</PrintDebugInfoTitle>
 	<PrintDebugInfoTooltip>Write Psychology's decisions and chances to the log (dates, courtship, romance after dates, cheating on hookups), prefixed with [Psychology]. Useful for testing or bug reports; leave off for normal play. With dev mode on, colonists also get a "DEV: Romance" button for forcing dates and hookups.</PrintDebugInfoTooltip>

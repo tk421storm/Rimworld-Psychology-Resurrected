@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Children_Free.label>자유</Psychology_Children_Free.label>
+  <Psychology_Children_Free.description>누구나 원하는 상대와 자녀를 가질 수 있습니다.</Psychology_Children_Free.description>
+  <Psychology_Children_PartnersOnly.label>연인 사이만</Psychology_Children_PartnersOnly.label>
+  <Psychology_Children_PartnersOnly.description>아이는 삶을 함께하는 커플에게서 태어나야 합니다. 가벼운 상대와 아이를 갖는 것은 잘못입니다. 신도들은 연인, 약혼자, 배우자가 아닌 상대와는 임신을 피합니다.</Psychology_Children_PartnersOnly.description>
+  <Psychology_Children_PartnersOnly.comps.0.description>가벼운 상대와 아이를 가짐</Psychology_Children_PartnersOnly.comps.0.description>
+  <Psychology_Children_SpousesOnly.label>부부만</Psychology_Children_SpousesOnly.label>
+  <Psychology_Children_SpousesOnly.description>아이는 결혼 안에서만 태어나야 합니다. 신도들은 배우자가 아닌 상대와는 임신을 피합니다.</Psychology_Children_SpousesOnly.description>
+  <Psychology_Children_SpousesOnly.comps.0.description>혼외로 아이를 가짐</Psychology_Children_SpousesOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.label>시조만</Psychology_Children_ProgenitorOnly.label>
+  <Psychology_Children_ProgenitorOnly.description>다음 세대는 선택된 단 한 사람에게 맡겨집니다. 다른 이들은 아이를 가져서는 안 됩니다. 시조와 그 연인만 아이를 가지려 하고, 나머지는 모두 임신을 피합니다.</Psychology_Children_ProgenitorOnly.description>
+  <Psychology_Children_ProgenitorOnly.comps.0.description>시조가 아닌 상대와 아이를 가짐</Psychology_Children_ProgenitorOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.comps.2.description>시조가 아이를 낳음</Psychology_Children_ProgenitorOnly.comps.2.description>
+  <Psychology_Children_ProgenitorOnly.comps.3.description>시조가 됨</Psychology_Children_ProgenitorOnly.comps.3.description>
+  <Psychology_Children_ProgenitorOnly.comps.4.description>아이를 원함</Psychology_Children_ProgenitorOnly.comps.4.description>
+  <Psychology_Children_ProgenitorOnly.comps.5.description>시조 없음</Psychology_Children_ProgenitorOnly.comps.5.description>
+  <Psychology_Children_Forbidden.label>금지</Psychology_Children_Forbidden.label>
+  <Psychology_Children_Forbidden.description>누구도 자신의 몸으로 아이를 세상에 내보내서는 안 됩니다. 신도들은 언제나 임신을 피합니다.</Psychology_Children_Forbidden.description>
+  <Psychology_Children_Forbidden.comps.0.description>아이를 가짐</Psychology_Children_Forbidden.comps.0.description>
+  <Psychology_Children_Forbidden.comps.2.description>아이를 원함</Psychology_Children_Forbidden.comps.2.description>
+  <Psychology_IdeoRole_Progenitor.label>시조</Psychology_IdeoRole_Progenitor.label>
+  <Psychology_IdeoRole_Progenitor.description>다음 세대를 세상에 내보내도록 선택된 사람입니다. 시조와 그 연인만 아이를 가질 수 있습니다.</Psychology_IdeoRole_Progenitor.description>
+</LanguageData>

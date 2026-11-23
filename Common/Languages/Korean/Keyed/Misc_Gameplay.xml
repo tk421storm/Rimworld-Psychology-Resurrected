@@ -30,6 +30,8 @@
   <DateReasonAway>{0_labelShort}(이)가 여기 없음</DateReasonAway>
   <DateReasonLeft>{0_labelShort}(이)가 떠나야 했음</DateReasonLeft>
   <DateReasonBusy>{0_labelShort}(이)가 바쁨</DateReasonBusy>
+  <DateReasonCaught>{0_labelShort}에게 들켰습니다</DateReasonCaught>
+  <DateCaughtFight>{PAWN1_labelShort}이(가) 데이트 중인 {PAWN2_labelShort}을(를) 목격하고 싸움을 시작했습니다!</DateCaughtFight>
   <RitualDateWillClash>{PAWN_labelShort}(은)는 이 의식 중인 {HOUR}시({IN} 후)에 {PARTNER_labelShort}와(과) {KIND} 약속이 있습니다. 데이트는 미뤄지며, 의식이 길어지면 취소됩니다.</RitualDateWillClash>
   <RitualDateMightClash>{PAWN_labelShort}와(과) {PARTNER_labelShort}의 {HOUR}시({IN} 후) {KIND}(이)가 이 의식과 겹칠 수 있습니다. 데이트는 미뤄지며, 의식이 길어지면 취소됩니다.</RitualDateMightClash>
   <ConversationStage>대화 주제:</ConversationStage>
@@ -39,4 +41,8 @@
   <DrugFreeDescriptionNoTrait>{PAWN_labelShort}(은)는 약물 없는 생활을 유지하고 있습니다.</DrugFreeDescriptionNoTrait>
   <EdBPrepareCarefullyPsycheTooltip>이 인물의 정신을 확인하고 편집합니다. Prepare Carefully의 프리셋과 저장된 정착민은 정신을 저장하지 않으므로, 불러오면 새로운 무작위 정신이 부여됩니다.</EdBPrepareCarefullyPsycheTooltip>
   <ChildFreePregnancyApproach>{PAWN_labelShort}(은)는 자발적 무자녀주의자라 아이를 원하지 않습니다.</ChildFreePregnancyApproach>
+	<SocialFightCompatVeryHigh>{MESSAGE} 평소에는 그렇게 사이가 좋았는데!</SocialFightCompatVeryHigh>
+	<SocialFightCompatHigh>{MESSAGE} 평소에는 사이가 괜찮은 편입니다.</SocialFightCompatHigh>
+	<SocialFightCompatLow>{MESSAGE} 둘은 원래 잘 맞지 않았습니다.</SocialFightCompatLow>
+	<SocialFightCompatVeryLow>{MESSAGE} 둘은 서로를 몹시 싫어합니다.</SocialFightCompatVeryLow>
 </LanguageData>

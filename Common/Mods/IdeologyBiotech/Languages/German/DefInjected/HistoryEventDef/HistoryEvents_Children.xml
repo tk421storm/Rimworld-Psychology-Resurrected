@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_ConceivedChild.label>Kind gezeugt</Psychology_ConceivedChild.label>
+  <Psychology_ConceivedChild_NonPartner.label>Kind mit flüchtiger Bekanntschaft gezeugt</Psychology_ConceivedChild_NonPartner.label>
+  <Psychology_ConceivedChild_NonSpouse.label>Kind außerhalb der Ehe gezeugt</Psychology_ConceivedChild_NonSpouse.label>
+  <Psychology_ConceivedChild_NotProgenitor.label>Kind ohne den Progenitor gezeugt</Psychology_ConceivedChild_NotProgenitor.label>
+  <Psychology_ProgenitorChildBorn.label>Kind des Progenitors geboren</Psychology_ProgenitorChildBorn.label>
+</LanguageData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Children_Free.label>frei</Psychology_Children_Free.label>
+  <Psychology_Children_Free.description>Jeder darf Kinder haben, mit wem er will.</Psychology_Children_Free.description>
+  <Psychology_Children_PartnersOnly.label>nur in Partnerschaft</Psychology_Children_PartnersOnly.label>
+  <Psychology_Children_PartnersOnly.description>Kinder sollten von einem Paar kommen, das sein Leben teilt. Ein Kind mit einer flüchtigen Bekanntschaft zu bekommen, ist falsch. Mitglieder verhüten, außer mit einem Liebespartner, Verlobten oder Ehepartner.</Psychology_Children_PartnersOnly.description>
+  <Psychology_Children_PartnersOnly.comps.0.description>Kind mit einer flüchtigen Bekanntschaft gezeugt</Psychology_Children_PartnersOnly.comps.0.description>
+  <Psychology_Children_SpousesOnly.label>nur in der Ehe</Psychology_Children_SpousesOnly.label>
+  <Psychology_Children_SpousesOnly.description>Kinder sollten nur in einer Ehe geboren werden. Mitglieder verhüten, außer mit einem Ehepartner.</Psychology_Children_SpousesOnly.description>
+  <Psychology_Children_SpousesOnly.comps.0.description>Kind außerhalb der Ehe gezeugt</Psychology_Children_SpousesOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.label>nur Progenitor</Psychology_Children_ProgenitorOnly.label>
+  <Psychology_Children_ProgenitorOnly.description>Die nächste Generation wird einer einzigen auserwählten Person anvertraut. Alle anderen dürfen keine Kinder haben. Nur der Progenitor und seine Partner versuchen, Kinder zu bekommen; alle anderen verhüten.</Psychology_Children_ProgenitorOnly.description>
+  <Psychology_Children_ProgenitorOnly.comps.0.description>Kind ohne den Progenitor gezeugt</Psychology_Children_ProgenitorOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.comps.2.description>Der Progenitor hat ein Kind bekommen</Psychology_Children_ProgenitorOnly.comps.2.description>
+  <Psychology_Children_ProgenitorOnly.comps.3.description>Progenitor sein</Psychology_Children_ProgenitorOnly.comps.3.description>
+  <Psychology_Children_ProgenitorOnly.comps.4.description>Kinderwunsch</Psychology_Children_ProgenitorOnly.comps.4.description>
+  <Psychology_Children_ProgenitorOnly.comps.5.description>Kein Progenitor</Psychology_Children_ProgenitorOnly.comps.5.description>
+  <Psychology_Children_Forbidden.label>verboten</Psychology_Children_Forbidden.label>
+  <Psychology_Children_Forbidden.description>Niemand sollte mit dem eigenen Körper ein Kind zur Welt bringen. Mitglieder verhüten immer.</Psychology_Children_Forbidden.description>
+  <Psychology_Children_Forbidden.comps.0.description>Kind gezeugt</Psychology_Children_Forbidden.comps.0.description>
+  <Psychology_Children_Forbidden.comps.2.description>Kinderwunsch</Psychology_Children_Forbidden.comps.2.description>
+  <Psychology_IdeoRole_Progenitor.label>Progenitor</Psychology_IdeoRole_Progenitor.label>
+  <Psychology_IdeoRole_Progenitor.description>Die Person, die auserwählt ist, die nächste Generation zur Welt zu bringen. Nur der Progenitor und seine Partner dürfen Kinder haben.</Psychology_IdeoRole_Progenitor.description>
+</LanguageData>

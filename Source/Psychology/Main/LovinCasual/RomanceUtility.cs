@@ -558,7 +558,8 @@ namespace Psychology
     /// <summary>
     /// Chance a courtship date that went well for both ends in a romance attempt: the base setting x a mood factor (x0.5
     /// to x1.5 by the lower of their moods, 20% to 90%) x an opinion factor (none below the minimum romance opinion, then
-    /// x0.5 to x2 by the lower of their opinions, up to 100) x (1 + the per-date bonus x their earlier good dates).
+    /// x0.5 to x2 by the lower of their opinions, up to 100) x (1 + the per-date bonus x their earlier good dates)
+    /// x the "children" precept's push for whichever of them it's stronger for (up to x1.5).
     /// </summary>
     public static float RomanceChanceAfterDate(Pawn a, Pawn b, float previousGoodDates)
     {
@@ -571,7 +572,9 @@ namespace Psychology
       float moodFactor = Mathf.Lerp(0.5f, 1.5f, Mathf.InverseLerp(0.2f, 0.9f, minMood));
       float opinionFactor = Mathf.Lerp(0.5f, 2f, Mathf.InverseLerp(PsychologySettings.romanceOpinionThreshold, 100f, minOpinion));
       float historyFactor = 1f + PsychologySettings.dateRomanceBonus / 100f * previousGoodDates;
-      return Mathf.Clamp01(PsychologySettings.dateRomanceChance / 100f * moodFactor * opinionFactor * historyFactor);
+      // Either of them wanting children their ideoligion only allows with a partner (ChildrenPrecept.SeekFactor).
+      float familyFactor = Mathf.Max(ChildrenPrecept.SeekFactor(a, out _), ChildrenPrecept.SeekFactor(b, out _));
+      return Mathf.Clamp01(PsychologySettings.dateRomanceChance / 100f * moodFactor * opinionFactor * historyFactor * familyFactor);
     }
 
     /// <summary>
@@ -681,6 +684,12 @@ namespace Psychology
         details = "asexual";
         return 0f;
       }
+      if (LovinPrecept.ForbidsLovinWith(target, asker))
+      {
+        details = "ideoligion forbids lovin' outside marriage";
+        return 0f;
+      }
+      float restraint = LovinPrecept.RestraintFactor(target, asker, out string restraintDetails);
       float cheat = CheatFactor(target, asker, out Pawn cheatOn);
       float romanceFactor = target.relations.SecondaryRomanceChanceFactor(asker);
       if (!partners)
@@ -691,8 +700,8 @@ namespace Psychology
       float opinionFactor = Mathf.InverseLerp(-100f, 0f, opinion) * GenMath.LerpDouble(0, 100f, 1f, 1.5f, opinion);
       float appeal = Mathf.InverseLerp(0.05f, 1f, romanceFactor * opinionFactor);
       // romanceFactor is the attraction, divided by 1.5 unless they're partners
-      details = $"attraction {romanceFactor:0.00} ({AttractionBreakdown(target, asker)}{(partners ? "" : ", / 1.5 not partners")}) x opinion {opinionFactor:0.00} -> appeal {appeal:0.00} x cheat {cheat:0.00}{(cheatOn != null ? $" (on {cheatOn})" : "")}";
-      return Mathf.Clamp01(cheat * appeal);
+      details = $"attraction {romanceFactor:0.00} ({AttractionBreakdown(target, asker)}{(partners ? "" : ", / 1.5 not partners")}) x opinion {opinionFactor:0.00} -> appeal {appeal:0.00} x cheat {cheat:0.00}{(cheatOn != null ? $" (on {cheatOn})" : "")}{(restraintDetails != null ? $" x {restraintDetails}" : "")}";
+      return Mathf.Clamp01(cheat * appeal * restraint);
     }
 
     /// <summary>

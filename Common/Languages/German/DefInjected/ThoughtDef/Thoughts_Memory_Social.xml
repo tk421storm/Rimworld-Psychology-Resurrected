@@ -46,6 +46,10 @@
   <RebuffedMyDateRequest.stages.0.label>hat mein Date abgelehnt</RebuffedMyDateRequest.stages.0.label>
   <HungOut.stages.0.label>zusammen abgehangen</HungOut.stages.0.label>
   <MissedDate.stages.0.label>verpasste unsere Verabredung</MissedDate.stages.0.label>
+  <DatedBehindMyBack.stages.0.label>hat sich hinter meinem Rücken verabredet</DatedBehindMyBack.stages.0.label>
+  <DatedMyPartner.stages.0.label>hatte ein Date mit meinem Partner</DatedMyPartner.stages.0.label>
+  <SawPartnerOnDate.stages.0.label>hat {0} bei einem Date gesehen</SawPartnerOnDate.stages.0.label>
+  <SawPartnerOnDate.stages.0.description>Ich habe sie mit eigenen Augen zusammen gesehen.</SawPartnerOnDate.stages.0.description>
   <Hug.stages.0.label>Umarmung mit {0}</Hug.stages.0.label>
   <Hug.stages.0.description>Eine schöne Umarmung von jemandem, der mir wichtig ist.</Hug.stages.0.description>
   <HugDeclined.stages.0.label>hat meine Umarmung abgelehnt</HugDeclined.stages.0.label>

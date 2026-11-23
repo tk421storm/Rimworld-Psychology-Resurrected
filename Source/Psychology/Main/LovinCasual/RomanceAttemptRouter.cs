@@ -108,8 +108,7 @@ namespace Psychology
           {
             return "too soon after their last lovin'";
           }
-          if (!new HistoryEvent(HistoryEventDefOf.GotLovin_NonSpouse, initiator.Named(HistoryEventArgsNames.Doer)).DoerWillingToDo()
-              && !initiator.relations.DirectRelationExists(PawnRelationDefOf.Spouse, recipient))
+          if (LovinPrecept.ForbidsLovinWith(initiator, recipient))
           {
             return "ideoligion forbids lovin outside marriage";
           }
@@ -148,7 +147,7 @@ namespace Psychology
       {
         return 0f;
       }
-      return DateLovinBaseWeight * PsycheHelper.Comp(initiator).Sexuality.AdjustedSexDrive * PsychologySettings.lovinFrequency;
+      return DateLovinBaseWeight * PsycheHelper.Comp(initiator).Sexuality.AdjustedSexDrive * PsychologySettings.lovinFrequency * LovinPrecept.RestraintFactor(initiator, recipient, out _);
     }
 
     private static string DateLovinBlockReason(Pawn initiator, Pawn recipient)
@@ -171,8 +170,7 @@ namespace Psychology
       {
         return "too soon after their last lovin'";
       }
-      if (!initiator.relations.DirectRelationExists(PawnRelationDefOf.Spouse, recipient)
-          && !new HistoryEvent(HistoryEventDefOf.GotLovin_NonSpouse, initiator.Named(HistoryEventArgsNames.Doer)).DoerWillingToDo())
+      if (LovinPrecept.ForbidsLovinWith(initiator, recipient))
       {
         return "ideoligion forbids lovin outside marriage";
       }
@@ -202,12 +200,11 @@ namespace Psychology
     }
 
     // The partner's answer: their sex drive (asexual pawns rarely say yes), mood (x0.5 at 20% or less, x1.2 at 80% or
-    // more) and opinion of the asker (x0.3 at -20, x1 at +40). Their ideoligion must allow lovin' outside marriage
-    // unless they're married.
+    // more) and opinion of the asker (x0.3 at -20, x1 at +40). Unless they're married, their ideoligion must allow lovin'
+    // outside marriage, and a precept that disapproves of it holds them back (LovinPrecept).
     public static float DateLovinAcceptChance(Pawn recipient, Pawn initiator, out string details)
     {
-      if (!recipient.relations.DirectRelationExists(PawnRelationDefOf.Spouse, initiator)
-          && !new HistoryEvent(HistoryEventDefOf.GotLovin_NonSpouse, recipient.Named(HistoryEventArgsNames.Doer)).DoerWillingToDo())
+      if (LovinPrecept.ForbidsLovinWith(recipient, initiator))
       {
         details = "recipient's ideoligion forbids lovin outside marriage";
         return 0f;
@@ -216,8 +213,9 @@ namespace Psychology
       float drive = Mathf.Clamp01(0.1f + 0.9f * sexDrive);
       float mood = Mathf.Lerp(0.5f, 1.2f, Mathf.InverseLerp(0.2f, 0.8f, recipient.needs?.mood?.CurLevel ?? 0.5f));
       float opinion = Mathf.Lerp(0.3f, 1f, Mathf.InverseLerp(-20f, 40f, recipient.relations.OpinionOf(initiator)));
-      details = $"drive {drive:0.00} (sex drive {sexDrive:0.00}) x mood {mood:0.00} x opinion {opinion:0.00}";
-      return Mathf.Clamp01(drive * mood * opinion);
+      float restraint = LovinPrecept.RestraintFactor(recipient, initiator, out string restraintDetails);
+      details = $"drive {drive:0.00} (sex drive {sexDrive:0.00}) x mood {mood:0.00} x opinion {opinion:0.00}{(restraintDetails != null ? $" x {restraintDetails}" : "")}";
+      return Mathf.Clamp01(drive * mood * opinion * restraint);
     }
 
     // One invitation per date. A yes sends the asker to bed with vanilla's lovin' job (thoughts, pregnancy and the

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Children_Free.label>libre</Psychology_Children_Free.label>
+  <Psychology_Children_Free.description>Chacun peut avoir des enfants, avec qui il le souhaite.</Psychology_Children_Free.description>
+  <Psychology_Children_PartnersOnly.label>couples seulement</Psychology_Children_PartnersOnly.label>
+  <Psychology_Children_PartnersOnly.description>Les enfants devraient naître d'un couple qui partage sa vie. Avoir un enfant avec un partenaire de passage est mal. Les membres évitent la grossesse sauf avec un amant, un fiancé ou un conjoint.</Psychology_Children_PartnersOnly.description>
+  <Psychology_Children_PartnersOnly.comps.0.description>A conçu un enfant avec un partenaire de passage</Psychology_Children_PartnersOnly.comps.0.description>
+  <Psychology_Children_SpousesOnly.label>époux seulement</Psychology_Children_SpousesOnly.label>
+  <Psychology_Children_SpousesOnly.description>Les enfants ne devraient naître que dans le mariage. Les membres évitent la grossesse sauf avec leur conjoint.</Psychology_Children_SpousesOnly.description>
+  <Psychology_Children_SpousesOnly.comps.0.description>A conçu un enfant hors mariage</Psychology_Children_SpousesOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.label>géniteur seulement</Psychology_Children_ProgenitorOnly.label>
+  <Psychology_Children_ProgenitorOnly.description>La prochaine génération est confiée à une seule personne choisie. Tous les autres ne doivent pas avoir d'enfants. Seuls le géniteur et ses partenaires essaient d'avoir des enfants ; tous les autres évitent la grossesse.</Psychology_Children_ProgenitorOnly.description>
+  <Psychology_Children_ProgenitorOnly.comps.0.description>A conçu un enfant sans le géniteur</Psychology_Children_ProgenitorOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.comps.2.description>Le géniteur a eu un enfant</Psychology_Children_ProgenitorOnly.comps.2.description>
+  <Psychology_Children_ProgenitorOnly.comps.3.description>Être le géniteur</Psychology_Children_ProgenitorOnly.comps.3.description>
+  <Psychology_Children_ProgenitorOnly.comps.4.description>Désir d'enfant</Psychology_Children_ProgenitorOnly.comps.4.description>
+  <Psychology_Children_ProgenitorOnly.comps.5.description>Aucun géniteur</Psychology_Children_ProgenitorOnly.comps.5.description>
+  <Psychology_Children_Forbidden.label>interdits</Psychology_Children_Forbidden.label>
+  <Psychology_Children_Forbidden.description>Personne ne devrait mettre un enfant au monde par son propre corps. Les membres évitent toujours la grossesse.</Psychology_Children_Forbidden.description>
+  <Psychology_Children_Forbidden.comps.0.description>A conçu un enfant</Psychology_Children_Forbidden.comps.0.description>
+  <Psychology_Children_Forbidden.comps.2.description>Désir d'enfant</Psychology_Children_Forbidden.comps.2.description>
+  <Psychology_IdeoRole_Progenitor.label>géniteur</Psychology_IdeoRole_Progenitor.label>
+  <Psychology_IdeoRole_Progenitor.description>La personne choisie pour mettre au monde la prochaine génération. Seuls le géniteur et ses partenaires peuvent avoir des enfants.</Psychology_IdeoRole_Progenitor.description>
+</LanguageData>

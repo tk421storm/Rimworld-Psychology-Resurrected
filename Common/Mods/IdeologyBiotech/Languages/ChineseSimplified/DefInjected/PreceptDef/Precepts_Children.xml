@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_Children_Free.label>自由</Psychology_Children_Free.label>
+  <Psychology_Children_Free.description>任何人都可以和自己选择的人生育子女。</Psychology_Children_Free.description>
+  <Psychology_Children_PartnersOnly.label>仅限伴侣</Psychology_Children_PartnersOnly.label>
+  <Psychology_Children_PartnersOnly.description>孩子应当出生在共同生活的伴侣之间。和随便的对象生孩子是错误的。成员只会和恋人、未婚伴侣或配偶尝试生育，与其他人都会避孕。</Psychology_Children_PartnersOnly.description>
+  <Psychology_Children_PartnersOnly.comps.0.description>与随便的对象怀上孩子</Psychology_Children_PartnersOnly.comps.0.description>
+  <Psychology_Children_SpousesOnly.label>仅限夫妻</Psychology_Children_SpousesOnly.label>
+  <Psychology_Children_SpousesOnly.description>孩子只应在婚姻中出生。成员只会和配偶尝试生育，与其他人都会避孕。</Psychology_Children_SpousesOnly.description>
+  <Psychology_Children_SpousesOnly.comps.0.description>婚外怀上孩子</Psychology_Children_SpousesOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.label>仅限始祖</Psychology_Children_ProgenitorOnly.label>
+  <Psychology_Children_ProgenitorOnly.description>下一代被托付给唯一一位被选中的人。其他人不得生育。只有始祖和其伴侣会尝试生育，其他人都会避孕。</Psychology_Children_ProgenitorOnly.description>
+  <Psychology_Children_ProgenitorOnly.comps.0.description>未经始祖怀上孩子</Psychology_Children_ProgenitorOnly.comps.0.description>
+  <Psychology_Children_ProgenitorOnly.comps.2.description>始祖有了孩子</Psychology_Children_ProgenitorOnly.comps.2.description>
+  <Psychology_Children_ProgenitorOnly.comps.3.description>身为始祖</Psychology_Children_ProgenitorOnly.comps.3.description>
+  <Psychology_Children_ProgenitorOnly.comps.4.description>渴望孩子</Psychology_Children_ProgenitorOnly.comps.4.description>
+  <Psychology_Children_ProgenitorOnly.comps.5.description>没有始祖</Psychology_Children_ProgenitorOnly.comps.5.description>
+  <Psychology_Children_Forbidden.label>禁止</Psychology_Children_Forbidden.label>
+  <Psychology_Children_Forbidden.description>任何人都不应以自己的身体孕育孩子。成员总是会避孕。</Psychology_Children_Forbidden.description>
+  <Psychology_Children_Forbidden.comps.0.description>怀上孩子</Psychology_Children_Forbidden.comps.0.description>
+  <Psychology_Children_Forbidden.comps.2.description>渴望孩子</Psychology_Children_Forbidden.comps.2.description>
+  <Psychology_IdeoRole_Progenitor.label>始祖</Psychology_IdeoRole_Progenitor.label>
+  <Psychology_IdeoRole_Progenitor.description>被选中将下一代带到世上的人。只有始祖和其伴侣可以生育。</Psychology_IdeoRole_Progenitor.description>
+</LanguageData>

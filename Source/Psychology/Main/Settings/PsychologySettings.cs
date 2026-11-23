@@ -99,8 +99,9 @@ public class PsychologySettings : ModSettings
   public const float conversationDurationDefault = 60f;
   public static float conversationDuration = 60f;
 
-  public const float convoMaxOpinionChangeDefault = 40f;
-  public static float convoMaxOpinionChange = 40f;
+  // 18: a pair's 10 remembered talks then add up to about 100 x their compatibility (see Hediff_Conversation.CreateSocialThought).
+  public const float convoMaxOpinionChangeDefault = 18f;
+  public static float convoMaxOpinionChange = 18f;
 
   public const float convoMeanHoursDefault = 1.3f;
   public static float convoMeanHours = 1.3f;
@@ -160,6 +161,11 @@ public class PsychologySettings : ModSettings
   public static float dateRomanceChance = 15f;
   public const float dateRomanceBonusDefault = 50f;
   public static float dateRomanceBonus = 50f;
+
+  // Percent chance that a partner who sees a cheating date starts a social fight over it, for a pawn of average
+  // aggressiveness; see LordJob_Date.Caught. Slider 0-100; 0 turns the fights off (the date still ends).
+  public const float dateCaughtFightChanceDefault = 50f;
+  public static float dateCaughtFightChance = 50f;
 
   public const float traitOpinionMultiplierDefault = 0.25f; // v1.3
   public static float traitOpinionMultiplier = 0.25f; // v1.3
@@ -231,6 +237,7 @@ public class PsychologySettings : ModSettings
     ScribeValueAndAddToNameList(nameof(dateOpinionBad));
     ScribeValueAndAddToNameList(nameof(dateRomanceChance));
     ScribeValueAndAddToNameList(nameof(dateRomanceBonus));
+    ScribeValueAndAddToNameList(nameof(dateCaughtFightChance));
     ScribeValueAndAddToNameList(nameof(traitOpinionMultiplier));
     ScribeValueAndAddToNameList(nameof(personalityExtremeness));
     ScribeValueAndAddToNameList(nameof(ideoPsycheMultiplier));
@@ -264,6 +271,7 @@ public class PsychologySettings : ModSettings
     dateOpinionBad = Mathf.Clamp(dateOpinionBad, -dateOpinionMax, 0f);
     dateRomanceChance = Mathf.Clamp(dateRomanceChance, 0f, 100f);
     dateRomanceBonus = Mathf.Clamp(dateRomanceBonus, 0f, 100f);
+    dateCaughtFightChance = Mathf.Clamp(dateCaughtFightChance, 0f, 100f);
   }
 
   // Saves/loads the static field called settingName (bool or float) and registers it in the name lists.

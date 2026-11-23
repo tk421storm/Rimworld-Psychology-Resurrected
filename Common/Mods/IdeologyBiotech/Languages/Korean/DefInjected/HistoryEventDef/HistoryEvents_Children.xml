@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_ConceivedChild.label>아이를 가짐</Psychology_ConceivedChild.label>
+  <Psychology_ConceivedChild_NonPartner.label>가벼운 상대와 아이를 가짐</Psychology_ConceivedChild_NonPartner.label>
+  <Psychology_ConceivedChild_NonSpouse.label>혼외로 아이를 가짐</Psychology_ConceivedChild_NonSpouse.label>
+  <Psychology_ConceivedChild_NotProgenitor.label>시조 없이 아이를 가짐</Psychology_ConceivedChild_NotProgenitor.label>
+  <Psychology_ProgenitorChildBorn.label>시조의 아이 탄생</Psychology_ProgenitorChildBorn.label>
+</LanguageData>

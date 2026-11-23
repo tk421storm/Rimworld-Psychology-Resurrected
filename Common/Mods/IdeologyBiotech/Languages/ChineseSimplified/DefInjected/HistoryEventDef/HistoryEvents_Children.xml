@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_ConceivedChild.label>怀上孩子</Psychology_ConceivedChild.label>
+  <Psychology_ConceivedChild_NonPartner.label>与随便的对象怀上孩子</Psychology_ConceivedChild_NonPartner.label>
+  <Psychology_ConceivedChild_NonSpouse.label>婚外怀上孩子</Psychology_ConceivedChild_NonSpouse.label>
+  <Psychology_ConceivedChild_NotProgenitor.label>未经始祖怀上孩子</Psychology_ConceivedChild_NotProgenitor.label>
+  <Psychology_ProgenitorChildBorn.label>始祖之子诞生</Psychology_ProgenitorChildBorn.label>
+</LanguageData>

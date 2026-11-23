@@ -30,6 +30,8 @@
   <DateReasonAway>{0_labelShort} ist nicht hier</DateReasonAway>
   <DateReasonLeft>{0_labelShort} musste gehen</DateReasonLeft>
   <DateReasonBusy>{0_labelShort} ist beschäftigt</DateReasonBusy>
+  <DateReasonCaught>{0_labelShort} hat sie erwischt</DateReasonCaught>
+  <DateCaughtFight>{PAWN1_labelShort} hat {PAWN2_labelShort} bei einem Date erwischt und einen Streit angefangen!</DateCaughtFight>
   <RitualDateWillClash>{PAWN_labelShort} hat ein {KIND} mit {PARTNER_labelShort} um {HOUR} Uhr (in {IN}), während dieses Rituals. Es wird verschoben oder abgesagt, wenn das Ritual zu lange dauert.</RitualDateWillClash>
   <RitualDateMightClash>{PAWN_labelShort}s {KIND} mit {PARTNER_labelShort} um {HOUR} Uhr (in {IN}) könnte in dieses Ritual fallen. Es würde verschoben oder abgesagt, wenn das Ritual zu lange dauert.</RitualDateMightClash>
   <ConversationStage>Gespräch über</ConversationStage>
@@ -39,4 +41,8 @@
   <DrugFreeDescriptionNoTrait>{PAWN_labelShort} lebt drogenfrei.</DrugFreeDescriptionNoTrait>
   <EdBPrepareCarefullyPsycheTooltip>Die Psyche dieses Pawns ansehen und bearbeiten. Prepare-Carefully-Vorlagen und gespeicherte Kolonisten behalten die Psyche nicht; beim Laden bekommt der Pawn eine neue zufällige Psyche.</EdBPrepareCarefullyPsycheTooltip>
   <ChildFreePregnancyApproach>{PAWN_labelShort} ist kinderfrei und will keine Kinder.</ChildFreePregnancyApproach>
+	<SocialFightCompatVeryHigh>{MESSAGE} Dabei verstehen sie sich sonst so gut!</SocialFightCompatVeryHigh>
+	<SocialFightCompatHigh>{MESSAGE} Eigentlich verstehen sie sich gut.</SocialFightCompatHigh>
+	<SocialFightCompatLow>{MESSAGE} Sie sind nie wirklich miteinander ausgekommen.</SocialFightCompatLow>
+	<SocialFightCompatVeryLow>{MESSAGE} Sie können einander nicht ausstehen.</SocialFightCompatVeryLow>
 </LanguageData>

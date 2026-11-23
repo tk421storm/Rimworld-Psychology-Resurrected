@@ -40,8 +40,9 @@ namespace Psychology
             float history = 1f + 0.5f * RomanceUtility.CourtshipHistory(initiator, recipient);
             float cheat = RomanceUtility.CheatFactor(initiator, recipient, out Pawn cheatOn);
             float colony = RendezvousUtility.ColonySizeFactor(initiator);
-            details = !explain ? null : $"setting {PsychologySettings.courtshipChance:0.##} x attraction {attraction:0.00} x opinion {opinion:0.00} x romantic drive {drive:0.00} x confidence {confidence:0.00} x history {history:0.00} x cheat {cheat:0.00}{(cheatOn != null ? $" (on {cheatOn})" : "")} x colony size {colony:0.00}";
-            return PsychologySettings.courtshipChance * attraction * opinion * drive * confidence * history * cheat * colony;
+            float family = ChildrenPrecept.SeekFactor(initiator, out string familyDetail);
+            details = !explain ? null : $"setting {PsychologySettings.courtshipChance:0.##} x attraction {attraction:0.00} x opinion {opinion:0.00} x romantic drive {drive:0.00} x confidence {confidence:0.00} x history {history:0.00} x cheat {cheat:0.00}{(cheatOn != null ? $" (on {cheatOn})" : "")} x colony size {colony:0.00}{familyDetail}";
+            return PsychologySettings.courtshipChance * attraction * opinion * drive * confidence * history * cheat * colony * family;
         }
 
         public override void Interacted(Pawn initiator, Pawn recipient, List<RulePackDef> extraSentencePacks, out string letterText, out string letterLabel, out LetterDef letterDef, out LookTargets lookTargets)
@@ -79,7 +80,8 @@ namespace Psychology
 
         // The answer. The recipient must have a psyche, be old enough to date and find the asker attractive (MinAttraction).
         // Chance = (0.3 + 0.7 x attraction) x (0.4 + 0.6 x opinion from -20 to 80) x (1 + 0.5 x compatibility)
-        // x (1 + 0.25 per good date with them) x the cheat chance if the recipient has a partner. Easier than a romance
+        // x (1 + 0.25 per good date with them) x the cheat chance if the recipient has a partner x the "children"
+        // precept's push for a single recipient who wants children (ChildrenPrecept.OpenFactor, up to x1.25). Easier than a romance
         // attempt: it's only a date. A pawn always says yes to the pawn they're psychically bonded with (the bond outlasts
         // a breakup).
         public static float AcceptChance(Pawn recipient, Pawn initiator, out string details)
@@ -109,8 +111,9 @@ namespace Psychology
             float compatibility = 1f + 0.5f * RomanceUtility.Compatibility(recipient, initiator);
             float history = 1f + 0.25f * RomanceUtility.CourtshipHistory(recipient, initiator);
             float cheat = RomanceUtility.CheatFactor(recipient, initiator, out Pawn cheatOn);
-            details = $"attraction {attraction:0.00} ({rawAttraction}) x opinion {opinion:0.00} x compatibility {compatibility:0.00} x history {history:0.00} x cheat {cheat:0.00}{(cheatOn != null ? $" (on {cheatOn})" : "")}";
-            return Mathf.Clamp01(attraction * opinion * compatibility * history * cheat);
+            float family = ChildrenPrecept.OpenFactor(recipient, out string familyDetail);
+            details = $"attraction {attraction:0.00} ({rawAttraction}) x opinion {opinion:0.00} x compatibility {compatibility:0.00} x history {history:0.00} x cheat {cheat:0.00}{(cheatOn != null ? $" (on {cheatOn})" : "")}{familyDetail}";
+            return Mathf.Clamp01(attraction * opinion * compatibility * history * cheat * family);
         }
     }
 }

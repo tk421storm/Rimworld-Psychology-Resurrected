@@ -18,7 +18,7 @@
   <ConversationDurationTitle>Gesprächsdauer</ConversationDurationTitle>
   <ConversationDurationTooltip>Lege fest, für wie lange sich die Kolonisten an Gespräche erinnern. Die Standardeinstellung beträgt 60 Tage, d.h. ein Jahr. Das Minimum beträgt 15 Tage oder ein Quadrum bis maximal 180 Tage oder drei Jahre. Eine niedrigere Einstellung macht die Interaktionen der Kolonisten miteinander flüchtiger, und eine höhere Einstellung macht sie dauerhafter.</ConversationDurationTooltip>
   <ConvoMaxOpinionChangeTitle>Maximale Meinungsänderung durch Gespräche</ConvoMaxOpinionChangeTitle>
-  <ConvoMaxOpinionChangeTooltip>Die größte Meinungsänderung, die ein einzelnes Gespräch bewirken kann (Standard 40). Höhere Werte machen Gespräche bedeutsamer.</ConvoMaxOpinionChangeTooltip>
+  <ConvoMaxOpinionChangeTooltip>Die größte Meinungsänderung, die ein einzelnes Gespräch bewirken kann (Standard 18). Jedes Gespräch zählt danach, wie gut die beiden zusammenpassen und ob sie beim Thema einer Meinung sind. Die 10 letzten Gespräche mit jeder Person bleiben in Erinnerung, sodass die Meinung aus Gesprächen mit der Zeit der Kompatibilität der beiden folgt. Höhere Werte machen Gespräche bedeutsamer.</ConvoMaxOpinionChangeTooltip>
   <ConvoMeanHoursTitle>Erwartete Gesprächsdauer</ConvoMeanHoursTitle>
   <ConvoMeanHoursTooltip>Die durchschnittliche Länge eines Gesprächs in Stunden (Standard 1,3).</ConvoMeanHoursTooltip>
   <ConvoTimeScaleHoursTitle>Zeitskala von Gesprächen</ConvoTimeScaleHoursTitle>
@@ -83,6 +83,8 @@
   <DateRomanceChanceTooltip>Chance, dass ein Kennenlern-Date, das für beide gut lief, damit endet, dass einer den anderen bittet, ein Paar zu werden (ein normaler Romantikversuch, der trotzdem scheitern kann). Sie wird durch ihre Stimmungen von x0,5 bis x1,5 und durch ihre Meinungen voneinander von x0,5 bis x2 skaliert, und es gibt keine Chance, wenn eine der Meinungen unter der Mindestmeinung für Romantik liegt.</DateRomanceChanceTooltip>
   <DateRomanceBonusTitle>Romantikbonus pro gutem Date (%)</DateRomanceBonusTitle>
   <DateRomanceBonusTooltip>Wie viel jedes frühere gute Date des Paares zur Romantikchance nach einem Date beiträgt, als Prozentsatz davon. Beispiel bei den Standardwerten: Nach 2 früheren guten Dates mit guter Stimmung und Meinung liegt die Chance bei etwa 15 % x 2 = 30 %.</DateRomanceBonusTooltip>
+  <DateCaughtFightChanceTitle>Streit bei erwischten Dates (%)</DateCaughtFightChanceTitle>
+  <DateCaughtFightChanceTooltip>Geht ein Pawn auf ein Date, obwohl es seinen Partner stören würde, erfährt der Partner davon, wo auch immer er ist, und hält weniger von beiden. Sieht der Partner das Date, ist er aufgebracht und das Date endet. Dies ist die Chance, dass er außerdem einen Streit mit demjenigen der beiden anfängt, den er jetzt weniger mag (Codependente gehen immer auf den anderen los). Sie hängt davon ab, wie aggressiv er ist: keine bei den sanftesten Pawns, doppelt bei den aggressivsten. Auf 0 setzen, um die Streits abzuschalten.</DateCaughtFightChanceTooltip>
   <PrintDebugInfoTitle>Debug-Infos ausgeben</PrintDebugInfoTitle>
   <PrintDebugInfoTooltip>Schreibt die Entscheidungen und Chancen von Psychology ins Log (Dates, Werben, Romantik nach Dates, Untreue bei Affären), mit dem Präfix [Psychology]. Nützlich zum Testen oder für Fehlerberichte; im normalen Spiel ausgeschaltet lassen. Im Entwicklermodus bekommen Kolonisten außerdem einen „DEV: Romance“-Knopf, um Dates und Affären zu erzwingen.</PrintDebugInfoTooltip>
 </LanguageData>

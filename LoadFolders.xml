@@ -14,6 +14,7 @@
 		<li>Common</li>
 		<li>1.6</li>
 		<li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
+		<li IfModActiveAll="Ludeon.RimWorld.Ideology, Ludeon.RimWorld.Biotech">Common/Mods/IdeologyBiotech</li>
 		<li IfModActive="erdelf.HumanoidAlienRaces">Common/Mods/HumanoidAlienRaces</li>
 		<li IfModActive="erdelf.HumanoidAlienRaces">1.6/Mods/HumanoidAlienRaces</li>
 		<li IfModActive="void.charactereditor, void.charactereditor.unofficial">1.6/Mods/CharacterEditor</li>
@@ -27,6 +28,7 @@
 		<li>Common</li>
 		<li>1.7</li>
 		<li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
+		<li IfModActiveAll="Ludeon.RimWorld.Ideology, Ludeon.RimWorld.Biotech">Common/Mods/IdeologyBiotech</li>
 		<li IfModActive="erdelf.HumanoidAlienRaces">Common/Mods/HumanoidAlienRaces</li>
 		<li IfModActive="erdelf.HumanoidAlienRaces">1.7/Mods/HumanoidAlienRaces</li>
 		<li IfModActive="void.charactereditor, void.charactereditor.unofficial">1.7/Mods/CharacterEditor</li>

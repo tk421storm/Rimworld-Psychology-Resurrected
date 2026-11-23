@@ -18,7 +18,7 @@
   <ConversationDurationTitle>Durée de la mémoire des conversation</ConversationDurationTitle>
   <ConversationDurationTooltip>Réglez le temps que metteront vos colons pour oublier une conversation. Par défaut, c'est 60 jours, soit un an. Le minimum est 15 jours, et le maximum est 180 jours (3 ans). Baissez ce temps rendra les conversations de vos colons plus éphémères, et augmenter les rendra plus durables.</ConversationDurationTooltip>
   <ConvoMaxOpinionChangeTitle>Changement d'opinion max. par conversation</ConvoMaxOpinionChangeTitle>
-  <ConvoMaxOpinionChangeTooltip>Le plus grand changement d'opinion qu'une seule conversation peut causer (40 par défaut). Des valeurs plus élevées rendent les conversations plus importantes.</ConvoMaxOpinionChangeTooltip>
+  <ConvoMaxOpinionChangeTooltip>Le plus grand changement d'opinion qu'une seule conversation peut causer (18 par défaut). Chaque conversation compte selon la compatibilité des deux et leur accord sur le sujet. Les 10 dernières conversations avec chaque personne sont retenues, si bien qu'avec le temps l'opinion issue des conversations suit leur compatibilité. Des valeurs plus élevées rendent les conversations plus importantes.</ConvoMaxOpinionChangeTooltip>
   <ConvoMeanHoursTitle>Durée de discussion attendue</ConvoMeanHoursTitle>
   <ConvoMeanHoursTooltip>La durée moyenne d'une conversation, en heures (1,3 par défaut).</ConvoMeanHoursTooltip>
   <ConvoTimeScaleHoursTitle>Échelle de temps des conversations</ConvoTimeScaleHoursTitle>
@@ -83,6 +83,8 @@
   <DateRomanceChanceTooltip>Chance qu'un rendez-vous galant réussi pour les deux se termine par l'un demandant à l'autre de devenir amants (une tentative de romance normale, qui peut encore échouer). Elle est ajustée de x0,5 à x1,5 selon leur humeur et de x0,5 à x2 selon leur opinion mutuelle, et elle est nulle si l'une des opinions est sous l'opinion minimale de romance.</DateRomanceChanceTooltip>
   <DateRomanceBonusTitle>Bonus de romance par bon rendez-vous (%)</DateRomanceBonusTitle>
   <DateRomanceBonusTooltip>Ce que chaque bon rendez-vous passé du duo ajoute à la chance de romance après un rendez-vous, en pourcentage de celle-ci. Exemple avec les valeurs par défaut : après 2 bons rendez-vous passés, avec bonne humeur et bonnes opinions, la chance est d'environ 15 % x 2 = 30 %.</DateRomanceBonusTooltip>
+  <DateCaughtFightChanceTitle>Bagarres pour rendez-vous surpris (%)</DateCaughtFightChanceTitle>
+  <DateCaughtFightChanceTooltip>Quand un pion part en rendez-vous alors que son partenaire y trouverait à redire, le partenaire l'apprend où qu'il soit et pense moins de bien des deux. S'il voit le rendez-vous, il est contrarié et le rendez-vous prend fin. Voici la probabilité qu'il déclenche aussi une bagarre avec celui des deux qu'il apprécie désormais le moins (les codépendants s'en prennent toujours à l'autre). Elle dépend de son agressivité : nulle pour les plus doux, doublée pour les plus agressifs. Mettre à 0 pour désactiver les bagarres.</DateCaughtFightChanceTooltip>
   <PrintDebugInfoTitle>Afficher les infos de débogage</PrintDebugInfoTitle>
   <PrintDebugInfoTooltip>Écrit les décisions et les chances de Psychology dans le journal (rendez-vous, cour, romance après un rendez-vous, infidélité lors d'aventures), préfixées par [Psychology]. Utile pour les tests ou les rapports de bug ; à laisser désactivé en jeu normal. En mode développeur, les colons ont aussi un bouton « DEV: Romance » pour forcer rendez-vous et aventures.</PrintDebugInfoTooltip>
 </LanguageData>

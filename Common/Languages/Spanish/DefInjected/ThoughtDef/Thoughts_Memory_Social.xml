@@ -46,6 +46,10 @@
   <RebuffedMyDateRequest.stages.0.label>rechazó mi cita</RebuffedMyDateRequest.stages.0.label>
   <HungOut.stages.0.label>pasamos el rato juntos</HungOut.stages.0.label>
   <MissedDate.stages.0.label>faltó a nuestra cita</MissedDate.stages.0.label>
+  <DatedBehindMyBack.stages.0.label>tuvo una cita a mis espaldas</DatedBehindMyBack.stages.0.label>
+  <DatedMyPartner.stages.0.label>tuvo una cita con mi pareja</DatedMyPartner.stages.0.label>
+  <SawPartnerOnDate.stages.0.label>vi a {0} en una cita</SawPartnerOnDate.stages.0.label>
+  <SawPartnerOnDate.stages.0.description>Los vi juntos con mis propios ojos.</SawPartnerOnDate.stages.0.description>
   <Hug.stages.0.label>abrazo con {0}</Hug.stages.0.label>
   <Hug.stages.0.description>Un buen abrazo de alguien que me importa.</Hug.stages.0.description>
   <HugDeclined.stages.0.label>rechazó mi abrazo</HugDeclined.stages.0.label>

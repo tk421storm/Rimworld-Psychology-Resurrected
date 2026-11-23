@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- "childbirth" precept (Precepts_Children.xml). {ROLE_...} is the ideoligion's progenitor role. -->
+
+  <!-- Conceiving against the precept: both parents (10 days), and other pawns' opinion of each parent (15 days). -->
+
+  <ThoughtDef>
+    <defName>Psychology_Conceived_NonPartner</defName>
+    <durationDays>10</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>casual conception</label>
+        <description>I've conceived a child with someone I'm not even with. That's not how a child should come into the world.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Psychology_Conceived_NonPartner_Know</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>15</durationDays>
+    <stackLimit>100</stackLimit>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>casual conception</label>
+        <baseOpinionOffset>-5</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Psychology_Conceived_NonSpouse</defName>
+    <durationDays>10</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>child out of wedlock</label>
+        <description>I've conceived a child outside of marriage. It's wrong.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Psychology_Conceived_NonSpouse_Know</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>15</durationDays>
+    <stackLimit>100</stackLimit>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>child out of wedlock</label>
+        <baseOpinionOffset>-8</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Psychology_Conceived_NotProgenitor</defName>
+    <thoughtClass>Psychology.Thought_MemoryProgenitor</thoughtClass>
+    <durationDays>10</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>forbidden child</label>
+        <description>Only {ROLE_labelDef} may bring children into the world, and I've conceived one anyway.</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Psychology_Conceived_NotProgenitor_Know</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>15</durationDays>
+    <stackLimit>100</stackLimit>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>forbidden child</label>
+        <baseOpinionOffset>-10</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Psychology_Conceived_Forbidden</defName>
+    <durationDays>10</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>forbidden conception</label>
+        <description>I've conceived a child. That should never have happened.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Psychology_Conceived_Forbidden_Know</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>15</durationDays>
+    <stackLimit>100</stackLimit>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>forbidden conception</label>
+        <baseOpinionOffset>-15</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Progenitor only -->
+
+  <ThoughtDef>
+    <defName>Psychology_ProgenitorChildBorn</defName>
+    <thoughtClass>Psychology.Thought_MemoryProgenitor</thoughtClass>
+    <durationDays>6</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>the progenitor's child</label>
+        <description>{ROLE_labelDef} has brought a new child into the world. Our future is secure.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Psychology_ProgenitorHolder</defName>
+    <workerClass>Psychology.ThoughtWorker_Precept_ProgenitorHolder</workerClass>
+    <developmentalStageFilter>Adult</developmentalStageFilter>
+    <doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+    <stages>
+      <li>
+        <label>chosen to carry our future</label>
+        <description>I've been entrusted with bringing the next generation into the world. It's what I've always wanted.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>an unwanted calling</label>
+        <description>Everyone is counting on me to have children, and I'm not sure I even want them.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Psychology_NoProgenitor</defName>
+    <workerClass>Psychology.ThoughtWorker_Precept_NoProgenitor</workerClass>
+    <thoughtClass>Psychology.Thought_SituationalProgenitor</thoughtClass>
+    <developmentalStageFilter>Adult</developmentalStageFilter>
+    <doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+    <stages>
+      <li>
+        <label>no {ROLE_label}</label>
+        <description>We have no {ROLE_label}. Who will bring the next generation into the world?</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Progenitor only and forbidden -->
+
+  <ThoughtDef>
+    <defName>Psychology_LongingForChildren</defName>
+    <workerClass>Psychology.ThoughtWorker_Precept_LongingForChildren</workerClass>
+    <developmentalStageFilter>Adult</developmentalStageFilter>
+    <doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+    <stages>
+      <li>
+        <label>longing for children</label>
+        <description>I want children of my own, but our beliefs don't allow it.</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>longing for children</label>
+        <description>I want children of my own, but our beliefs don't allow it.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

@@ -34,6 +34,8 @@
 	<DateReasonAway>{0_labelShort} isn't here</DateReasonAway>
 	<DateReasonLeft>{0_labelShort} had to leave</DateReasonLeft>
 	<DateReasonBusy>{0_labelShort} is busy</DateReasonBusy>
+	<DateReasonCaught>{0_labelShort} caught them</DateReasonCaught>
+	<DateCaughtFight>{PAWN1_labelShort} caught {PAWN2_labelShort} on a date and started a fight!</DateCaughtFight>
 	<!-- Ritual dialog: a participant's planned date falls during the ritual. {PAWN} planned it with {PARTNER}, at {HOUR} o'clock, in {IN} (e.g. "2 hours"). -->
 	<RitualDateWillClash>{PAWN_labelShort} has a {KIND} with {PARTNER_labelShort} at hour {HOUR} (in {IN}), during this ritual. It will be pushed back, or cancelled if the ritual runs long.</RitualDateWillClash>
 	<RitualDateMightClash>{PAWN_labelShort}'s {KIND} with {PARTNER_labelShort} at hour {HOUR} (in {IN}) may fall during this ritual. It would be pushed back, or cancelled if the ritual runs long.</RitualDateMightClash>
@@ -54,4 +56,9 @@
 
 	<ChildFreePregnancyApproach>{PAWN_labelShort} is child-free and doesn't want children.</ChildFreePregnancyApproach>
 
+	<!-- Added to the "started a social fight" message by how well the pair usually gets on (personality compatibility). {MESSAGE} is that message; {PAWN1} started the fight with {PAWN2}. -->
+	<SocialFightCompatVeryHigh>{MESSAGE} Normally they get along so well!</SocialFightCompatVeryHigh>
+	<SocialFightCompatHigh>{MESSAGE} They usually get along.</SocialFightCompatHigh>
+	<SocialFightCompatLow>{MESSAGE} They've never really gotten along.</SocialFightCompatLow>
+	<SocialFightCompatVeryLow>{MESSAGE} They loathe each other.</SocialFightCompatVeryLow>
 </LanguageData>

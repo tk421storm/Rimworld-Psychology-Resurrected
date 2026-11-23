@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_ConceivedChild.label>зачатие ребёнка</Psychology_ConceivedChild.label>
+  <Psychology_ConceivedChild_NonPartner.label>зачатие ребёнка со случайным партнёром</Psychology_ConceivedChild_NonPartner.label>
+  <Psychology_ConceivedChild_NonSpouse.label>зачатие ребёнка вне брака</Psychology_ConceivedChild_NonSpouse.label>
+  <Psychology_ConceivedChild_NotProgenitor.label>зачатие ребёнка без прародителя</Psychology_ConceivedChild_NotProgenitor.label>
+  <Psychology_ProgenitorChildBorn.label>рождение ребёнка прародителя</Psychology_ProgenitorChildBorn.label>
+</LanguageData>
