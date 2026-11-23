@@ -26,6 +26,11 @@ public static class PersonalityNodeIdeoUtility
             {
                 foreach (PersonalityNodeMemeCertaintyModifier mcm in def.memeCertaintyModifiers)
                 {
+                    // Null when the meme's DLC or mod isn't loaded (GitHub issue #3: no Ideology).
+                    if (mcm.meme == null)
+                    {
+                        continue;
+                    }
                     if (!memesAffectedByNodes.ContainsKey(mcm.meme))
                     {
                         memesAffectedByNodes.Add(mcm.meme, new Dictionary<PersonalityNodeDef, float>());
@@ -38,6 +43,10 @@ public static class PersonalityNodeIdeoUtility
                 
                 foreach (PersonalityNodePreceptCertaintyModifier pcm in def.preceptCertaintyModifiers)
                 {
+                    if (pcm.precept == null)
+                    {
+                        continue;
+                    }
                     if (!preceptsAffectedByNodes.ContainsKey(pcm.precept))
                     {
                         preceptsAffectedByNodes.Add(pcm.precept, new Dictionary<PersonalityNodeDef, float>());

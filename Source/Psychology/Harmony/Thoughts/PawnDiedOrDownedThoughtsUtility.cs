@@ -19,11 +19,13 @@ namespace Psychology.Harmony;
 //     chance of becoming Desensitized for pawns without a strong trait either way
 //   - Bleeding Heart thoughts for colonists dying elsewhere, innocent prisoners dying, and colonists/prisoners being
 //     banished or abandoned to die
+// The parameters must match vanilla's types exactly (List<ThoughtToAddToAll>, not ref List<ThoughtDef>): stricter Harmony
+// builds refuse a mismatch, which aborted all of Psychology's patching on RimWorld 1.7 (GitHub issues #2, #4).
 [HarmonyPatch(typeof(PawnDiedOrDownedThoughtsUtility), "AppendThoughts_ForHumanlike")]
 public static class PawnDiedOrDownedThoughtUtility_AppendThoughtsPatch
 {
     [HarmonyPostfix]
-    public static void AppendPsychologyThoughts(Pawn victim, DamageInfo? dinfo, PawnDiedOrDownedThoughtsKind thoughtsKind, ref List<IndividualThoughtToAdd> outIndividualThoughts, ref List<ThoughtDef> outAllColonistsThoughts)
+    public static void AppendPsychologyThoughts(Pawn victim, DamageInfo? dinfo, PawnDiedOrDownedThoughtsKind thoughtsKind, List<IndividualThoughtToAdd> outIndividualThoughts, List<ThoughtToAddToAll> outAllColonistsThoughts)
     {
         bool flag = dinfo.HasValue && dinfo.Value.Def.execution;
         bool flag2 = victim.IsPrisonerOfColony && !victim.guilt.IsGuilty && !victim.InAggroMentalState;
@@ -101,11 +103,11 @@ public static class PawnDiedOrDownedThoughtUtility_AppendThoughtsPatch
         {
             if (victim.IsColonist)
             {
-                outAllColonistsThoughts.Add(ThoughtDefOfPsychology.ColonistAbandonedToDieBleedingHeart);
+                outAllColonistsThoughts.Add(new ThoughtToAddToAll(ThoughtDefOfPsychology.ColonistAbandonedToDieBleedingHeart));
             }
             else if (victim.IsPrisonerOfColony)
             {
-                outAllColonistsThoughts.Add(ThoughtDefOfPsychology.PrisonerAbandonedToDieBleedingHeart);
+                outAllColonistsThoughts.Add(new ThoughtToAddToAll(ThoughtDefOfPsychology.PrisonerAbandonedToDieBleedingHeart));
             }
         }
     }

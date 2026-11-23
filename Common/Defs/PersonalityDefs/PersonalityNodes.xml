@@ -41,27 +41,27 @@
 			</li>
 		</tenAspects>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_Prohibited</precept>
 				<modifier>-2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_Horrible</precept>
 				<modifier>-1.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_SpouseOnly_Strict</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_SpouseOnly_Moderate</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_SpouseOnly_Mild</precept>
 				<modifier>0</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_FreeApproved</precept>
 				<modifier>1</modifier>
 			</li>
@@ -175,25 +175,25 @@
 			</li>
 		</tenAspects>
 		<memeCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>HighLife</meme>
 				<modifier>0.5</modifier>
 			</li>
 		</memeCertaintyModifiers>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>DrugUse_Prohibited</precept>
 				<modifier>-2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>DrugUse_MedicalOnly</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>DrugUse_MedicalOrSocial</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>DrugUse_Essential</precept>
 				<modifier>2</modifier>
 			</li>
@@ -440,53 +440,53 @@
 			</li>
 		</tenAspects>
 		<memeCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>MaleSupremacy</meme>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Nudism</meme>
 				<modifier>-1.5</modifier>
 			</li>
 		</memeCertaintyModifiers>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_Prohibited</precept>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_Horrible</precept>
 				<modifier>1.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_SpouseOnly_Strict</precept>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_SpouseOnly_Moderate</precept>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_SpouseOnly_Mild</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Lovin_FreeApproved</precept>
 				<modifier>-2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>DrugUse_Prohibited</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>DrugUse_MedicalOnly</precept>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>DrugUse_MedicalOrSocial</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>DrugUse_Essential</precept>
 				<modifier>-2</modifier>
 			</li>
@@ -530,7 +530,7 @@
 			</li>
 		</tenAspects>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>NeuralSupercharge_Preferred</precept>
 				<modifier>1</modifier>
 			</li>
@@ -621,27 +621,27 @@
 			</li>
 		</tenAspects>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_None</precept>
 				<modifier>-2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_ExtremelySlow</precept>
 				<modifier>-1.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_VerySlow</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_Slow</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_Fast</precept>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_VeryFast</precept>
 				<modifier>1</modifier>
 			</li>
@@ -722,27 +722,27 @@
 			</li>
 		</tenAspects>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_None</precept>
 				<modifier>-2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_ExtremelySlow</precept>
 				<modifier>-1.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_VerySlow</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_Slow</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_Fast</precept>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_VeryFast</precept>
 				<modifier>1</modifier>
 			</li>
@@ -1071,7 +1071,7 @@
 			</li>
 		</tenAspects>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>WorkDrive_Tripled</precept>
 				<modifier>1</modifier>
 			</li>
@@ -1283,33 +1283,33 @@
 			</li>
 		</tenAspects>
 		<memeCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Individualist</meme>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Collectivist</meme>
 				<modifier>-2</modifier>
 			</li>
 		</memeCertaintyModifiers>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>MarriageName_AlwaysMans</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>MarriageName_Random</precept>
 				<modifier>-0.25</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>MarriageName_KeepNames</precept>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>MarriageName_UsuallyWomans</precept>
 				<modifier>-0.4</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>MarriageName_AlwaysWomans</precept>
 				<modifier>-0.5</modifier>
 			</li>
@@ -2157,15 +2157,15 @@
 			</li>
 		</incapableModifiers>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Proselytizing_Occasionally</precept>
 				<modifier>0.67</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Proselytizing_Sometimes</precept>
 				<modifier>1.33</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Proselytizing_Frequently</precept>
 				<modifier>2.00</modifier>
 			</li>
@@ -2375,59 +2375,59 @@
 			</li>
 		</tenAspects>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Execution_Abhorrent</precept>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Execution_Horrible</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Execution_HorribleIfInnocent</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Execution_DontCare</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Execution_RespectedIfGuilty</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>OrganUse_Abhorrent</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>OrganUse_Acceptable</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Skullspike_Desired</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Abhorrent</precept>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Horrible</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Acceptable</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Honorable</precept>
 				<modifier>-2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Raiding_Respected</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Raiding_Required</precept>
 				<modifier>-1.5</modifier>
 			</li>
@@ -2501,23 +2501,23 @@
 			</li>
 		</tenAspects>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Skullspike_Desired</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Abhorrent</precept>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Horrible</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Acceptable</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Honorable</precept>
 				<modifier>-2</modifier>
 			</li>
@@ -2790,59 +2790,59 @@
 			</li>
 		</tenAspects>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Cannibalism_Abhorrent</precept>
 				<modifier>0.3</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Cannibalism_Horrible</precept>
 				<modifier>0.2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Cannibalism_Disapproved</precept>
 				<modifier>0.1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Cannibalism_Acceptable</precept>
 				<modifier>-0.75</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Cannibalism_Preferred</precept>
 				<modifier>-1.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Cannibalism_RequiredStrong</precept>
 				<modifier>-3</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Execution_HorribleIfInnocent</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>OrganUse_Acceptable</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Abhorrent</precept>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Horrible</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Acceptable</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Slavery_Honorable</precept>
 				<modifier>-2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Raiding_Respected</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Raiding_Required</precept>
 				<modifier>-1.5</modifier>
 			</li>
@@ -3061,15 +3061,15 @@
 			</li>
 		</tenAspects>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Charity_Essential</precept>
 				<modifier>3</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Charity_Important</precept>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Charity_Worthwhile</precept>
 				<modifier>1</modifier>
 			</li>
@@ -3337,25 +3337,25 @@
 			</li>
 		</tenAspects>
 		<memeCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Raider</meme>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Supremacist</meme>
 				<modifier>2</modifier>
 			</li>
 		</memeCertaintyModifiers>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Skullspike_Desired</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Raiding_Respected</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Raiding_Required</precept>
 				<modifier>1.5</modifier>
 			</li>
@@ -3458,33 +3458,33 @@
 			</li>
 		</tenAspects>
 		<memeCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Individualist</meme>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Collectivist</meme>
 				<modifier>-2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Raider</meme>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Supremacist</meme>
 				<modifier>2</modifier>
 			</li>
 		</memeCertaintyModifiers>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Execution_RespectedIfGuilty</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Raiding_Respected</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Raiding_Required</precept>
 				<modifier>1.5</modifier>
 			</li>
@@ -3563,15 +3563,15 @@
 			</li>
 		</tenAspects>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Scarification_Extreme</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Scarification_Heavy</precept>
 				<modifier>-0.66</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Scarification_Minor</precept>
 				<modifier>-0.33</modifier>
 			</li>
@@ -3881,49 +3881,49 @@
 			</li>
 		</tenAspects>
 		<memeCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Loyalist</meme>
 				<modifier>2</modifier>
 			</li>
 		</memeCertaintyModifiers>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>IdeoDiversity_Abhorrent</precept>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>IdeoDiversity_Horrible</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>IdeoDiversity_Disapproved</precept>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>IdeoDiversity_Standard</precept>
 				<modifier>0</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>IdeoDiversity_Approved</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>IdeoDiversity_Respected</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>IdeoDiversity_Exalted</precept>
 				<modifier>-2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Apostasy_Abhorrent</precept>
 				<modifier>1.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Apostasy_Horrible</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Apostasy_Disapproved</precept>
 				<modifier>0.5</modifier>
 			</li>
@@ -4112,61 +4112,61 @@
 			</li>
 		</tenAspects>
 		<memeCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>FleshPurity</meme>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Guilty</meme>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<meme>Transhumanist</meme>
 				<modifier>-0.5</modifier>
 			</li>
 		</memeCertaintyModifiers>
 		<preceptCertaintyModifiers>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_None</precept>
 				<modifier>2</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_ExtremelySlow</precept>
 				<modifier>1.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_VerySlow</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_Slow</precept>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_Fast</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>Research_VeryFast</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>BodyMod_Abhorrent</precept>
 				<modifier>1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>BodyMod_Disapproved</precept>
 				<modifier>0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>BodyMod_Approved</precept>
 				<modifier>-0.5</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>AgeReversal_Demanded</precept>
 				<modifier>-1</modifier>
 			</li>
-			<li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<precept>BioSculpter_Despised</precept>
 				<modifier>1</modifier>
 			</li>
