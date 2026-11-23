@@ -22,6 +22,12 @@ namespace Psychology;
 ///     (FamilyUtility.UpdatePregnancyApproach), to tell when the player has changed it since.
 /// When the Kinsey system is disabled, the vanilla Gay/Bisexual/Asexual traits are used instead.
 /// </summary>
+// Put on a TraitDef (by XML patch): the trait multiplies the pawn's sex drive (Pawn_SexualityTracker.LibidoFactor).
+public class SexDriveTraitExtension : DefModExtension
+{
+  public float factor = 1f;
+}
+
 public class Pawn_SexualityTracker : IExposable
 {
   public int kinseyRating;
@@ -78,6 +84,42 @@ public class Pawn_SexualityTracker : IExposable
     this.pawn = p;
   }
 
+  // Libido genes (Biotech) on the sex drive: a gene that makes lovin' rarer (lovinMTBFactor above 1, low libido x2)
+  // divides the drive by it (x0.5); one that makes it more frequent (below 1, high libido x0.5) raises the drive by
+  // half as much as vanilla's frequency change (x1.5). Only active genes. With Kinsey on, lovin' frequency follows the
+  // sex drive, so RomanceUtility.LovinMtbSinglePawnFactorPsychology then leaves the gene factor out (no double count).
+  // Traits with a SexDriveTraitExtension (e.g. Vanilla Traits Expanded's insatiable, x1.5) multiply in too.
+  public static float LibidoFactor(Pawn pawn)
+  {
+    float factor = 1f;
+    List<Trait> traits = pawn.story?.traits?.allTraits;
+    if (traits != null)
+    {
+      for (int i = 0; i < traits.Count; i++)
+      {
+        SexDriveTraitExtension ext = traits[i].def.GetModExtension<SexDriveTraitExtension>();
+        if (ext != null && !traits[i].Suppressed)
+        {
+          factor *= ext.factor;
+        }
+      }
+    }
+    if (!ModsConfig.BiotechActive || pawn.genes == null)
+    {
+      return factor;
+    }
+    List<Gene> genes = pawn.genes.GenesListForReading;
+    for (int i = 0; i < genes.Count; i++)
+    {
+      float mtb = genes[i].def.lovinMTBFactor;
+      if (mtb > 0f && mtb != 1f && genes[i].Active)
+      {
+        factor *= mtb > 1f ? 1f / mtb : 1f + 0.5f * (1f / mtb - 1f);
+      }
+    }
+    return factor;
+  }
+
   // Age-adjusted drive: 0 below the species' romance age; otherwise the raw drive times an age curve evaluated at the
   // "human-equivalent" age (RomanticDriveCurve for dating, the gender-specific sex-drive curves for lovin), or the raw
   // drive for species without age gaps / with a minimum age of 0.
@@ -91,7 +133,7 @@ public class Pawn_SexualityTracker : IExposable
     float age = pawn.ageTracker.AgeBiologicalYearsFloat;
     SpeciesSettings settings = SpeciesHelper.GetOrMakeSpeciesSettingsFromThingDef(pawn.def);
     float minSettingsAge = isDating ? settings.minDatingAge : settings.minLovinAge;
-    float drive = isDating ? romanticDrive : sexDrive;
+    float drive = isDating ? romanticDrive : sexDrive * LibidoFactor(pawn);
     if (!settings.enablePsyche || minSettingsAge < 0f)
     {
       return 0f;

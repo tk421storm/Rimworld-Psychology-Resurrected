@@ -39,6 +39,7 @@ public static class PsycheHelper
   public static Dictionary<SkillDef, HashSet<int>> SkillModifierNodeDefDict = new Dictionary<SkillDef, HashSet<int>>();
   public static Dictionary<Pair<TraitDef, int>, Dictionary<int, float>> TraitModifierNodeDefDict = new Dictionary<Pair<TraitDef, int>, Dictionary<int, float>>();
   public static Dictionary<WorkTypeDef, Dictionary<int, float>> IncapableModifierNodeDefDict = new Dictionary<WorkTypeDef, Dictionary<int, float>>();
+  public static Dictionary<GeneDef, Dictionary<int, float>> GeneModifierNodeDefDict = new Dictionary<GeneDef, Dictionary<int, float>>();
 
   public static int seed;
   // Certainty per day per unit of (2 * rating - 1) * modifier; scaled by the "ideology/psyche" setting.
@@ -188,6 +189,22 @@ public static class PsycheHelper
             TraitModifierNodeDefDict[pair] = new Dictionary<int, float>();
           }
           TraitModifierNodeDefDict[pair][indexDict[pDef]] = traitMod.modifier;
+        }
+      }
+
+      if (pDef.geneModifiers.NullOrEmpty() != true)
+      {
+        foreach (PersonalityNodeGeneModifier geneMod in pDef.geneModifiers)
+        {
+          if (geneMod.gene == null)
+          {
+            continue;
+          }
+          if (GeneModifierNodeDefDict.ContainsKey(geneMod.gene) != true)
+          {
+            GeneModifierNodeDefDict[geneMod.gene] = new Dictionary<int, float>();
+          }
+          GeneModifierNodeDefDict[geneMod.gene][indexDict[pDef]] = geneMod.modifier;
         }
       }
 

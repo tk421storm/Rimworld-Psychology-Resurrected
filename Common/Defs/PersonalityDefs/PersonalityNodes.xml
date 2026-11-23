@@ -14,6 +14,18 @@
 				<trait>OpenMinded</trait>
 				<modifier>0.5</modifier>
 			</li>
+			<li MayRequire="Ludeon.RimWorld.Anomaly">
+				<trait>Occultist</trait>
+				<modifier>0.5</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Anomaly">
+				<trait>VoidFascination</trait>
+				<modifier>0.6</modifier>
+			</li>
+			<li>
+				<trait>Polygamous</trait>
+				<modifier>0.4</modifier>
+			</li>
 		</traitModifiers>
 		<bigFiveModifiers>
 			<li>2</li>
@@ -403,6 +415,10 @@
 				<trait>Lecher</trait>
 				<modifier>-0.9</modifier>
 			</li>
+			<li>
+				<trait>Ascetic</trait>
+				<modifier>0.4</modifier>
+			</li>
 		</traitModifiers>
 		<preferredDateHours>
 			<li>7</li>
@@ -790,6 +806,16 @@
 		<passionAffinities>
 			<li><skill>Artistic</skill><affinity>0.3</affinity></li>
 		</passionAffinities>
+		<traitModifiers>
+			<li>
+				<trait>Ascetic</trait>
+				<modifier>-0.4</modifier>
+			</li>
+			<li>
+				<trait>Gourmet</trait>
+				<modifier>0.5</modifier>
+			</li>
+		</traitModifiers>
 	</Psychology.PersonalityNodeDef>
 	<Psychology.PersonalityNodeDef>
 		<defName>Geeky</defName>
@@ -1152,6 +1178,14 @@
 				<degree>-2</degree>
 				<modifier>-0.6</modifier>
 			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<trait>Recluse</trait>
+				<modifier>0.6</modifier>
+			</li>
+			<li>
+				<trait>ChildFree</trait>
+				<modifier>0.5</modifier>
+			</li>
 		</traitModifiers>
 		<incapableModifiers>
 			<li>
@@ -1473,6 +1507,10 @@
 				<degree>1</degree>
 				<modifier>-0.75</modifier>
 			</li>
+			<li>
+				<trait>Pyromaniac</trait>
+				<modifier>0.5</modifier>
+			</li>
 		</traitModifiers>
 	</Psychology.PersonalityNodeDef>
 	<Psychology.PersonalityNodeDef>
@@ -1605,7 +1643,21 @@
 				<degree>1</degree>
 				<modifier>0.4</modifier>
 			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<trait>Recluse</trait>
+				<modifier>-0.85</modifier>
+			</li>
 		</traitModifiers>
+		<geneModifiers>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Sanguine</gene>
+				<modifier>0.7</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Optimist</gene>
+				<modifier>0.4</modifier>
+			</li>
+		</geneModifiers>
 		<incapableModifiers>
 			<li>
 				<type>Warden</type>
@@ -1803,7 +1855,30 @@
 				<degree>-2</degree>
 				<modifier>-0.95</modifier>
 			</li>
+			<li MayRequire="Ludeon.RimWorld.Anomaly">
+				<trait>Joyous</trait>
+				<modifier>0.8</modifier>
+			</li>
 		</traitModifiers>
+		<!-- Biotech genes: aggression and mood genes act like the matching traits (mood genes as Natural Mood). -->
+		<geneModifiers>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Sanguine</gene>
+				<modifier>0.95</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Optimist</gene>
+				<modifier>0.9</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Pessimist</gene>
+				<modifier>-0.9</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Depressive</gene>
+				<modifier>-0.95</modifier>
+			</li>
+		</geneModifiers>
 		<preferredDateHours>
 			<li>10</li>
 			<li>11</li>
@@ -1890,6 +1965,14 @@
 				<trait>Sedentary</trait>
 				<modifier>-0.9</modifier>
 			</li>
+			<li>
+				<trait>Wimp</trait>
+				<modifier>-0.3</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Anomaly">
+				<trait>VoidFascination</trait>
+				<modifier>0.4</modifier>
+			</li>
 		</traitModifiers>
 		<bigFiveModifiers>
 			<li>0.6</li>
@@ -1955,6 +2038,12 @@
 			<li><skill>Shooting</skill><affinity>0.2</affinity></li>
 			<li><skill>Melee</skill><affinity>0.2</affinity></li>
 		</passionAffinities>
+		<traitModifiers>
+			<li>
+				<trait>Wimp</trait>
+				<modifier>-0.5</modifier>
+			</li>
+		</traitModifiers>
 	</Psychology.PersonalityNodeDef>
 	<Psychology.PersonalityNodeDef>
 		<defName>Outspoken</defName>
@@ -2170,6 +2259,10 @@
 			<li>
 				<trait>Unstable</trait>
 				<modifier>-0.2</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Anomaly">
+				<trait>Disturbing</trait>
+				<modifier>-0.5</modifier>
 			</li>
 		</traitModifiers>
 		<preferredDateHours>
@@ -3092,6 +3185,12 @@
 				<modifier>-0.95</modifier>
 			</li>
 		</traitModifiers>
+		<geneModifiers>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Aggression_HyperAggressive</gene>
+				<modifier>-0.4</modifier>
+			</li>
+		</geneModifiers>
 		<incapableModifiers>
 			<li>
 				<type>Warden</type>
@@ -3186,7 +3285,30 @@
 				<trait>BleedingHeart</trait>
 				<modifier>-0.8</modifier>
 			</li>
+			<li>
+				<trait>Brawler</trait>
+				<modifier>0.5</modifier>
+			</li>
 		</traitModifiers>
+		<!-- Biotech genes: aggression and mood genes act like the matching traits (mood genes as Natural Mood). -->
+		<geneModifiers>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Aggression_DeadCalm</gene>
+				<modifier>-0.9</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Aggression_Aggressive</gene>
+				<modifier>0.6</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Aggression_HyperAggressive</gene>
+				<modifier>0.85</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>ViolenceDisabled</gene>
+				<modifier>-0.7</modifier>
+			</li>
+		</geneModifiers>
 		<incapableModifiers>
 			<li>
 				<type>Hunting</type>
@@ -3306,6 +3428,10 @@
 			<li>
 				<trait>Jealous</trait>
 				<modifier>0.6</modifier>
+			</li>
+			<li>
+				<trait>Brawler</trait>
+				<modifier>0.3</modifier>
 			</li>
 		</traitModifiers>
 		<preferredDateHours>
@@ -3565,6 +3691,28 @@
 				<modifier>-0.9</modifier>
 			</li>
 		</traitModifiers>
+		<geneModifiers>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Aggression_DeadCalm</gene>
+				<modifier>0.5</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Aggression_Aggressive</gene>
+				<modifier>-0.3</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Aggression_HyperAggressive</gene>
+				<modifier>-0.5</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Pessimist</gene>
+				<modifier>-0.5</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Depressive</gene>
+				<modifier>-0.75</modifier>
+			</li>
+		</geneModifiers>
 		<preferredDateHours>
 			<li>17</li>
 			<li>18</li>
@@ -3706,6 +3854,18 @@
 				<trait>Unstable</trait>
 				<modifier>0.9</modifier>
 			</li>
+			<li>
+				<trait>DislikesMen</trait>
+				<modifier>0.5</modifier>
+			</li>
+			<li>
+				<trait>DislikesWomen</trait>
+				<modifier>0.5</modifier>
+			</li>
+			<li>
+				<trait>Polygamous</trait>
+				<modifier>-0.3</modifier>
+			</li>
 		</traitModifiers>
 		<bigFiveModifiers>
 			<li>0</li>
@@ -3845,7 +4005,29 @@
 				<degree>-2</degree>
 				<modifier>-0.8</modifier>
 			</li>
+			<li MayRequire="Ludeon.RimWorld.Anomaly">
+				<trait>Joyous</trait>
+				<modifier>0.6</modifier>
+			</li>
 		</traitModifiers>
+		<geneModifiers>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Sanguine</gene>
+				<modifier>0.95</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Optimist</gene>
+				<modifier>0.9</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Pessimist</gene>
+				<modifier>-0.9</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">
+				<gene>Mood_Depressive</gene>
+				<modifier>-0.95</modifier>
+			</li>
+		</geneModifiers>
 		<bigFiveModifiers>
 			<li>0</li>
 			<li>0</li>
@@ -3901,6 +4083,10 @@
 			<li>
 				<trait>BodyPurist</trait>
 				<modifier>0.5</modifier>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Anomaly">
+				<trait>PerfectMemory</trait>
+				<modifier>0.4</modifier>
 			</li>
 		</traitModifiers>
 		<preferredDateHours>

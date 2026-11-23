@@ -32,6 +32,8 @@ public class PersonalityNodeDef : Def
     public List<PersonalityNodeSkillModifier> skillModifiers;
     //A list of the traits that modify this node.
     public List<PersonalityNodeTraitModifier> traitModifiers;
+    // Genes that modify this node (Biotech or modded xenogenes), like traitModifiers.
+    public List<PersonalityNodeGeneModifier> geneModifiers;
     // Growth moments only: leans the passions offered to a child. See GrowthMomentWeights.PassionWeight.
     public List<PersonalityNodePassionAffinity> passionAffinities;
     //A list of the work types that being incapable of modify this node.

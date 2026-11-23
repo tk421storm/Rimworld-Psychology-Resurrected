@@ -423,6 +423,23 @@ public class Pawn_PsycheTracker : IExposable
       }
     }
 
+    // Genes, like traits (PersonalityNodeDef.geneModifiers). Only active ones: an overridden gene doesn't count.
+    if (pawn.genes != null && PsycheHelper.GeneModifierNodeDefDict.Count > 0)
+    {
+      List<Gene> genes = pawn.genes.GenesListForReading;
+      for (int g = 0; g < genes.Count; g++)
+      {
+        if (!genes[g].Active || !PsycheHelper.GeneModifierNodeDefDict.TryGetValue(genes[g].def, out dict))
+        {
+          continue;
+        }
+        foreach (KeyValuePair<int, float> kvp in dict)
+        {
+          tM[kvp.Key] = PsycheHelper.RelativisticAddition(tM[kvp.Key], kvp.Value);
+        }
+      }
+    }
+
     float skillWeight;
     if (skills.NullOrEmpty() != true)
     {

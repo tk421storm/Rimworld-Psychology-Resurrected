@@ -19,6 +19,7 @@ namespace Psychology;
 ///   - On load, syncs vanilla orientation traits with the Kinsey setting.
 ///   - Every 12 hours, lets pawns pick their pregnancy approach (FamilyUtility.UpdatePregnancyApproaches).
 ///   - Once a day, lets pairs whose last courtship date went well ask for another (RomanceUtility.TrySecondDates).
+///   - Once a day, gives anxiety back to pawns whose anxiety trait is without it (TraitAnxiety.DailyCheck).
 ///   - The date history: every completed courtship date, one DateRecord per pawn (RecordDate). Unlike the date memories
 ///     it doesn't expire; a pawn's own records are cleared when they marry (ClearDateHistory), and records of pawns the
 ///     game has discarded are dropped on save.
@@ -119,6 +120,7 @@ public class PsychologyGameComponent : GameComponent
     if (GenTicks.TicksGame % GenDate.TicksPerDay == 31337 % GenDate.TicksPerDay)
     {
       RomanceUtility.TrySecondDates();
+      TraitAnxiety.DailyCheck();
     }
   }
 

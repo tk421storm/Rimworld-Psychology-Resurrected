@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Vanilla Traits Expanded's "anxious" lives with Psychology's anxiety: gaining the trait gives Anxiety at "minor"
+       (occasional panic attacks), treatable down like break-induced anxiety; if cured while the trait remains it comes
+       back at "managed" (Psychology.TraitAnxietyExtension). -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/TraitDef[defName="VTE_Anxious"]</xpath>
+    <value>
+      <li Class="Psychology.TraitAnxietyExtension">
+        <initialSeverity>0.3</initialSeverity>
+        <returnSeverity>0.1</returnSeverity>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ...and shapes their personality: tense, shy and unsure of themselves. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Psychology.PersonalityNodeDef[defName="LaidBack"]/traitModifiers</xpath>
+    <value>
+      <li>
+        <trait>VTE_Anxious</trait>
+        <modifier>-0.9</modifier>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Psychology.PersonalityNodeDef[defName="Extroverted"]/traitModifiers</xpath>
+    <value>
+      <li>
+        <trait>VTE_Anxious</trait>
+        <modifier>-0.6</modifier>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="Psychology.PatchOperationAddOrCreate">
+    <xpath>Defs/Psychology.PersonalityNodeDef[defName="Confident"]/traitModifiers</xpath>
+    <value>
+      <li>
+        <trait>VTE_Anxious</trait>
+        <modifier>-0.6</modifier>
+      </li>
+    </value>
+  </Operation>
+</Patch>

@@ -107,7 +107,9 @@ namespace Psychology
         num /= 2f * level;
       }
 
-      if (ModsConfig.BiotechActive && pawn.genes != null)
+      // Libido genes: with Kinsey on they're part of the sex drive (Pawn_SexualityTracker.LibidoFactor), which the age
+      // factor below divides by, so they're only applied here with Kinsey off.
+      if (!PsychologySettings.enableKinsey && ModsConfig.BiotechActive && pawn.genes != null)
       {
         foreach (Gene gene in pawn.genes.GenesListForReading)
         {
