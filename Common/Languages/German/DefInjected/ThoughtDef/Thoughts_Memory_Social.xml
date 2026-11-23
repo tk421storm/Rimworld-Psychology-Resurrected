@@ -54,4 +54,12 @@
   <Hug.stages.0.description>Eine schöne Umarmung von jemandem, der mir wichtig ist.</Hug.stages.0.description>
   <HugDeclined.stages.0.label>hat meine Umarmung abgelehnt</HugDeclined.stages.0.label>
   <HugDeclined.stages.0.description>Ich wollte doch nur eine Umarmung.</HugDeclined.stages.0.description>
+  <DateMood.stages.0.label>schreckliches Date mit {0}</DateMood.stages.0.label>
+  <DateMood.stages.0.description>Das war eine Katastrophe. Ich will einfach vergessen, dass es passiert ist.</DateMood.stages.0.description>
+  <DateMood.stages.1.label>schlechtes Date mit {0}</DateMood.stages.1.label>
+  <DateMood.stages.1.description>Das Date lief nicht so, wie ich gehofft hatte.</DateMood.stages.1.description>
+  <DateMood.stages.2.label>schönes Date mit {0}</DateMood.stages.2.label>
+  <DateMood.stages.2.description>Wir hatten eine schöne Zeit zusammen.</DateMood.stages.2.description>
+  <DateMood.stages.3.label>wundervolles Date mit {0}</DateMood.stages.3.label>
+  <DateMood.stages.3.description>Was für ein wundervolles Date! Ich kann nicht aufhören zu lächeln.</DateMood.stages.3.description>
 </LanguageData>

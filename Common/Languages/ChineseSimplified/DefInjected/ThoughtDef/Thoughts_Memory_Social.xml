@@ -54,4 +54,12 @@
   <Hug.stages.0.description>来自在乎的人的一个好拥抱。</Hug.stages.0.description>
   <HugDeclined.stages.0.label>拒绝了我的拥抱</HugDeclined.stages.0.label>
   <HugDeclined.stages.0.description>我只是想要一个拥抱。</HugDeclined.stages.0.description>
+  <DateMood.stages.0.label>和{0}的约会糟透了</DateMood.stages.0.label>
+  <DateMood.stages.0.description>简直是一场灾难。我只想忘掉这件事。</DateMood.stages.0.description>
+  <DateMood.stages.1.label>和{0}的约会不太顺利</DateMood.stages.1.label>
+  <DateMood.stages.1.description>这次约会没有我希望的那么好。</DateMood.stages.1.description>
+  <DateMood.stages.2.label>和{0}的约会很愉快</DateMood.stages.2.label>
+  <DateMood.stages.2.description>我们一起度过了愉快的时光。</DateMood.stages.2.description>
+  <DateMood.stages.3.label>和{0}的约会美妙极了</DateMood.stages.3.label>
+  <DateMood.stages.3.description>多么美妙的约会！我忍不住一直在笑。</DateMood.stages.3.description>
 </LanguageData>

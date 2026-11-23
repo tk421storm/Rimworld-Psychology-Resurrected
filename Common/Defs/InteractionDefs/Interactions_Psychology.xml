@@ -212,6 +212,65 @@
       </rulesStrings>
     </rulePack>
   </RulePackDef>
+
+  <!-- Date moments (Psychology.InteractionWorker_DateMoment): only on a date, they move how it goes. -->
+  <InteractionDef>
+    <defName>DateFlirt</defName>
+    <label>flirt</label>
+    <workerClass>Psychology.InteractionWorker_DateFlirt</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/Romance</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] flirted with [RECIPIENT_nameDef].</li>
+        <li>r_logentry->[INITIATOR_nameDef] gave [RECIPIENT_nameDef] a playful wink.</li>
+        <li>r_logentry->[INITIATOR_nameDef] teased [RECIPIENT_nameDef] with a smile.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+  <InteractionDef>
+    <defName>DateCompliment</defName>
+    <label>compliment</label>
+    <workerClass>Psychology.InteractionWorker_DateCompliment</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/KindWords</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] complimented [RECIPIENT_nameDef] on [RECIPIENT_possessive] [quality].</li>
+        <li>r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] how much [INITIATOR_pronoun] liked [RECIPIENT_possessive] [quality].</li>
+
+        <li>quality->smile</li>
+        <li>quality->laugh</li>
+        <li>quality->eyes</li>
+        <li>quality->sense of humor</li>
+        <li>quality->taste</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+  <InteractionDef>
+    <defName>DateLaugh</defName>
+    <label>shared laugh</label>
+    <workerClass>Psychology.InteractionWorker_DateLaugh</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WordOfJoy</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] made [RECIPIENT_nameDef] laugh.</li>
+        <li>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] shared a laugh.</li>
+        <li>r_logentry->[INITIATOR_nameDef] cracked a joke that had [RECIPIENT_nameDef] in stitches.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+  <InteractionDef>
+    <defName>DateAwkwardSilence</defName>
+    <label>awkward silence</label>
+    <workerClass>Psychology.InteractionWorker_DateAwkwardSilence</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/Slight</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] fell into an awkward silence.</li>
+        <li>r_logentry->[INITIATOR_nameDef] couldn't think of anything to say to [RECIPIENT_nameDef].</li>
+        <li>r_logentry->[INITIATOR_nameDef]'s joke fell flat with [RECIPIENT_nameDef].</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
   
   
 

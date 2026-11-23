@@ -29,4 +29,25 @@
   <Hug.logRulesInitiator.rulesStrings.4>hug-&gt;тёплые объятия</Hug.logRulesInitiator.rulesStrings.4>
   <Hug.logRulesInitiator.rulesStrings.5>hug-&gt;крепкие объятия</Hug.logRulesInitiator.rulesStrings.5>
   <Hug.logRulesInitiator.rulesStrings.6>hug-&gt;быстрые объятия</Hug.logRulesInitiator.rulesStrings.6>
+  <!-- Date moments -->
+  <DateFlirt.label>флирт</DateFlirt.label>
+  <DateFlirt.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? флиртовал : флиртовала} с [RECIPIENT_nameDef].</DateFlirt.logRulesInitiator.rulesStrings.0>
+  <DateFlirt.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] игриво {INITIATOR_gender ? подмигнул : подмигнула} [RECIPIENT_nameDef].</DateFlirt.logRulesInitiator.rulesStrings.1>
+  <DateFlirt.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef] с улыбкой {INITIATOR_gender ? поддразнил : поддразнила} [RECIPIENT_nameDef].</DateFlirt.logRulesInitiator.rulesStrings.2>
+  <DateCompliment.label>комплимент</DateCompliment.label>
+  <DateCompliment.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? похвалил : похвалила} [quality] [RECIPIENT_nameDef].</DateCompliment.logRulesInitiator.rulesStrings.0>
+  <DateCompliment.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? сделал : сделала} [RECIPIENT_nameDef] приятный комплимент.</DateCompliment.logRulesInitiator.rulesStrings.1>
+  <DateCompliment.logRulesInitiator.rulesStrings.2>quality-&gt;улыбку</DateCompliment.logRulesInitiator.rulesStrings.2>
+  <DateCompliment.logRulesInitiator.rulesStrings.3>quality-&gt;смех</DateCompliment.logRulesInitiator.rulesStrings.3>
+  <DateCompliment.logRulesInitiator.rulesStrings.4>quality-&gt;глаза</DateCompliment.logRulesInitiator.rulesStrings.4>
+  <DateCompliment.logRulesInitiator.rulesStrings.5>quality-&gt;чувство юмора</DateCompliment.logRulesInitiator.rulesStrings.5>
+  <DateCompliment.logRulesInitiator.rulesStrings.6>quality-&gt;вкус</DateCompliment.logRulesInitiator.rulesStrings.6>
+  <DateLaugh.label>общий смех</DateLaugh.label>
+  <DateLaugh.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? рассмешил : рассмешила} [RECIPIENT_nameDef].</DateLaugh.logRulesInitiator.rulesStrings.0>
+  <DateLaugh.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] и [RECIPIENT_nameDef] вместе посмеялись.</DateLaugh.logRulesInitiator.rulesStrings.1>
+  <DateLaugh.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? рассказал : рассказала} шутку, от которой [RECIPIENT_nameDef] {RECIPIENT_gender ? хохотал : хохотала} до слёз.</DateLaugh.logRulesInitiator.rulesStrings.2>
+  <DateAwkwardSilence.label>неловкое молчание</DateAwkwardSilence.label>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.0>r_logentry-&gt;Между [INITIATOR_nameDef] и [RECIPIENT_nameDef] повисло неловкое молчание.</DateAwkwardSilence.logRulesInitiator.rulesStrings.0>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] не {INITIATOR_gender ? знал : знала}, что сказать [RECIPIENT_nameDef].</DateAwkwardSilence.logRulesInitiator.rulesStrings.1>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.2>r_logentry-&gt;Шутка [INITIATOR_nameDef] не рассмешила [RECIPIENT_nameDef].</DateAwkwardSilence.logRulesInitiator.rulesStrings.2>
 </LanguageData>

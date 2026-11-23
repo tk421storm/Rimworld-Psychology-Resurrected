@@ -511,6 +511,38 @@
 		</stages>
 	</ThoughtDef>
 
+	<!-- Mood after any date (courtship, date night, or ruined by the other's mental break), alongside the opinion memory.
+	     The stage is forced by how the date went for the pawn (RomanceUtility.GainDateMemory): awful <= -0.6, bad <= -0.2,
+	     nice >= 0.2, wonderful >= 0.6; nothing in between. -->
+	<ThoughtDef>
+		<defName>DateMood</defName>
+		<durationDays>2.0</durationDays>
+		<stackLimit>2</stackLimit>
+		<stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+		<stages>
+			<li>
+				<label>awful date with {0}</label>
+				<description>That was a disaster. I just want to forget it ever happened.</description>
+				<baseMoodEffect>-6</baseMoodEffect>
+			</li>
+			<li>
+				<label>bad date with {0}</label>
+				<description>That date didn't go the way I hoped.</description>
+				<baseMoodEffect>-3</baseMoodEffect>
+			</li>
+			<li>
+				<label>nice date with {0}</label>
+				<description>We had a nice time together.</description>
+				<baseMoodEffect>3</baseMoodEffect>
+			</li>
+			<li>
+				<label>wonderful date with {0}</label>
+				<description>What a wonderful date! I can't stop smiling.</description>
+				<baseMoodEffect>6</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
 	<!-- Hugs (Psychology.InteractionWorker_Hug). While either memory lasts, that pair won't try again. -->
 	<ThoughtDef>
 		<defName>Hug</defName>

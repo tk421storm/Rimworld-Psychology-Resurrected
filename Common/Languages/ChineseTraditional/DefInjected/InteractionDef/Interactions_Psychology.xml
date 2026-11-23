@@ -28,4 +28,25 @@
   <AskOutOnDate.label>邀请约会</AskOutOnDate.label>
   <AskOutOnDate.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef] 邀请 [RECIPIENT_nameDef] 出去约会。</AskOutOnDate.logRulesInitiator.rulesStrings.0>
 
+  <!-- Date moments -->
+  <DateFlirt.label>調情</DateFlirt.label>
+  <DateFlirt.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef]和[RECIPIENT_nameDef]調情。</DateFlirt.logRulesInitiator.rulesStrings.0>
+  <DateFlirt.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef]俏皮地對[RECIPIENT_nameDef]眨了眨眼。</DateFlirt.logRulesInitiator.rulesStrings.1>
+  <DateFlirt.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef]笑著逗了逗[RECIPIENT_nameDef]。</DateFlirt.logRulesInitiator.rulesStrings.2>
+  <DateCompliment.label>稱讚</DateCompliment.label>
+  <DateCompliment.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef]稱讚了[RECIPIENT_nameDef]的[quality]。</DateCompliment.logRulesInitiator.rulesStrings.0>
+  <DateCompliment.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef]告訴[RECIPIENT_nameDef]自己有多喜歡[RECIPIENT_nameDef]的[quality]。</DateCompliment.logRulesInitiator.rulesStrings.1>
+  <DateCompliment.logRulesInitiator.rulesStrings.2>quality-&gt;笑容</DateCompliment.logRulesInitiator.rulesStrings.2>
+  <DateCompliment.logRulesInitiator.rulesStrings.3>quality-&gt;笑聲</DateCompliment.logRulesInitiator.rulesStrings.3>
+  <DateCompliment.logRulesInitiator.rulesStrings.4>quality-&gt;眼睛</DateCompliment.logRulesInitiator.rulesStrings.4>
+  <DateCompliment.logRulesInitiator.rulesStrings.5>quality-&gt;幽默感</DateCompliment.logRulesInitiator.rulesStrings.5>
+  <DateCompliment.logRulesInitiator.rulesStrings.6>quality-&gt;品味</DateCompliment.logRulesInitiator.rulesStrings.6>
+  <DateLaugh.label>開懷一笑</DateLaugh.label>
+  <DateLaugh.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef]逗得[RECIPIENT_nameDef]哈哈大笑。</DateLaugh.logRulesInitiator.rulesStrings.0>
+  <DateLaugh.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef]和[RECIPIENT_nameDef]一起開懷大笑。</DateLaugh.logRulesInitiator.rulesStrings.1>
+  <DateLaugh.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef]講了個笑話，把[RECIPIENT_nameDef]笑得前仰後合。</DateLaugh.logRulesInitiator.rulesStrings.2>
+  <DateAwkwardSilence.label>尷尬的沉默</DateAwkwardSilence.label>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef]和[RECIPIENT_nameDef]陷入了尷尬的沉默。</DateAwkwardSilence.logRulesInitiator.rulesStrings.0>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef]不知道該對[RECIPIENT_nameDef]說些什麼。</DateAwkwardSilence.logRulesInitiator.rulesStrings.1>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef]的笑話沒能逗笑[RECIPIENT_nameDef]。</DateAwkwardSilence.logRulesInitiator.rulesStrings.2>
 </LanguageData>

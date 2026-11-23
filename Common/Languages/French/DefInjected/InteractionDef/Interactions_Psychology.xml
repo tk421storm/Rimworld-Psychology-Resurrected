@@ -29,4 +29,25 @@
   <Hug.logRulesInitiator.rulesStrings.4>hug-&gt;câlin chaleureux</Hug.logRulesInitiator.rulesStrings.4>
   <Hug.logRulesInitiator.rulesStrings.5>hug-&gt;gros câlin</Hug.logRulesInitiator.rulesStrings.5>
   <Hug.logRulesInitiator.rulesStrings.6>hug-&gt;petit câlin</Hug.logRulesInitiator.rulesStrings.6>
+  <!-- Date moments -->
+  <DateFlirt.label>flirt</DateFlirt.label>
+  <DateFlirt.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef] a flirté avec [RECIPIENT_nameDef].</DateFlirt.logRulesInitiator.rulesStrings.0>
+  <DateFlirt.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] a fait un clin d'œil espiègle à [RECIPIENT_nameDef].</DateFlirt.logRulesInitiator.rulesStrings.1>
+  <DateFlirt.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef] a taquiné [RECIPIENT_nameDef] avec un sourire.</DateFlirt.logRulesInitiator.rulesStrings.2>
+  <DateCompliment.label>compliment</DateCompliment.label>
+  <DateCompliment.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef] a complimenté [RECIPIENT_nameDef] sur [quality].</DateCompliment.logRulesInitiator.rulesStrings.0>
+  <DateCompliment.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] combien [INITIATOR_pronoun] aimait [quality].</DateCompliment.logRulesInitiator.rulesStrings.1>
+  <DateCompliment.logRulesInitiator.rulesStrings.2>quality-&gt;son sourire</DateCompliment.logRulesInitiator.rulesStrings.2>
+  <DateCompliment.logRulesInitiator.rulesStrings.3>quality-&gt;son rire</DateCompliment.logRulesInitiator.rulesStrings.3>
+  <DateCompliment.logRulesInitiator.rulesStrings.4>quality-&gt;ses yeux</DateCompliment.logRulesInitiator.rulesStrings.4>
+  <DateCompliment.logRulesInitiator.rulesStrings.5>quality-&gt;son sens de l'humour</DateCompliment.logRulesInitiator.rulesStrings.5>
+  <DateCompliment.logRulesInitiator.rulesStrings.6>quality-&gt;ses goûts</DateCompliment.logRulesInitiator.rulesStrings.6>
+  <DateLaugh.label>fou rire partagé</DateLaugh.label>
+  <DateLaugh.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef] a fait rire [RECIPIENT_nameDef].</DateLaugh.logRulesInitiator.rulesStrings.0>
+  <DateLaugh.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont ri ensemble.</DateLaugh.logRulesInitiator.rulesStrings.1>
+  <DateLaugh.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef] a fait une blague qui a fait mourir de rire [RECIPIENT_nameDef].</DateLaugh.logRulesInitiator.rulesStrings.2>
+  <DateAwkwardSilence.label>silence gêné</DateAwkwardSilence.label>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] sont tombés dans un silence gêné.</DateAwkwardSilence.logRulesInitiator.rulesStrings.0>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] ne savait plus quoi dire à [RECIPIENT_nameDef].</DateAwkwardSilence.logRulesInitiator.rulesStrings.1>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.2>r_logentry-&gt;La blague de [INITIATOR_nameDef] est tombée à plat auprès de [RECIPIENT_nameDef].</DateAwkwardSilence.logRulesInitiator.rulesStrings.2>
 </LanguageData>

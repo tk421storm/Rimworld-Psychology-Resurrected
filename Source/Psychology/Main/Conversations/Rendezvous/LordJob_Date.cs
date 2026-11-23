@@ -14,7 +14,7 @@ namespace Psychology
 {
     // A 4-6 hour date. Ends early on danger, a new injury, a mental break (which ruins it for the other: a bad date memory),
     // drafting, work time or exhaustion. Finishing any date, date night or courtship, gives each a good or bad date memory
-    // scaled by how it went for them (RomanceUtility.DateQuality). A courtship date is also put on record, and if it went
+    // scaled by how it went for them (RomanceUtility.DateQuality, plus the date's moments: Rated). A courtship date is also put on record, and if it went
     // well for both it may end in a romance attempt. The outcome (or why it was cut short) is shown as a top-left message.
     // Partners may be invited to bed once per date (lovinAsked; RomanceAttemptRouter, DateLovin).
     // A date can be cheating: a dater's partner minds (RendezvousUtility.PartnersWhoMind). Those partners hear of it when
@@ -71,8 +71,8 @@ namespace Psychology
                 return;
             }
             // Rated like a courtship date. (WentOnDate, the old flat memory, is kept only so old saves load.)
-            float initiatorQuality = RomanceUtility.DateQuality(this.initiator, this.recipient);
-            float recipientQuality = RomanceUtility.DateQuality(this.recipient, this.initiator);
+            float initiatorQuality = this.Rated(this.initiator, this.recipient);
+            float recipientQuality = this.Rated(this.recipient, this.initiator);
             RomanceUtility.GainDateMemory(this.initiator, this.recipient, initiatorQuality);
             RomanceUtility.GainDateMemory(this.recipient, this.initiator, recipientQuality);
             OutcomeMessage(initiatorQuality, recipientQuality);
@@ -131,7 +131,7 @@ namespace Psychology
         private void RuinedBy(Pawn breaker)
         {
             Pawn other = breaker == this.initiator ? this.recipient : this.initiator;
-            float quality = Mathf.Min(RomanceUtility.DateQuality(other, breaker), RuinedDateQuality);
+            float quality = Mathf.Min(this.Rated(other, breaker), RuinedDateQuality);
             if (this.courtship)
             {
                 PsycheHelper.GameComp.RecordDate(other, breaker, quality);
@@ -145,8 +145,8 @@ namespace Psychology
         {
             // Count earlier good dates first, so this one doesn't count towards its own romance roll.
             float previousGoodDates = (RomanceUtility.GoodDateCount(this.initiator, this.recipient) + RomanceUtility.GoodDateCount(this.recipient, this.initiator)) / 2f;
-            float initiatorQuality = RomanceUtility.DateQuality(this.initiator, this.recipient);
-            float recipientQuality = RomanceUtility.DateQuality(this.recipient, this.initiator);
+            float initiatorQuality = this.Rated(this.initiator, this.recipient);
+            float recipientQuality = this.Rated(this.recipient, this.initiator);
             PsycheHelper.GameComp.RecordDate(this.initiator, this.recipient, initiatorQuality);
             PsycheHelper.GameComp.RecordDate(this.recipient, this.initiator, recipientQuality);
             RomanceUtility.GainDateMemory(this.initiator, this.recipient, initiatorQuality);
@@ -264,6 +264,8 @@ namespace Psychology
             Scribe_Values.Look(ref this.initiatorHealth, "initiatorHealth", 1f);
             Scribe_Values.Look(ref this.recipientHealth, "recipientHealth", 1f);
             Scribe_Values.Look(ref this.lovinAsked, "lovinAsked", false);
+            Scribe_Values.Look(ref this.initiatorMoments, "initiatorMoments", 0f);
+            Scribe_Values.Look(ref this.recipientMoments, "recipientMoments", 0f);
         }
         
         public override string GetReport(Pawn pawn)
@@ -302,5 +304,28 @@ namespace Psychology
         public float initiatorHealth = 1f;
         public float recipientHealth = 1f;
         public bool lovinAsked;
+
+        // How the date's moments (InteractionWorker_DateMoment: flirts, compliments, laughs, awkward silences) have moved
+        // each pawn's rating of it so far, capped at +/-MaxMoments.
+        public const float MaxMoments = 0.25f;
+        public float initiatorMoments;
+        public float recipientMoments;
+
+        // Adds a moment's change to pawn's rating of the date; returns their running total.
+        public float AddMoment(Pawn pawn, float change)
+        {
+            if (pawn == this.initiator)
+            {
+                return this.initiatorMoments = Mathf.Clamp(this.initiatorMoments + change, -MaxMoments, MaxMoments);
+            }
+            return this.recipientMoments = Mathf.Clamp(this.recipientMoments + change, -MaxMoments, MaxMoments);
+        }
+
+        // How the date went for pawn: RomanceUtility.DateQuality plus the date's moments for them.
+        private float Rated(Pawn pawn, Pawn other)
+        {
+            float moments = pawn == this.initiator ? this.initiatorMoments : this.recipientMoments;
+            return Mathf.Clamp(RomanceUtility.DateQuality(pawn, other) + moments, -1f, 1f);
+        }
     }
 }

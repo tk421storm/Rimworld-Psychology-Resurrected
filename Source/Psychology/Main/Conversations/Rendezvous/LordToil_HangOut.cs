@@ -37,6 +37,17 @@ namespace Psychology
             {
                 return;
             }
+            // On a date, a share of the talk is date moments (flirts, compliments...), which move how the date goes.
+            if (this.lord.LordJob is LordJob_Date && Rand.Chance(InteractionWorker_DateMoment.MomentShare))
+            {
+                InteractionDef moment = InteractionWorker_DateMoment.PickMoment(initiator, recipient);
+                if (moment != null)
+                {
+                    PsychologyDebug.Log($"Outing talk: {initiator} -> {recipient}: {moment.defName}");
+                    initiator.interactions.TryInteractWith(recipient, moment);
+                    return;
+                }
+            }
             if (DefDatabase<InteractionDef>.AllDefsListForReading.TryRandomElementByWeight(x => initiator.interactions.CanInteractNowWith(recipient, x) ? x.Worker.RandomSelectionWeight(initiator, recipient) : 0f, out InteractionDef interaction))
             {
                 PsychologyDebug.Log($"Outing talk: {initiator} -> {recipient}: {interaction.defName}");

@@ -29,4 +29,25 @@
   <Hug.logRulesInitiator.rulesStrings.4>hug-&gt;ciepły uścisk</Hug.logRulesInitiator.rulesStrings.4>
   <Hug.logRulesInitiator.rulesStrings.5>hug-&gt;mocny uścisk</Hug.logRulesInitiator.rulesStrings.5>
   <Hug.logRulesInitiator.rulesStrings.6>hug-&gt;szybki uścisk</Hug.logRulesInitiator.rulesStrings.6>
+  <!-- Date moments -->
+  <DateFlirt.label>flirt</DateFlirt.label>
+  <DateFlirt.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? flirtował : flirtowała} z [RECIPIENT_nameDef].</DateFlirt.logRulesInitiator.rulesStrings.0>
+  <DateFlirt.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? puścił : puściła} do [RECIPIENT_nameDef] figlarne oczko.</DateFlirt.logRulesInitiator.rulesStrings.1>
+  <DateFlirt.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? droczył : droczyła} się z [RECIPIENT_nameDef] z uśmiechem.</DateFlirt.logRulesInitiator.rulesStrings.2>
+  <DateCompliment.label>komplement</DateCompliment.label>
+  <DateCompliment.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? pochwalił : pochwaliła} [quality] [RECIPIENT_nameDef].</DateCompliment.logRulesInitiator.rulesStrings.0>
+  <DateCompliment.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? powiedział : powiedziała} [RECIPIENT_nameDef] miły komplement.</DateCompliment.logRulesInitiator.rulesStrings.1>
+  <DateCompliment.logRulesInitiator.rulesStrings.2>quality-&gt;uśmiech</DateCompliment.logRulesInitiator.rulesStrings.2>
+  <DateCompliment.logRulesInitiator.rulesStrings.3>quality-&gt;śmiech</DateCompliment.logRulesInitiator.rulesStrings.3>
+  <DateCompliment.logRulesInitiator.rulesStrings.4>quality-&gt;oczy</DateCompliment.logRulesInitiator.rulesStrings.4>
+  <DateCompliment.logRulesInitiator.rulesStrings.5>quality-&gt;poczucie humoru</DateCompliment.logRulesInitiator.rulesStrings.5>
+  <DateCompliment.logRulesInitiator.rulesStrings.6>quality-&gt;gust</DateCompliment.logRulesInitiator.rulesStrings.6>
+  <DateLaugh.label>wspólny śmiech</DateLaugh.label>
+  <DateLaugh.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? rozśmieszył : rozśmieszyła} [RECIPIENT_nameDef].</DateLaugh.logRulesInitiator.rulesStrings.0>
+  <DateLaugh.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] i [RECIPIENT_nameDef] wspólnie się pośmiali.</DateLaugh.logRulesInitiator.rulesStrings.1>
+  <DateLaugh.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef] {INITIATOR_gender ? opowiedział : opowiedziała} dowcip, przy którym [RECIPIENT_nameDef] {RECIPIENT_gender ? pękał : pękała} ze śmiechu.</DateLaugh.logRulesInitiator.rulesStrings.2>
+  <DateAwkwardSilence.label>niezręczna cisza</DateAwkwardSilence.label>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.0>r_logentry-&gt;Między [INITIATOR_nameDef] a [RECIPIENT_nameDef] zapadła niezręczna cisza.</DateAwkwardSilence.logRulesInitiator.rulesStrings.0>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef] nie {INITIATOR_gender ? wiedział : wiedziała}, co powiedzieć [RECIPIENT_nameDef].</DateAwkwardSilence.logRulesInitiator.rulesStrings.1>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.2>r_logentry-&gt;Żart [INITIATOR_nameDef] nie rozbawił [RECIPIENT_nameDef].</DateAwkwardSilence.logRulesInitiator.rulesStrings.2>
 </LanguageData>

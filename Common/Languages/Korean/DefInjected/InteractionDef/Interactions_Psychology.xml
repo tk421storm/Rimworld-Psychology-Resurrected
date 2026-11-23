@@ -29,4 +29,25 @@
   <Hug.logRulesInitiator.rulesStrings.4>hug-&gt;따뜻한 포옹</Hug.logRulesInitiator.rulesStrings.4>
   <Hug.logRulesInitiator.rulesStrings.5>hug-&gt;꽉 껴안기</Hug.logRulesInitiator.rulesStrings.5>
   <Hug.logRulesInitiator.rulesStrings.6>hug-&gt;가벼운 포옹</Hug.logRulesInitiator.rulesStrings.6>
+  <!-- Date moments -->
+  <DateFlirt.label>플러팅</DateFlirt.label>
+  <DateFlirt.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef](이)가 [RECIPIENT_nameDef]에게 추파를 던졌습니다.</DateFlirt.logRulesInitiator.rulesStrings.0>
+  <DateFlirt.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef](이)가 [RECIPIENT_nameDef]에게 장난스럽게 윙크했습니다.</DateFlirt.logRulesInitiator.rulesStrings.1>
+  <DateFlirt.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef](이)가 웃으며 [RECIPIENT_nameDef]에게 장난을 걸었습니다.</DateFlirt.logRulesInitiator.rulesStrings.2>
+  <DateCompliment.label>칭찬</DateCompliment.label>
+  <DateCompliment.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef](이)가 [RECIPIENT_nameDef]의 [quality]을(를) 칭찬했습니다.</DateCompliment.logRulesInitiator.rulesStrings.0>
+  <DateCompliment.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef](이)가 [RECIPIENT_nameDef]에게 [quality]이(가) 정말 좋다고 말했습니다.</DateCompliment.logRulesInitiator.rulesStrings.1>
+  <DateCompliment.logRulesInitiator.rulesStrings.2>quality-&gt;미소</DateCompliment.logRulesInitiator.rulesStrings.2>
+  <DateCompliment.logRulesInitiator.rulesStrings.3>quality-&gt;웃음소리</DateCompliment.logRulesInitiator.rulesStrings.3>
+  <DateCompliment.logRulesInitiator.rulesStrings.4>quality-&gt;눈</DateCompliment.logRulesInitiator.rulesStrings.4>
+  <DateCompliment.logRulesInitiator.rulesStrings.5>quality-&gt;유머 감각</DateCompliment.logRulesInitiator.rulesStrings.5>
+  <DateCompliment.logRulesInitiator.rulesStrings.6>quality-&gt;취향</DateCompliment.logRulesInitiator.rulesStrings.6>
+  <DateLaugh.label>함께 웃음</DateLaugh.label>
+  <DateLaugh.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef](이)가 [RECIPIENT_nameDef]을(를) 웃게 했습니다.</DateLaugh.logRulesInitiator.rulesStrings.0>
+  <DateLaugh.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef]와(과) [RECIPIENT_nameDef](이)가 함께 웃었습니다.</DateLaugh.logRulesInitiator.rulesStrings.1>
+  <DateLaugh.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef]의 농담에 [RECIPIENT_nameDef](이)가 배꼽을 잡고 웃었습니다.</DateLaugh.logRulesInitiator.rulesStrings.2>
+  <DateAwkwardSilence.label>어색한 침묵</DateAwkwardSilence.label>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.0>r_logentry-&gt;[INITIATOR_nameDef]와(과) [RECIPIENT_nameDef] 사이에 어색한 침묵이 흘렀습니다.</DateAwkwardSilence.logRulesInitiator.rulesStrings.0>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.1>r_logentry-&gt;[INITIATOR_nameDef](이)가 [RECIPIENT_nameDef]에게 무슨 말을 해야 할지 몰랐습니다.</DateAwkwardSilence.logRulesInitiator.rulesStrings.1>
+  <DateAwkwardSilence.logRulesInitiator.rulesStrings.2>r_logentry-&gt;[INITIATOR_nameDef]의 농담이 [RECIPIENT_nameDef]에게 먹히지 않았습니다.</DateAwkwardSilence.logRulesInitiator.rulesStrings.2>
 </LanguageData>

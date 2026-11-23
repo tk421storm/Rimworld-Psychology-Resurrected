@@ -31,4 +31,12 @@
   <DateWentBadly.stages.0.label>糟糕的约会</DateWentBadly.stages.0.label>
   <RebuffedMyDateRequest.stages.0.label>拒绝了我的约会</RebuffedMyDateRequest.stages.0.label>
 
+  <DateMood.stages.0.label>和{0}的約會糟透了</DateMood.stages.0.label>
+  <DateMood.stages.0.description>簡直是一場災難。我只想忘掉這件事。</DateMood.stages.0.description>
+  <DateMood.stages.1.label>和{0}的約會不太順利</DateMood.stages.1.label>
+  <DateMood.stages.1.description>這次約會沒有我希望的那麼好。</DateMood.stages.1.description>
+  <DateMood.stages.2.label>和{0}的約會很愉快</DateMood.stages.2.label>
+  <DateMood.stages.2.description>我們一起度過了愉快的時光。</DateMood.stages.2.description>
+  <DateMood.stages.3.label>和{0}的約會美妙極了</DateMood.stages.3.label>
+  <DateMood.stages.3.description>多麼美妙的約會！我忍不住一直在笑。</DateMood.stages.3.description>
 </LanguageData>

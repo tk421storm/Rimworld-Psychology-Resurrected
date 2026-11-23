@@ -504,11 +504,18 @@ namespace Psychology
     /// <summary>
     /// Gives <paramref name="pawn"/> a "good date" or "bad date" memory of <paramref name="other"/> on a sliding scale:
     /// quality x the good date opinion setting, or |quality| x the bad date opinion setting. Dates too forgettable to move
-    /// opinion by half a point leave no memory.
+    /// opinion by half a point leave no memory. Also a short mood memory (DateMood): awful at -0.6 or worse, bad at -0.2,
+    /// nice at 0.2, wonderful at 0.6 or better; none in between.
     /// </summary>
     public static void GainDateMemory(Pawn pawn, Pawn other, float quality)
     {
       GainRatedMemory(pawn, other, quality, ThoughtDefOfPsychology.DateWentWell, ThoughtDefOfPsychology.DateWentBadly);
+      int stage = quality <= -0.6f ? 0 : quality <= -0.2f ? 1 : quality >= 0.6f ? 3 : quality >= 0.2f ? 2 : -1;
+      if (stage >= 0 && pawn.needs?.mood?.thoughts?.memories != null)
+      {
+        Thought_Memory mood = ThoughtMaker.MakeThought(ThoughtDefOfPsychology.DateMood, stage);
+        pawn.needs.mood.thoughts.memories.TryGainMemory(mood, other);
+      }
     }
 
     // How pawn rates a finished hookup with other, -1 (awful) to 1 (fun): 0.1 + 0.4 x compatibility + 0.3 x drive match

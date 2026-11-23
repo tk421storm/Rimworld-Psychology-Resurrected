@@ -54,4 +54,12 @@
   <Hug.stages.0.description>소중한 사람과의 따뜻한 포옹.</Hug.stages.0.description>
   <HugDeclined.stages.0.label>내 포옹을 거절함</HugDeclined.stages.0.label>
   <HugDeclined.stages.0.description>그냥 안기고 싶었을 뿐인데.</HugDeclined.stages.0.description>
+  <DateMood.stages.0.label>{0}와(과)의 끔찍한 데이트</DateMood.stages.0.label>
+  <DateMood.stages.0.description>완전히 망했어. 그냥 없었던 일로 하고 싶어.</DateMood.stages.0.description>
+  <DateMood.stages.1.label>{0}와(과)의 별로였던 데이트</DateMood.stages.1.label>
+  <DateMood.stages.1.description>데이트가 기대했던 대로 되지 않았어.</DateMood.stages.1.description>
+  <DateMood.stages.2.label>{0}와(과)의 즐거운 데이트</DateMood.stages.2.label>
+  <DateMood.stages.2.description>함께 즐거운 시간을 보냈어.</DateMood.stages.2.description>
+  <DateMood.stages.3.label>{0}와(과)의 멋진 데이트</DateMood.stages.3.label>
+  <DateMood.stages.3.description>정말 멋진 데이트였어! 웃음이 멈추지 않아.</DateMood.stages.3.description>
 </LanguageData>
