@@ -38,13 +38,15 @@ public static class Hediff_Pregnant_PostAddPatch
     }
 }
 
-// A progenitor's living child is celebrated by their fellow members (the "progenitor only" precept).
+// A newborn inherits their parents' personality (PersonalityInheritance), and a progenitor's living child is
+// celebrated by their fellow members (the "progenitor only" precept).
 [HarmonyPatch(typeof(PregnancyUtility), nameof(PregnancyUtility.ApplyBirthOutcome))]
 public static class PregnancyUtility_ApplyBirthOutcomePatch
 {
     [HarmonyPostfix]
     public static void ProgenitorChild(Thing __result, Pawn geneticMother, Thing birtherThing, Pawn father)
     {
+        PersonalityInheritance.OnBorn(__result as Pawn, geneticMother, father);
         ChildrenPrecept.OnBorn(__result as Pawn, geneticMother, birtherThing as Pawn, father);
     }
 }

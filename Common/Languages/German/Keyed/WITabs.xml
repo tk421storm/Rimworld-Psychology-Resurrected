@@ -80,4 +80,5 @@
   <BigFiveN>N</BigFiveN>
   <BigFiveNDescription0>Neuroticism</BigFiveNDescription0>
   <BigFiveNDescription>{0} is the tendency towards negative emotions such as anxiety, fear, anger, envy, guilt, and sadness.</BigFiveNDescription>
+	<PsycheNotYetKnown>{0} Facetten von {PAWN_labelShort}s Persönlichkeit haben sich noch nicht gezeigt. Mit {2} Jahren sind alle bekannt.</PsycheNotYetKnown>
 </LanguageData>

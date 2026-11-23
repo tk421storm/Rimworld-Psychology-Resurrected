@@ -161,6 +161,78 @@ public class Pawn_PsycheTracker : IExposable
     AdjustedRatingTicker = -1;
   }
 
+  // Share of a newborn's personality that comes from their parents (InheritFrom); the rest is their own random roll.
+  public const float InheritedShare = 0.8f;
+
+  /// <summary>
+  /// A newborn's personality from their parents (PregnancyUtility.ApplyBirthOutcome): each raw rating is an equal mix
+  /// of the mother's and father's, shifted 20% toward the baby's own random roll. The mix is done in normal (probit)
+  /// space with variance-preserving weights, z = sqrt(0.8) x (zMother + zFather) / sqrt(2) + sqrt(0.2) x zOwn, so
+  /// children are as varied as anyone else: a plain 0.8 x average + 0.2 x random would pull every generation toward
+  /// average. Raw ratings are used, not adjusted ones, so a parent's traits, skills and gender aren't passed on as if
+  /// innate. A parent who is missing or has no psyche counts as another random roll. The baby's own roll is seeded by
+  /// the baby, so it's the same if the birth is reloaded. Returns false if neither parent has a psyche (the baby keeps
+  /// the roll it has).
+  /// </summary>
+  public bool InheritFrom(Pawn mother, Pawn father)
+  {
+    Pawn_PsycheTracker motherPsyche = mother != null && PsycheHelper.PsychologyEnabled(mother) ? PsycheHelper.Comp(mother).Psyche : null;
+    Pawn_PsycheTracker fatherPsyche = father != null && PsycheHelper.PsychologyEnabled(father) ? PsycheHelper.Comp(father).Psyche : null;
+    if (motherPsyche == null && fatherPsyche == null)
+    {
+      return false;
+    }
+    int pawnSeed = PsycheHelper.PawnSeed(this.pawn);
+    float parentWeight = Mathf.Sqrt(InheritedShare / 2f);
+    float ownWeight = Mathf.Sqrt(1f - InheritedShare);
+    foreach (PersonalityNode node in this.PersonalityNodes)
+    {
+      int defSeed = node.def.GetHashCode();
+      float zMother = ParentZ(motherPsyche, node.def, Gen.HashCombineInt(pawnSeed, defSeed, 73, 1));
+      float zFather = ParentZ(fatherPsyche, node.def, Gen.HashCombineInt(pawnSeed, defSeed, 73, 2));
+      float zOwn = PsycheHelper.NormalCDFInv(Rand.ValueSeeded(Gen.HashCombineInt(pawnSeed, defSeed, 73, 3)));
+      node.rawRating = Mathf.Clamp01(PsycheHelper.NormalCDF(parentWeight * (zMother + zFather) + ownWeight * zOwn));
+    }
+    AdjustedRatingTicker = -1;
+    return true;
+  }
+
+  // By this age every facet of a child's personality has shown on the psyche card (IsRevealed).
+  public const float RevealedByAge = 8f;
+
+  /// <summary>
+  /// Age at which this facet shows on a child's psyche card: RevealedByAge x a roll seeded per pawn and facet, pulled
+  /// earlier the further the facet is from average (an extreme facet shows by half that age at most). Only the card is
+  /// affected: the whole personality is there from birth and drives everything else.
+  /// </summary>
+  public float RevealAge(PersonalityNode node)
+  {
+    float roll = Rand.ValueSeeded(Gen.HashCombineInt(PsycheHelper.PawnSeed(this.pawn), node.def.GetHashCode(), 76, 1));
+    float strength = Mathf.Abs(2f * node.rawRating - 1f);
+    return RevealedByAge * roll * (1f - 0.5f * strength);
+  }
+
+  // Whether this facet has shown yet (always for adults, and for non-humanlike pawns).
+  public bool IsRevealed(PersonalityNode node)
+  {
+    if (this.pawn.ageTracker == null || !this.pawn.RaceProps.Humanlike)
+    {
+      return true;
+    }
+    float age = this.pawn.ageTracker.AgeBiologicalYearsFloat;
+    return age >= RevealedByAge || age >= RevealAge(node);
+  }
+
+  // How many facets haven't shown yet.
+  public int HiddenFacetCount => this.PersonalityNodes.Count(n => !IsRevealed(n));
+
+  // A parent's raw rating for a node in normal space, or a seeded random one if there's no such parent.
+  private static float ParentZ(Pawn_PsycheTracker parent, PersonalityNodeDef def, int seed)
+  {
+    float raw = parent?.GetPersonalityNodeOfDef(def)?.rawRating ?? Rand.ValueSeeded(seed);
+    return PsycheHelper.NormalCDFInv(raw);
+  }
+
   /// <summary>
   /// The pawn's adjusted rating for a node, in [0, 1] (0.5 = average). This is THE accessor the rest of the mod uses
   /// to ask "how Romantic/Aggressive/... is this pawn". Recomputes all adjusted ratings every 500 calls.

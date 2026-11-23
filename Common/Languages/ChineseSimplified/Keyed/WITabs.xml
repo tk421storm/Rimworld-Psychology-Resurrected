@@ -80,4 +80,5 @@
   <BigFiveN>N</BigFiveN>
   <BigFiveNDescription0>神经质</BigFiveNDescription0>
   <BigFiveNDescription>{0}是倾向于焦虑、恐惧、愤怒、嫉妒、内疚和悲伤等负面情绪的倾向。</BigFiveNDescription>
+	<PsycheNotYetKnown>{PAWN_labelShort}的性格还有{0}个方面尚未显现。到{2}岁时将全部显现。</PsycheNotYetKnown>
 </LanguageData>

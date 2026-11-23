@@ -414,6 +414,10 @@ public class PsycheCardUtility
       Vector2 cloudCenter = totalRect.center;
       cloudCenter.x = 0.5f * totalRect.center.x + 0.5f * personalityRect.center.x;
       PersonalityWordCloud(totalRect, cloudCenter, forbiddenRect, pawn);//, editRect);
+      if (HiddenFacetsCached > 0)
+      {
+        DrawNotYetKnown(new Rect(BoundaryPadding, totalRect.yMax - 2f * Text.LineHeight - BoundaryPadding, totalRect.width - 2f * BoundaryPadding, 2f * Text.LineHeight), pawn);
+      }
     }
     else
     {
@@ -427,8 +431,15 @@ public class PsycheCardUtility
       Widgets.DrawLineHorizontal(forbiddenRect.x, useAntonymsRect.yMax + BoundaryPadding, forbiddenRect.width);
       GUI.color = Color.white;
 
-      /* Draw Big Five */
-      DrawBigFive(pawn, fiveFactorRect, forbiddenRect);
+      /* Draw Big Five (a child's only once their whole personality has shown) */
+      if (HiddenFacetsCached > 0)
+      {
+        DrawNotYetKnown(new Rect(forbiddenRect.x + BoundaryPadding, fiveFactorRect.y, forbiddenRect.width - 2f * BoundaryPadding, 6f * Text.LineHeight), pawn);
+      }
+      else
+      {
+        DrawBigFive(pawn, fiveFactorRect, forbiddenRect);
+      }
 
       /* Draw personality node list */
       PersonalityTraitList(personalityRect, pawn);
@@ -447,6 +458,24 @@ public class PsycheCardUtility
       Text.Anchor = OldAnchor;
     }
     GUI.EndGroup();
+  }
+
+  // Facets of a child's personality that haven't shown yet (Pawn_PsycheTracker.IsRevealed) are left off the card; dev
+  // mode shows them all.
+  private static int HiddenFacetsCached;
+
+  private static bool ShowFacet(Pawn_PsycheTracker psyche, PersonalityNode node)
+  {
+    return Prefs.DevMode || psyche.IsRevealed(node);
+  }
+
+  private static void DrawNotYetKnown(Rect rect, Pawn pawn)
+  {
+    GUI.color = Color.gray;
+    Text.Anchor = TextAnchor.UpperCenter;
+    Widgets.Label(rect, "PsycheNotYetKnown".Translate(HiddenFacetsCached, pawn.Named("PAWN"), Pawn_PsycheTracker.RevealedByAge.ToString("0")));
+    Text.Anchor = OldAnchor;
+    GUI.color = Color.white;
   }
 
   public static string ColorizedNodeText(PersonalityNodeDef nodeDef, float displacement)
@@ -594,8 +623,13 @@ public class PsycheCardUtility
     LabelNodeList.Clear();
 
     List<string> nodeTextList = new List<string>();
-    foreach (PersonalityNode node in PsycheHelper.Comp(pawn).Psyche.PersonalityNodes)
+    Pawn_PsycheTracker psyche = PsycheHelper.Comp(pawn).Psyche;
+    foreach (PersonalityNode node in psyche.PersonalityNodes)
     {
+      if (!ShowFacet(psyche, node))
+      {
+        continue;
+      }
       float displacement = 2f * node.AdjustedRating - 1f;
       string nodeText = ColorizedNodeText(node.def, displacement);
       float yAxis = PsychologySettings.useAntonyms ? Mathf.Abs(displacement) : displacement;
@@ -672,7 +706,9 @@ public class PsycheCardUtility
 
     Rect cloudRect = totalRect.ContractedBy(BoundaryPadding);
     Rect forbiddenRect1 = forbiddenRect.ExpandedBy(BoundaryPadding);
-    List<PersonalityNode> allNodes = (from n in PsycheHelper.Comp(pawn).Psyche.PersonalityNodes
+    Pawn_PsycheTracker psyche = PsycheHelper.Comp(pawn).Psyche;
+    List<PersonalityNode> allNodes = (from n in psyche.PersonalityNodes
+                                      where ShowFacet(psyche, n)
                                       orderby Mathf.Abs(n.AdjustedRating - 0.5f) descending, n.def.defName
                                       select n).ToList();
 
@@ -934,6 +970,7 @@ public class PsycheCardUtility
     SexDriveIntCached = DriveCategory(comp.Sexuality.AdjustedSexDrive);
     RomDriveIntCached = DriveCategory(comp.Sexuality.AdjustedRomanticDrive);
     FamDriveIntCached = FamilyDriveCategory(FamilyUtility.FamilyDrive(pawn));
+    HiddenFacetsCached = Prefs.DevMode ? 0 : comp.Psyche.HiddenFacetCount;
   }
 
   // Index into SexDriveText / RomDriveText.

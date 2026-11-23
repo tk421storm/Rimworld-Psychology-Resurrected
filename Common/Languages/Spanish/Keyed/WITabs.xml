@@ -80,4 +80,5 @@
   <BigFiveN>N</BigFiveN>
   <BigFiveNDescription0>Neuroticismo</BigFiveNDescription0>
   <BigFiveNDescription>El {0} es la tendencia a las emociones negativas como la ansiedad, el miedo, la ira, la envidia, la culpa y la tristeza.</BigFiveNDescription>
+	<PsycheNotYetKnown>{0} facetas de la personalidad de {PAWN_labelShort} aún no se han mostrado. Todas se conocen a los {2} años.</PsycheNotYetKnown>
 </LanguageData>

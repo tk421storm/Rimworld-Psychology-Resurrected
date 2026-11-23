@@ -84,4 +84,5 @@
 	<BigFiveN>N</BigFiveN>
 	<BigFiveNDescription0>神經質</BigFiveNDescription0>
 	<BigFiveNDescription>{0}是對負面情緒的傾向，如焦慮、恐懼、憤怒、嫉妒、內疚和悲傷。</BigFiveNDescription>
+	<PsycheNotYetKnown>{PAWN_labelShort}的性格還有{0}個方面尚未顯現。到{2}歲時將全部顯現。</PsycheNotYetKnown>
 </LanguageData>
