@@ -174,6 +174,23 @@ public class Pawn_SexualityTracker : IExposable
 
   }
 
+  // The psyche card hides a young pawn's Kinsey rating and romantic drive until the minimum dating age, and the sex and
+  // family drives until the minimum lovin' age: before then the age-adjusted drives are 0 or still ramping up, and a
+  // baby would show as an aromantic asexual. By those ages the age curves are at their adult level (x1.04 and x1.06 for
+  // humans at 14 and 16). Only the card changes; the game always uses the real values.
+  public float SettledAge(bool isDating)
+  {
+    SpeciesSettings settings = SpeciesHelper.GetOrMakeSpeciesSettingsFromThingDef(pawn.def);
+    // Without age gaps AdjustedDrive uses the dating age for both drives.
+    float age = isDating || !settings.enableAgeGap ? settings.minDatingAge : settings.minLovinAge;
+    return Mathf.Max(age, 0f);
+  }
+
+  public bool IsSettled(bool isDating)
+  {
+    return SpeciesHelper.RomanceLifestageAgeCheck(pawn, isDating) && pawn.ageTracker.AgeBiologicalYearsFloat >= SettledAge(isDating);
+  }
+
   // True if this pawn has learned the recipient's Kinsey rating and it says they aren't into this pawn's gender
   // (rating 4+ toward the other gender, or under 4 toward the same gender).
   public virtual bool IncompatibleSexualityKnown(Pawn recipient)

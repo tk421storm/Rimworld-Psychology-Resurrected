@@ -105,4 +105,5 @@
 	<BigFiveNDescription>{0} is the tendency towards negative emotions such as anxiety, fear, anger, envy, guilt, and sadness.</BigFiveNDescription>
 
 	<PsycheNotYetKnown>{0} facets of {PAWN_labelShort}'s personality haven't shown yet. All are known by age {2}.</PsycheNotYetKnown>
+	<PsycheNotYetSettled>{PAWN_labelShort} is still growing into this. It will show by age {1}.</PsycheNotYetSettled>
 </LanguageData>

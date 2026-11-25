@@ -81,4 +81,5 @@
   <BigFiveNDescription0>Neurotyczność</BigFiveNDescription0>
   <BigFiveNDescription>{0} to skłonność do negatywnych emocji, takich jak lęk, strach, złość, zazdrość, poczucie winy i smutek.</BigFiveNDescription>
 	<PsycheNotYetKnown>{0} cech osobowości {PAWN_labelShort} jeszcze się nie ujawniło. Wszystkie są znane w wieku {2} lat.</PsycheNotYetKnown>
+	<PsycheNotYetSettled>{PAWN_labelShort} wciąż do tego dorasta. Ujawni się w wieku {1} lat.</PsycheNotYetSettled>
 </LanguageData>

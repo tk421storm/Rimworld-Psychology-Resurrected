@@ -50,7 +50,7 @@ public class ITab_Pawn_Psyche : ITab
         Rect psycheRect = PsycheCardUtility.PsycheRect;
         Rect totalRect = psycheRect;
         Rect editRect = new Rect(0f, 0f, 1f, 1f);
-        if (Prefs.DevMode)
+        if (PsycheCardUtility.DevView)
         {
             editRect = new Rect(psycheRect.xMax, psycheRect.y, EditPsycheUtility.CalculateEditWidth(pawn), psycheRect.height);
             totalRect.width += editRect.width;
@@ -58,7 +58,7 @@ public class ITab_Pawn_Psyche : ITab
         size = totalRect.size;
         GUI.BeginGroup(totalRect);
         PsycheCardUtility.DrawPsycheCard(psycheRect, pawn, OnWindow: false);
-        if (Prefs.DevMode)
+        if (PsycheCardUtility.DevView)
         {
             EditPsycheUtility.DrawEditPsyche(editRect, pawn);
             UIAssets.DrawLineVertical(editRect.x, editRect.y, editRect.height, UIAssets.LineColor);

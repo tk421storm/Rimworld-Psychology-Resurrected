@@ -81,4 +81,5 @@
   <BigFiveNDescription0>신경성</BigFiveNDescription0>
   <BigFiveNDescription>{0}(은)는 불안, 두려움, 분노, 질투, 죄책감, 슬픔 같은 부정적 감정에 대한 경향입니다.</BigFiveNDescription>
 	<PsycheNotYetKnown>{PAWN_labelShort}의 성격 중 {0}가지 면이 아직 드러나지 않았습니다. {2}세가 되면 모두 드러납니다.</PsycheNotYetKnown>
+	<PsycheNotYetSettled>{PAWN_labelShort}은(는) 아직 이 부분이 자라는 중입니다. {1}세가 되면 드러납니다.</PsycheNotYetSettled>
 </LanguageData>

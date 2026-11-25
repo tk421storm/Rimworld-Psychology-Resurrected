@@ -49,6 +49,12 @@ public class PsycheCardUtility
   private static int SexDriveIntCached;
   private static int RomDriveIntCached;
   private static int FamDriveIntCached;
+  // Pawn_SexualityTracker.IsSettled: false hides the Kinsey rating and romantic drive (dating) or the sex and family drives
+  // (lovin) behind a grey "—"; the tooltip says when they'll show.
+  private static bool DatingSettledCached = true;
+  private static bool LovinSettledCached = true;
+  private static int DatingSettledAgeCached;
+  private static int LovinSettledAgeCached;
 
   // Big Five axis labels and their sizes (depend only on language and font size), built on first use.
   private static string[] BigFiveLabels;
@@ -264,8 +270,8 @@ public class PsycheCardUtility
     OldAnchor = Text.Anchor;
 
     PawnCached = PawnCached == null ? pawn : PawnCached;
-    ShowNumbersBool = ShowNumbers || Prefs.DevMode;
-    float kWidth = OnWindow || Prefs.DevMode ? SexualityWidth : KinseyWidth;
+    ShowNumbersBool = ShowNumbers || DevView;
+    float kWidth = OnWindow || DevView ? SexualityWidth : KinseyWidth;
     Rect kinseyRect = new Rect(totalRect.xMax - SexualityWidth - BoundaryPadding, totalRect.y + BoundaryPadding, kWidth, KinseyTextSize.y);
     Rect sexDriveRect = new Rect(kinseyRect.x, kinseyRect.yMax + RowTopPadding, SexualityWidth, SexDriveHeight);
     Rect romDriveRect = new Rect(kinseyRect.x, sexDriveRect.yMax + RowTopPadding, SexualityWidth, RomDriveHeight);
@@ -295,9 +301,13 @@ public class PsycheCardUtility
       //Kinsey rating
       Text.Anchor = TextAnchor.MiddleLeft;
       style.fontSize = SexualityFontSize;
+      GUI.color = DatingSettledCached ? Color.white : Color.gray;
       Widgets.Label(kinseyRect, kinseyText);
-      Widgets.Label(sexDriveRect, SexDriveText[sexDriveInt]);
-      Widgets.Label(romDriveRect, RomDriveText[romDriveInt]);
+      GUI.color = LovinSettledCached ? Color.white : Color.gray;
+      Widgets.Label(sexDriveRect, LovinSettledCached ? SexDriveText[sexDriveInt] : UnsettledText("SexDrive"));
+      GUI.color = DatingSettledCached ? Color.white : Color.gray;
+      Widgets.Label(romDriveRect, DatingSettledCached ? RomDriveText[romDriveInt] : UnsettledText("RomanticDrive"));
+      GUI.color = Color.white;
       style.fontSize = OldSmallFontSize;
       Text.Anchor = OldAnchor;
 
@@ -305,7 +315,8 @@ public class PsycheCardUtility
       Widgets.DrawHighlightIfMouseover(kinseyRect);
       TooltipHandler.TipRegion(kinseyRect, delegate
       {
-        return ((string)"KinseyDescription".Translate()).ReplaceFirst("{0}", "KinseyDescription0".Translate().Colorize(UIAssets.TitleColor));
+        string kinseyString = ((string)"KinseyDescription".Translate()).ReplaceFirst("{0}", "KinseyDescription0".Translate().Colorize(UIAssets.TitleColor));
+        return DatingSettledCached ? kinseyString : kinseyString + UnsettledTip(pawn, DatingSettledAgeCached);
       }, 89140);
 
       //Sex drive
@@ -314,7 +325,11 @@ public class PsycheCardUtility
       TooltipHandler.TipRegion(sexDriveRect, delegate
       {
         string sexString = ((string)"SexDriveDescription".Translate()).ReplaceFirst("{0}", "SexDriveDescription0".Translate().Colorize(UIAssets.TitleColor));
-        if (sexDriveInt == 0)
+        if (!LovinSettledCached)
+        {
+          sexString += UnsettledTip(pawn, LovinSettledAgeCached);
+        }
+        else if (sexDriveInt == 0)
         {
           sexString += "\n\n" + (string)"AsexualDescription".Translate();
         }
@@ -333,7 +348,11 @@ public class PsycheCardUtility
       TooltipHandler.TipRegion(romDriveRect, delegate
       {
         string romString = ((string)"RomanticDriveDescription".Translate()).ReplaceFirst("{0}", "RomanticDriveDescription0".Translate().Colorize(UIAssets.TitleColor));
-        if (romDriveInt == 0)
+        if (!DatingSettledCached)
+        {
+          romString += UnsettledTip(pawn, DatingSettledAgeCached);
+        }
+        else if (romDriveInt == 0)
         {
           romString += "\n\n" + (string)"AromanticDescription".Translate();
         }
@@ -359,7 +378,9 @@ public class PsycheCardUtility
     int famDriveInt = FamDriveIntCached;
     Text.Anchor = TextAnchor.MiddleLeft;
     style.fontSize = SexualityFontSize;
-    Widgets.Label(famDriveRect, FamDriveText[famDriveInt]);
+    GUI.color = LovinSettledCached ? Color.white : Color.gray;
+    Widgets.Label(famDriveRect, LovinSettledCached ? FamDriveText[famDriveInt] : UnsettledText("FamilyDrive"));
+    GUI.color = Color.white;
     style.fontSize = OldSmallFontSize;
     Text.Anchor = OldAnchor;
     famDriveRect.xMin -= HighlightPadding;
@@ -367,6 +388,10 @@ public class PsycheCardUtility
     TooltipHandler.TipRegion(famDriveRect, delegate
     {
       string famString = ((string)"FamilyDriveDescription".Translate()).ReplaceFirst("{0}", "FamilyDriveDescription0".Translate().Colorize(UIAssets.TitleColor));
+      if (!LovinSettledCached)
+      {
+        famString += UnsettledTip(pawn, LovinSettledAgeCached);
+      }
       if (ShowNumbersBool)
       {
         string rawRating = PsycheHelper.Comp(pawn).Sexuality.familyDrive.ToString(RatingFormat, CultureInfo.InvariantCulture).Colorize(UIAssets.RatingColor);
@@ -461,12 +486,28 @@ public class PsycheCardUtility
   }
 
   // Facets of a child's personality that haven't shown yet (Pawn_PsycheTracker.IsRevealed) are left off the card; dev
-  // mode shows them all.
+  // view (god mode) shows them all.
   private static int HiddenFacetsCached;
+  private static bool DevViewCached;
+
+  // The full developer view of the psyche card: exact numbers, hidden facets and the edit panel. Dev mode alone shows the
+  // card as players see it; god mode (in dev mode) shows everything.
+  public static bool DevView => Prefs.DevMode && DebugSettings.godMode;
 
   private static bool ShowFacet(Pawn_PsycheTracker psyche, PersonalityNode node)
   {
-    return Prefs.DevMode || psyche.IsRevealed(node);
+    return DevView || psyche.IsRevealed(node);
+  }
+
+  // "Sex drive: —" for a row that hasn't settled yet (labelKey is the row's "Label:" key).
+  private static string UnsettledText(string labelKey)
+  {
+    return labelKey.Translate() + " —";
+  }
+
+  private static string UnsettledTip(Pawn pawn, int age)
+  {
+    return "\n\n" + "PsycheNotYetSettled".Translate(pawn.Named("PAWN"), age.ToString());
   }
 
   private static void DrawNotYetKnown(Rect rect, Pawn pawn)
@@ -952,7 +993,8 @@ public class PsycheCardUtility
     bool bool3 = UseColorsCached == PsychologySettings.useColors;
     bool bool4 = UseAntonymsCached == PsychologySettings.useAntonyms;
     bool bool5 = ListAlphabeticalCached == PsychologySettings.listAlphabetical;
-    UseCachedBool = bool0 && bool1 && bool2 && bool3 && bool4 && bool5;
+    bool bool6 = DevViewCached == DevView;
+    UseCachedBool = bool0 && bool1 && bool2 && bool3 && bool4 && bool5 && bool6;
     if (UseCachedBool)
     {
       return;
@@ -966,11 +1008,17 @@ public class PsycheCardUtility
     UseAntonymsCached = PsychologySettings.useAntonyms;
     ListAlphabeticalCached = PsychologySettings.listAlphabetical;
 
-    KinseyTextCached = "KinseyRating".Translate() + " " + comp.Sexuality.kinseyRating;
+    bool devView = DevView;
+    DatingSettledCached = devView || comp.Sexuality.IsSettled(true);
+    LovinSettledCached = devView || comp.Sexuality.IsSettled(false);
+    DatingSettledAgeCached = Mathf.CeilToInt(comp.Sexuality.SettledAge(true));
+    LovinSettledAgeCached = Mathf.CeilToInt(comp.Sexuality.SettledAge(false));
+    KinseyTextCached = DatingSettledCached ? "KinseyRating".Translate() + " " + comp.Sexuality.kinseyRating : UnsettledText("KinseyRating");
     SexDriveIntCached = DriveCategory(comp.Sexuality.AdjustedSexDrive);
     RomDriveIntCached = DriveCategory(comp.Sexuality.AdjustedRomanticDrive);
     FamDriveIntCached = FamilyDriveCategory(FamilyUtility.FamilyDrive(pawn));
-    HiddenFacetsCached = Prefs.DevMode ? 0 : comp.Psyche.HiddenFacetCount;
+    DevViewCached = DevView;
+    HiddenFacetsCached = DevView ? 0 : comp.Psyche.HiddenFacetCount;
   }
 
   // Index into SexDriveText / RomDriveText.

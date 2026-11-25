@@ -43,7 +43,7 @@ public static class CharacterCardUtility_DrawCharacterCard_Patch
             if (Widgets.ButtonInvisible(rect, false))
             {
                 SoundDefOf.Tick_Low.PlayOneShotOnCamera(null);
-                Find.WindowStack.Add(new Dialog_ViewPsyche(pawn, Prefs.DevMode));
+                Find.WindowStack.Add(new Dialog_ViewPsyche(pawn, PsycheCardUtility.DevView));
             }
             GUI.color = oldColor;
         }

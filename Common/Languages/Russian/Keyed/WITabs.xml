@@ -81,4 +81,5 @@
   <BigFiveNDescription0>Neuroticism</BigFiveNDescription0>
   <BigFiveNDescription>{0} is the tendency towards negative emotions such as anxiety, fear, anger, envy, guilt, and sadness.</BigFiveNDescription>
 	<PsycheNotYetKnown>Черт личности {PAWN_labelShort}, которые ещё не проявились: {0}. К {2} годам проявятся все.</PsycheNotYetKnown>
+	<PsycheNotYetSettled>{PAWN_labelShort} ещё только дорастает до этого. Проявится к {1} годам.</PsycheNotYetSettled>
 </LanguageData>

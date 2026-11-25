@@ -81,4 +81,5 @@
   <BigFiveNDescription0>neuroticisme</BigFiveNDescription0>
   <BigFiveNDescription>Le {0} est le contraire de la stabilité émotionnelle, la tendance à éprouver facilement des émotions désagréables comme la colère, l'inquiétude ou la dépression.</BigFiveNDescription>
 	<PsycheNotYetKnown>{0} facettes de la personnalité de {PAWN_labelShort} ne se sont pas encore révélées. Toutes seront connues à {2} ans.</PsycheNotYetKnown>
+	<PsycheNotYetSettled>{PAWN_labelShort} est encore en train de grandir sur ce plan. Cela se révélera à {1} ans.</PsycheNotYetSettled>
 </LanguageData>
