@@ -11,6 +11,19 @@ namespace Psychology
         [MayRequireIdeology]
         public static PreceptDef Lovin_FreeApproved;
 
+        // Kin unions (Common/Mods/Ideology/Defs/PreceptDefs/Precepts_KinUnions.xml, KinUnionPrecept)
+        [MayRequireIdeology]
+        public static PreceptDef Psychology_KinUnions_Abhorrent;
+        [MayRequireIdeology]
+        public static PreceptDef Psychology_KinUnions_CloseForbidden;
+        [MayRequireIdeology]
+        public static PreceptDef Psychology_KinUnions_DistantAccepted;
+        [MayRequireIdeology]
+        public static PreceptDef Psychology_KinUnions_DistantApproved;
+        [MayRequireIdeology]
+        public static PreceptDef Psychology_KinUnions_CloseApproved;
+        [MayRequireIdeology]
+        public static PreceptDef Psychology_KinUnions_CloseOnly;
 
         static PreceptDefOfPsychology()
         {

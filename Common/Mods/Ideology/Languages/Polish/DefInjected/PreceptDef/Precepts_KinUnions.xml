@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_KinUnions_Abhorrent.label>odrażające</Psychology_KinUnions_Abhorrent.label>
+  <Psychology_KinUnions_Abhorrent.description>Miłość między krewnymi dowolnego stopnia jest obrzydliwością. Członkowie nigdy nie zalecają się do krewnych, nie dzielą z nimi łoża ani ich nie poślubiają, nawet najdalszych, i gardzą każdym, kto to robi.</Psychology_KinUnions_Abhorrent.description>
+  <Psychology_KinUnions_Abhorrent.comps.0.description>Związek krewnych wśród nas</Psychology_KinUnions_Abhorrent.comps.0.description>
+  <Psychology_KinUnions_CloseForbidden.label>bliska rodzina zakazana</Psychology_KinUnions_CloseForbidden.label>
+  <Psychology_KinUnions_CloseForbidden.description>Bliska rodzina nigdy nie może zostać kochankami ani się pobrać. Dalsi krewni mogą, choć ludzie będą plotkować.</Psychology_KinUnions_CloseForbidden.description>
+  <Psychology_KinUnions_DistantAccepted.label>dalsi krewni akceptowani</Psychology_KinUnions_DistantAccepted.label>
+  <Psychology_KinUnions_DistantAccepted.description>Małżeństwa w obrębie dalszej rodziny ją wzmacniają. Kuzyni, wujowie, ciotki i dalsi krewni mogą się kochać i pobierać jak wszyscy; bliska rodzina nadal nie.</Psychology_KinUnions_DistantAccepted.description>
+  <Psychology_KinUnions_DistantApproved.label>dalsi krewni pochwalani</Psychology_KinUnions_DistantApproved.label>
+  <Psychology_KinUnions_DistantApproved.description>Najlepszej partii szuka się w dalszej rodzinie. Członków ciągnie do kuzynów, wujów, ciotek i dalszych krewnych, a takie pary ich cieszą; bliska rodzina nadal nie.</Psychology_KinUnions_DistantApproved.description>
+  <Psychology_KinUnions_DistantApproved.comps.0.description>Związek krewnych wśród nas</Psychology_KinUnions_DistantApproved.comps.0.description>
+  <Psychology_KinUnions_CloseApproved.label>bliska rodzina pochwalana</Psychology_KinUnions_CloseApproved.label>
+  <Psychology_KinUnions_CloseApproved.description>Rodzina to najprawdziwsza więź. Żaden krewny nie jest zakazany: członków ciągnie do rodziny, bliskiej czy dalekiej, a takie pary ich cieszą.</Psychology_KinUnions_CloseApproved.description>
+  <Psychology_KinUnions_CloseApproved.comps.0.description>Związek krewnych wśród nas</Psychology_KinUnions_CloseApproved.comps.0.description>
+  <Psychology_KinUnions_CloseOnly.label>tylko bliska rodzina</Psychology_KinUnions_CloseOnly.label>
+  <Psychology_KinUnions_CloseOnly.description>Ród musi pozostać czysty. Członkowie zalecają się tylko do bliskiej rodziny i tylko ją poślubiają; ktokolwiek inny, nawet daleki krewny, jest nie do pomyślenia.</Psychology_KinUnions_CloseOnly.description>
+  <Psychology_KinUnions_CloseOnly.comps.0.description>Związek krewnych wśród nas</Psychology_KinUnions_CloseOnly.comps.0.description>
+</LanguageData>

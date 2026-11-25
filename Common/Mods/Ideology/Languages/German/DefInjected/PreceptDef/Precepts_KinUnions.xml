@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_KinUnions_Abhorrent.label>abscheulich</Psychology_KinUnions_Abhorrent.label>
+  <Psychology_KinUnions_Abhorrent.description>Liebe zwischen Blutsverwandten jeden Grades ist eine Abscheulichkeit. Mitglieder umwerben, schlafen mit oder heiraten niemals Verwandte, wie entfernt auch immer, und verachten alle, die es tun.</Psychology_KinUnions_Abhorrent.description>
+  <Psychology_KinUnions_Abhorrent.comps.0.description>Eine Verwandtenverbindung unter uns</Psychology_KinUnions_Abhorrent.comps.0.description>
+  <Psychology_KinUnions_CloseForbidden.label>enge Verwandte verboten</Psychology_KinUnions_CloseForbidden.label>
+  <Psychology_KinUnions_CloseForbidden.description>Enge Familienangehörige dürfen niemals Liebende werden oder heiraten. Entferntere Verwandte dürfen es, auch wenn die Leute reden werden.</Psychology_KinUnions_CloseForbidden.description>
+  <Psychology_KinUnions_DistantAccepted.label>entfernte Verwandte akzeptiert</Psychology_KinUnions_DistantAccepted.label>
+  <Psychology_KinUnions_DistantAccepted.description>Innerhalb der erweiterten Familie zu heiraten hält sie stark. Cousins, Onkel, Tanten und entferntere Verwandte dürfen sich lieben und heiraten wie alle anderen; enge Familie weiterhin nicht.</Psychology_KinUnions_DistantAccepted.description>
+  <Psychology_KinUnions_DistantApproved.label>entfernte Verwandte erwünscht</Psychology_KinUnions_DistantApproved.label>
+  <Psychology_KinUnions_DistantApproved.description>Die beste Partie findet sich in der erweiterten Familie. Mitglieder fühlen sich zu Cousins, Onkeln, Tanten und entfernteren Verwandten hingezogen und freuen sich über solche Paare; enge Familie weiterhin nicht.</Psychology_KinUnions_DistantApproved.description>
+  <Psychology_KinUnions_DistantApproved.comps.0.description>Eine Verwandtenverbindung unter uns</Psychology_KinUnions_DistantApproved.comps.0.description>
+  <Psychology_KinUnions_CloseApproved.label>enge Verwandte erwünscht</Psychology_KinUnions_CloseApproved.label>
+  <Psychology_KinUnions_CloseApproved.description>Die Familie ist das wahrste Band. Kein Verwandter ist tabu: Mitglieder fühlen sich zu ihrer Familie hingezogen, ob nah oder fern, und freuen sich über solche Paare.</Psychology_KinUnions_CloseApproved.description>
+  <Psychology_KinUnions_CloseApproved.comps.0.description>Eine Verwandtenverbindung unter uns</Psychology_KinUnions_CloseApproved.comps.0.description>
+  <Psychology_KinUnions_CloseOnly.label>nur enge Verwandte</Psychology_KinUnions_CloseOnly.label>
+  <Psychology_KinUnions_CloseOnly.description>Die Blutlinie muss rein bleiben. Mitglieder umwerben und heiraten nur enge Familienangehörige; alle anderen, selbst entfernte Verwandte, sind undenkbar.</Psychology_KinUnions_CloseOnly.description>
+  <Psychology_KinUnions_CloseOnly.comps.0.description>Eine Verwandtenverbindung unter uns</Psychology_KinUnions_CloseOnly.comps.0.description>
+</LanguageData>

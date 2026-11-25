@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_KinUnions_Abhorrent.label>aberrantes</Psychology_KinUnions_Abhorrent.label>
+  <Psychology_KinUnions_Abhorrent.description>El amor entre parientes de sangre, de cualquier grado, es una aberración. Los miembros nunca cortejan, se acuestan ni se casan con un pariente, por lejano que sea, y desprecian a quien lo hace.</Psychology_KinUnions_Abhorrent.description>
+  <Psychology_KinUnions_Abhorrent.comps.0.description>Una unión entre parientes entre nosotros</Psychology_KinUnions_Abhorrent.comps.0.description>
+  <Psychology_KinUnions_CloseForbidden.label>familia cercana prohibida</Psychology_KinUnions_CloseForbidden.label>
+  <Psychology_KinUnions_CloseForbidden.description>La familia cercana nunca debe convertirse en amantes ni casarse. Los parientes más lejanos pueden, aunque la gente hablará.</Psychology_KinUnions_CloseForbidden.description>
+  <Psychology_KinUnions_DistantAccepted.label>parientes lejanos aceptados</Psychology_KinUnions_DistantAccepted.label>
+  <Psychology_KinUnions_DistantAccepted.description>Casarse dentro de la familia extensa la mantiene fuerte. Primos, tíos, tías y parientes más lejanos pueden amarse y casarse como cualquiera; la familia cercana sigue sin poder.</Psychology_KinUnions_DistantAccepted.description>
+  <Psychology_KinUnions_DistantApproved.label>parientes lejanos aprobados</Psychology_KinUnions_DistantApproved.label>
+  <Psychology_KinUnions_DistantApproved.description>La mejor pareja se encuentra dentro de la familia extensa. Los miembros se sienten atraídos por primos, tíos, tías y parientes más lejanos, y se alegran de ver tales parejas; la familia cercana sigue sin poder.</Psychology_KinUnions_DistantApproved.description>
+  <Psychology_KinUnions_DistantApproved.comps.0.description>Una unión entre parientes entre nosotros</Psychology_KinUnions_DistantApproved.comps.0.description>
+  <Psychology_KinUnions_CloseApproved.label>familia cercana aprobada</Psychology_KinUnions_CloseApproved.label>
+  <Psychology_KinUnions_CloseApproved.description>La familia es el vínculo más verdadero. Ningún pariente está prohibido: los miembros se sienten atraídos por su familia, cercana o lejana, y se alegran de ver tales parejas.</Psychology_KinUnions_CloseApproved.description>
+  <Psychology_KinUnions_CloseApproved.comps.0.description>Una unión entre parientes entre nosotros</Psychology_KinUnions_CloseApproved.comps.0.description>
+  <Psychology_KinUnions_CloseOnly.label>solo familia cercana</Psychology_KinUnions_CloseOnly.label>
+  <Psychology_KinUnions_CloseOnly.description>El linaje debe mantenerse puro. Los miembros solo cortejan y se casan con su familia cercana; cualquier otra persona, incluso un pariente lejano, es impensable.</Psychology_KinUnions_CloseOnly.description>
+  <Psychology_KinUnions_CloseOnly.comps.0.description>Una unión entre parientes entre nosotros</Psychology_KinUnions_CloseOnly.comps.0.description>
+</LanguageData>

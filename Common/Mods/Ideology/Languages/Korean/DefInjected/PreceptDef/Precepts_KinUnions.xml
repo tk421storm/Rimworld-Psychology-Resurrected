@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_KinUnions_Abhorrent.label>혐오스러움</Psychology_KinUnions_Abhorrent.label>
+  <Psychology_KinUnions_Abhorrent.description>촌수를 불문하고 혈족 간의 사랑은 혐오스러운 일입니다. 구성원은 아무리 먼 친척이라도 구애하거나 잠자리를 같이하거나 결혼하지 않으며, 그렇게 하는 자를 경멸합니다.</Psychology_KinUnions_Abhorrent.description>
+  <Psychology_KinUnions_Abhorrent.comps.0.description>우리 가운데 친족 간 결합</Psychology_KinUnions_Abhorrent.comps.0.description>
+  <Psychology_KinUnions_CloseForbidden.label>가까운 친족 금지</Psychology_KinUnions_CloseForbidden.label>
+  <Psychology_KinUnions_CloseForbidden.description>가까운 가족은 결코 연인이 되거나 결혼해서는 안 됩니다. 먼 친척은 가능하지만, 사람들의 입방아에 오를 것입니다.</Psychology_KinUnions_CloseForbidden.description>
+  <Psychology_KinUnions_DistantAccepted.label>먼 친척 허용</Psychology_KinUnions_DistantAccepted.label>
+  <Psychology_KinUnions_DistantAccepted.description>확대 가족 안에서 결혼하면 가문이 강해집니다. 사촌, 삼촌, 이모·고모와 더 먼 친척은 다른 누구와 마찬가지로 사랑하고 결혼할 수 있지만, 가까운 가족은 여전히 안 됩니다.</Psychology_KinUnions_DistantAccepted.description>
+  <Psychology_KinUnions_DistantApproved.label>먼 친척 권장</Psychology_KinUnions_DistantApproved.label>
+  <Psychology_KinUnions_DistantApproved.description>최고의 짝은 확대 가족 안에 있습니다. 구성원은 사촌, 삼촌, 이모·고모와 더 먼 친척에게 끌리며 그런 연인을 반깁니다. 가까운 가족은 여전히 안 됩니다.</Psychology_KinUnions_DistantApproved.description>
+  <Psychology_KinUnions_DistantApproved.comps.0.description>우리 가운데 친족 간 결합</Psychology_KinUnions_DistantApproved.comps.0.description>
+  <Psychology_KinUnions_CloseApproved.label>가까운 친족 권장</Psychology_KinUnions_CloseApproved.label>
+  <Psychology_KinUnions_CloseApproved.description>가족이야말로 가장 진실한 유대입니다. 어떤 친척도 금지되지 않습니다. 구성원은 가깝든 멀든 친족에게 끌리며 그런 연인을 반깁니다.</Psychology_KinUnions_CloseApproved.description>
+  <Psychology_KinUnions_CloseApproved.comps.0.description>우리 가운데 친족 간 결합</Psychology_KinUnions_CloseApproved.comps.0.description>
+  <Psychology_KinUnions_CloseOnly.label>가까운 친족만</Psychology_KinUnions_CloseOnly.label>
+  <Psychology_KinUnions_CloseOnly.description>혈통은 순수하게 지켜져야 합니다. 구성원은 가까운 가족에게만 구애하고 결혼하며, 그 외의 누구도, 먼 친척조차 생각할 수 없습니다.</Psychology_KinUnions_CloseOnly.description>
+  <Psychology_KinUnions_CloseOnly.comps.0.description>우리 가운데 친족 간 결합</Psychology_KinUnions_CloseOnly.comps.0.description>
+</LanguageData>

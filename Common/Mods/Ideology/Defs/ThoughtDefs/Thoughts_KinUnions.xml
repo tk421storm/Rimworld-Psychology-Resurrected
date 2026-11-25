@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- "Abhorrent" kin unions: another member of the colony is in a love relationship with a blood relative.
+       Psychology.ThoughtWorker_Precept_KinUnionAmongUs. -->
+  <ThoughtDef>
+    <defName>Psychology_KinUnionAmongUs</defName>
+    <workerClass>Psychology.ThoughtWorker_Precept_KinUnionAmongUs</workerClass>
+    <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+    <doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+    <stages>
+      <li>
+        <label>kin union among us</label>
+        <description>Two relatives in our colony are together as a couple. It's wrong, and everyone knows it.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Approving precepts: another member of the colony is with a relative the precept approves of.
+       Psychology.ThoughtWorker_Precept_KinUnionAmongUsApproved. -->
+  <ThoughtDef>
+    <defName>Psychology_KinUnionAmongUs_Approved</defName>
+    <workerClass>Psychology.ThoughtWorker_Precept_KinUnionAmongUsApproved</workerClass>
+    <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+    <doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+    <stages>
+      <li>
+        <label>kin union among us</label>
+        <description>Two relatives in our colony are together as a couple, as it should be.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

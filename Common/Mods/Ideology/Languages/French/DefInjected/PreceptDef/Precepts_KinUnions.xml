@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_KinUnions_Abhorrent.label>abominables</Psychology_KinUnions_Abhorrent.label>
+  <Psychology_KinUnions_Abhorrent.description>L'amour entre parents de sang, à quelque degré que ce soit, est une abomination. Les membres ne courtisent, ne couchent ni n'épousent jamais un parent, même éloigné, et méprisent quiconque le fait.</Psychology_KinUnions_Abhorrent.description>
+  <Psychology_KinUnions_Abhorrent.comps.0.description>Une union entre parents parmi nous</Psychology_KinUnions_Abhorrent.comps.0.description>
+  <Psychology_KinUnions_CloseForbidden.label>proche famille interdite</Psychology_KinUnions_CloseForbidden.label>
+  <Psychology_KinUnions_CloseForbidden.description>La proche famille ne doit jamais devenir amants ni se marier. Les parents plus éloignés le peuvent, même si les gens jaseront.</Psychology_KinUnions_CloseForbidden.description>
+  <Psychology_KinUnions_DistantAccepted.label>parents éloignés acceptés</Psychology_KinUnions_DistantAccepted.label>
+  <Psychology_KinUnions_DistantAccepted.description>Se marier au sein de la famille élargie la rend plus forte. Cousins, oncles, tantes et parents plus éloignés peuvent s'aimer et se marier comme n'importe qui ; la proche famille, elle, ne le peut toujours pas.</Psychology_KinUnions_DistantAccepted.description>
+  <Psychology_KinUnions_DistantApproved.label>parents éloignés approuvés</Psychology_KinUnions_DistantApproved.label>
+  <Psychology_KinUnions_DistantApproved.description>Le meilleur parti se trouve au sein de la famille élargie. Les membres sont attirés par leurs cousins, oncles, tantes et parents plus éloignés, et se réjouissent de voir de tels couples ; la proche famille, elle, ne le peut toujours pas.</Psychology_KinUnions_DistantApproved.description>
+  <Psychology_KinUnions_DistantApproved.comps.0.description>Une union entre parents parmi nous</Psychology_KinUnions_DistantApproved.comps.0.description>
+  <Psychology_KinUnions_CloseApproved.label>proche famille approuvée</Psychology_KinUnions_CloseApproved.label>
+  <Psychology_KinUnions_CloseApproved.description>La famille est le lien le plus vrai. Aucun parent n'est interdit : les membres sont attirés par leur famille, proche ou éloignée, et se réjouissent de voir de tels couples.</Psychology_KinUnions_CloseApproved.description>
+  <Psychology_KinUnions_CloseApproved.comps.0.description>Une union entre parents parmi nous</Psychology_KinUnions_CloseApproved.comps.0.description>
+  <Psychology_KinUnions_CloseOnly.label>proche famille uniquement</Psychology_KinUnions_CloseOnly.label>
+  <Psychology_KinUnions_CloseOnly.description>La lignée doit rester pure. Les membres ne courtisent et n'épousent que leur proche famille ; toute autre personne, même un parent éloigné, est impensable.</Psychology_KinUnions_CloseOnly.description>
+  <Psychology_KinUnions_CloseOnly.comps.0.description>Une union entre parents parmi nous</Psychology_KinUnions_CloseOnly.comps.0.description>
+</LanguageData>

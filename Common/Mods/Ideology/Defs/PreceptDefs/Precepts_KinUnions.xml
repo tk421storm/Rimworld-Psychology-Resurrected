@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Romance and marriage between blood relatives (Psychology.KinUnionPrecept). Close kin: parents, children, siblings,
+       half-siblings, grandparents, grandchildren. "Close kin approved" and "close kin only" are for roleplay and never
+       picked for generated ideoligions (weight 0). Age rules are unaffected. Loaded only with Ideology. -->
+
+  <IssueDef>
+    <defName>Psychology_KinUnions</defName>
+    <label>kin unions</label>
+    <iconPath>UI/Issues/MarriageName</iconPath>
+  </IssueDef>
+
+  <PreceptDef>
+    <defName>Psychology_KinUnions_Abhorrent</defName>
+    <issue>Psychology_KinUnions</issue>
+    <label>abhorrent</label>
+    <description>Love between blood relatives of any degree is an abomination. Members never court, bed or marry a relative, however distant, and despise anyone who does.</description>
+    <impact>Medium</impact>
+    <displayOrderInIssue>60</displayOrderInIssue>
+    <defaultSelectionWeight>0.4</defaultSelectionWeight>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>Psychology_KinUnionAmongUs</thought>
+        <description>A kin union among us</description>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>Psychology_KinUnions_CloseForbidden</defName>
+    <issue>Psychology_KinUnions</issue>
+    <label>close kin forbidden</label>
+    <description>Close family must never become lovers or marry. More distant relatives may, though people will talk.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>50</displayOrderInIssue>
+    <defaultSelectionWeight>1</defaultSelectionWeight>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>Psychology_KinUnions_DistantAccepted</defName>
+    <issue>Psychology_KinUnions</issue>
+    <label>distant kin accepted</label>
+    <description>Marrying within the extended family keeps it strong. Cousins, uncles, aunts and more distant relatives may love and marry like anyone else; close family still may not.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>40</displayOrderInIssue>
+    <defaultSelectionWeight>0.3</defaultSelectionWeight>
+    <associatedMemes>
+      <li>Collectivist</li>
+    </associatedMemes>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>Psychology_KinUnions_DistantApproved</defName>
+    <issue>Psychology_KinUnions</issue>
+    <label>distant kin approved</label>
+    <description>The best match is found within the extended family. Members are drawn to cousins, uncles, aunts and more distant relatives, and are glad to see such couples; close family still may not.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>30</displayOrderInIssue>
+    <defaultSelectionWeight>0.15</defaultSelectionWeight>
+    <associatedMemes>
+      <li>Supremacist</li>
+    </associatedMemes>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>Psychology_KinUnionAmongUs_Approved</thought>
+        <description>A kin union among us</description>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>Psychology_KinUnions_CloseApproved</defName>
+    <issue>Psychology_KinUnions</issue>
+    <label>close kin approved</label>
+    <description>Family is the truest bond. No relative is off limits: members are drawn to their kin, close or distant, and are glad to see such couples.</description>
+    <impact>High</impact>
+    <displayOrderInIssue>20</displayOrderInIssue>
+    <defaultSelectionWeight>0</defaultSelectionWeight>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>Psychology_KinUnionAmongUs_Approved</thought>
+        <description>A kin union among us</description>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>Psychology_KinUnions_CloseOnly</defName>
+    <issue>Psychology_KinUnions</issue>
+    <label>close kin only</label>
+    <description>The bloodline must be kept pure. Members only court and marry close family; anyone else, even a distant relative, is unthinkable.</description>
+    <impact>High</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+    <defaultSelectionWeight>0</defaultSelectionWeight>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>Psychology_KinUnionAmongUs_Approved</thought>
+        <description>A kin union among us</description>
+      </li>
+    </comps>
+  </PreceptDef>
+
+</Defs>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_KinUnions_Abhorrent.label>мерзость</Psychology_KinUnions_Abhorrent.label>
+  <Psychology_KinUnions_Abhorrent.description>Любовь между кровными родственниками любой степени — мерзость. Члены никогда не ухаживают за родственниками, не делят с ними постель и не вступают с ними в брак, даже с самыми дальними, и презирают тех, кто это делает.</Psychology_KinUnions_Abhorrent.description>
+  <Psychology_KinUnions_Abhorrent.comps.0.description>Союз родственников среди нас</Psychology_KinUnions_Abhorrent.comps.0.description>
+  <Psychology_KinUnions_CloseForbidden.label>близкие родственники запрещены</Psychology_KinUnions_CloseForbidden.label>
+  <Psychology_KinUnions_CloseForbidden.description>Близкие родственники никогда не должны становиться любовниками или вступать в брак. Более дальние могут, хотя люди будут судачить.</Psychology_KinUnions_CloseForbidden.description>
+  <Psychology_KinUnions_DistantAccepted.label>дальние родственники допустимы</Psychology_KinUnions_DistantAccepted.label>
+  <Psychology_KinUnions_DistantAccepted.description>Браки внутри большой семьи делают её сильнее. Двоюродные братья и сёстры, дяди, тёти и более дальние родственники могут любить друг друга и вступать в брак, как все; близкие родственники — по-прежнему нет.</Psychology_KinUnions_DistantAccepted.description>
+  <Psychology_KinUnions_DistantApproved.label>дальние родственники одобряются</Psychology_KinUnions_DistantApproved.label>
+  <Psychology_KinUnions_DistantApproved.description>Лучшая пара находится в большой семье. Члены тянутся к двоюродным братьям и сёстрам, дядям, тётям и более дальним родственникам и рады таким парам; близкие родственники — по-прежнему нет.</Psychology_KinUnions_DistantApproved.description>
+  <Psychology_KinUnions_DistantApproved.comps.0.description>Союз родственников среди нас</Psychology_KinUnions_DistantApproved.comps.0.description>
+  <Psychology_KinUnions_CloseApproved.label>близкие родственники одобряются</Psychology_KinUnions_CloseApproved.label>
+  <Psychology_KinUnions_CloseApproved.description>Семья — самая настоящая связь. Ни один родственник не запретен: члены тянутся к своей родне, близкой или дальней, и рады таким парам.</Psychology_KinUnions_CloseApproved.description>
+  <Psychology_KinUnions_CloseApproved.comps.0.description>Союз родственников среди нас</Psychology_KinUnions_CloseApproved.comps.0.description>
+  <Psychology_KinUnions_CloseOnly.label>только близкие родственники</Psychology_KinUnions_CloseOnly.label>
+  <Psychology_KinUnions_CloseOnly.description>Кровь рода должна оставаться чистой. Члены ухаживают только за близкими родственниками и вступают в брак только с ними; кто-либо другой, даже дальний родственник, немыслим.</Psychology_KinUnions_CloseOnly.description>
+  <Psychology_KinUnions_CloseOnly.comps.0.description>Союз родственников среди нас</Psychology_KinUnions_CloseOnly.comps.0.description>
+</LanguageData>

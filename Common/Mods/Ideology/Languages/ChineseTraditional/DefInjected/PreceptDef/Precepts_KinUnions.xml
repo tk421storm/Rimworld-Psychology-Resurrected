@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Psychology_KinUnions_Abhorrent.label>可憎</Psychology_KinUnions_Abhorrent.label>
+  <Psychology_KinUnions_Abhorrent.description>任何程度的血親之間的愛都是可憎的。成員絕不會追求、同床或嫁娶任何親屬，無論多遠，並鄙視這樣做的人。</Psychology_KinUnions_Abhorrent.description>
+  <Psychology_KinUnions_Abhorrent.comps.0.description>我們之中有親屬結合</Psychology_KinUnions_Abhorrent.comps.0.description>
+  <Psychology_KinUnions_CloseForbidden.label>禁止近親</Psychology_KinUnions_CloseForbidden.label>
+  <Psychology_KinUnions_CloseForbidden.description>近親絕不能成為戀人或結婚。較遠的親屬可以，儘管人們會議論。</Psychology_KinUnions_CloseForbidden.description>
+  <Psychology_KinUnions_DistantAccepted.label>接受遠親</Psychology_KinUnions_DistantAccepted.label>
+  <Psychology_KinUnions_DistantAccepted.description>在大家族內部通婚能讓家族更強大。堂表親、叔伯姑姨以及更遠的親屬可以像其他人一樣相愛和結婚；近親仍然不可以。</Psychology_KinUnions_DistantAccepted.description>
+  <Psychology_KinUnions_DistantApproved.label>提倡遠親</Psychology_KinUnions_DistantApproved.label>
+  <Psychology_KinUnions_DistantApproved.description>最好的伴侶就在大家族之中。成員會被堂表親、叔伯姑姨以及更遠的親屬吸引，並樂於看到這樣的伴侶；近親仍然不可以。</Psychology_KinUnions_DistantApproved.description>
+  <Psychology_KinUnions_DistantApproved.comps.0.description>我們之中有親屬結合</Psychology_KinUnions_DistantApproved.comps.0.description>
+  <Psychology_KinUnions_CloseApproved.label>提倡近親</Psychology_KinUnions_CloseApproved.label>
+  <Psychology_KinUnions_CloseApproved.description>家人是最真摯的紐帶。沒有任何親屬是禁區：成員會被親人吸引，無論遠近，並樂於看到這樣的伴侶。</Psychology_KinUnions_CloseApproved.description>
+  <Psychology_KinUnions_CloseApproved.comps.0.description>我們之中有親屬結合</Psychology_KinUnions_CloseApproved.comps.0.description>
+  <Psychology_KinUnions_CloseOnly.label>僅限近親</Psychology_KinUnions_CloseOnly.label>
+  <Psychology_KinUnions_CloseOnly.description>血脈必須保持純正。成員只追求和嫁娶近親；其他任何人，即使是遠親，都不可想像。</Psychology_KinUnions_CloseOnly.description>
+  <Psychology_KinUnions_CloseOnly.comps.0.description>我們之中有親屬結合</Psychology_KinUnions_CloseOnly.comps.0.description>
+</LanguageData>
