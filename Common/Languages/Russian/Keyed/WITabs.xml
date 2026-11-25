@@ -82,4 +82,22 @@
   <BigFiveNDescription>{0} is the tendency towards negative emotions such as anxiety, fear, anger, envy, guilt, and sadness.</BigFiveNDescription>
 	<PsycheNotYetKnown>Черт личности {PAWN_labelShort}, которые ещё не проявились: {0}. К {2} годам проявятся все.</PsycheNotYetKnown>
 	<PsycheNotYetSettled>{PAWN_labelShort} ещё только дорастает до этого. Проявится к {1} годам.</PsycheNotYetSettled>
+	<PsychologySocialColumnRelation>Отношение</PsychologySocialColumnRelation>
+	<PsychologySocialColumnName>Имя</PsychologySocialColumnName>
+	<PsychologySocialColumnOpinion>Мнение</PsychologySocialColumnOpinion>
+	<PsychologySocialColumnRelevance>Значимость</PsychologySocialColumnRelevance>
+	<PsychologyRelevanceTip>Значимость {0}/100: насколько {OTHER_labelShort} важен(а) для {PAWN_labelShort}. Растёт, когда они проводят время рядом или делят спальню, и понемногу снижается каждый день. Близкие родственники, возлюбленные и супруги всегда 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceFlavor0>«Кто?»</PsychologyRelevanceFlavor0>
+	<PsychologyRelevanceFlavor1Neutral>«Где-то видел(а).»</PsychologyRelevanceFlavor1Neutral>
+	<PsychologyRelevanceFlavor1Positive>«Вроде приятный человек, насколько я видел(а).»</PsychologyRelevanceFlavor1Positive>
+	<PsychologyRelevanceFlavor1Negative>«Что-то в этом человеке меня раздражает.»</PsychologyRelevanceFlavor1Negative>
+	<PsychologyRelevanceFlavor2Neutral>«Как часть обстановки.»</PsychologyRelevanceFlavor2Neutral>
+	<PsychologyRelevanceFlavor2Positive>«Всегда рад(а) видеть.»</PsychologyRelevanceFlavor2Positive>
+	<PsychologyRelevanceFlavor2Negative>«Вечно под ногами.»</PsychologyRelevanceFlavor2Negative>
+	<PsychologyRelevanceFlavor3Neutral>«Трудно представить день без этого человека.»</PsychologyRelevanceFlavor3Neutral>
+	<PsychologyRelevanceFlavor3Positive>«Один из моих.»</PsychologyRelevanceFlavor3Positive>
+	<PsychologyRelevanceFlavor3Negative>«От этого человека никуда не деться.»</PsychologyRelevanceFlavor3Negative>
+	<PsychologyRelevanceFlavor4Neutral>«Часть моей жизни.»</PsychologyRelevanceFlavor4Neutral>
+	<PsychologyRelevanceFlavor4Positive>«Моё всё.»</PsychologyRelevanceFlavor4Positive>
+	<PsychologyRelevanceFlavor4Negative>«Проклятие моего существования.»</PsychologyRelevanceFlavor4Negative>
 </LanguageData>

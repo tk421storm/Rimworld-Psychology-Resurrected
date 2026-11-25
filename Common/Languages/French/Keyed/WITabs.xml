@@ -82,4 +82,22 @@
   <BigFiveNDescription>Le {0} est le contraire de la stabilité émotionnelle, la tendance à éprouver facilement des émotions désagréables comme la colère, l'inquiétude ou la dépression.</BigFiveNDescription>
 	<PsycheNotYetKnown>{0} facettes de la personnalité de {PAWN_labelShort} ne se sont pas encore révélées. Toutes seront connues à {2} ans.</PsycheNotYetKnown>
 	<PsycheNotYetSettled>{PAWN_labelShort} est encore en train de grandir sur ce plan. Cela se révélera à {1} ans.</PsycheNotYetSettled>
+	<PsychologySocialColumnRelation>Relation</PsychologySocialColumnRelation>
+	<PsychologySocialColumnName>Nom</PsychologySocialColumnName>
+	<PsychologySocialColumnOpinion>Opinion</PsychologySocialColumnOpinion>
+	<PsychologySocialColumnRelevance>Importance</PsychologySocialColumnRelevance>
+	<PsychologyRelevanceTip>Importance {0}/100 : à quel point {OTHER_labelShort} compte pour {PAWN_labelShort}. Elle augmente quand ils passent du temps l'un près de l'autre ou partagent une chambre, et diminue un peu chaque jour. La proche famille, les amants et les conjoints sont toujours à 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceFlavor0>« Qui ? »</PsychologyRelevanceFlavor0>
+	<PsychologyRelevanceFlavor1Neutral>« Un visage que j'ai déjà vu. »</PsychologyRelevanceFlavor1Neutral>
+	<PsychologyRelevanceFlavor1Positive>« Ça a l'air d'être quelqu'un de bien, d'après ce que j'ai vu. »</PsychologyRelevanceFlavor1Positive>
+	<PsychologyRelevanceFlavor1Negative>« Quelque chose chez cette personne me hérisse. »</PsychologyRelevanceFlavor1Negative>
+	<PsychologyRelevanceFlavor2Neutral>« Fait partie du décor. »</PsychologyRelevanceFlavor2Neutral>
+	<PsychologyRelevanceFlavor2Positive>« Toujours un plaisir de la voir. »</PsychologyRelevanceFlavor2Positive>
+	<PsychologyRelevanceFlavor2Negative>« Toujours dans mes pattes. »</PsychologyRelevanceFlavor2Negative>
+	<PsychologyRelevanceFlavor3Neutral>« Difficile d'imaginer une journée sans elle. »</PsychologyRelevanceFlavor3Neutral>
+	<PsychologyRelevanceFlavor3Positive>« Fait partie des miens. »</PsychologyRelevanceFlavor3Positive>
+	<PsychologyRelevanceFlavor3Negative>« Impossible de m'en débarrasser. »</PsychologyRelevanceFlavor3Negative>
+	<PsychologyRelevanceFlavor4Neutral>« Elle fait partie de ma vie. »</PsychologyRelevanceFlavor4Neutral>
+	<PsychologyRelevanceFlavor4Positive>« Mon tout. »</PsychologyRelevanceFlavor4Positive>
+	<PsychologyRelevanceFlavor4Negative>« Le fléau de mon existence. »</PsychologyRelevanceFlavor4Negative>
 </LanguageData>

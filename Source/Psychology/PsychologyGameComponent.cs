@@ -19,6 +19,8 @@ namespace Psychology;
 ///   - On load, syncs vanilla orientation traits with the Kinsey setting.
 ///   - Every 12 hours, lets pawns pick their pregnancy approach (FamilyUtility.UpdatePregnancyApproaches).
 ///   - Once a day, lets pairs whose last courtship date went well ask for another (RomanceUtility.TrySecondDates).
+///   - Relevance (RelevanceUtility): a proximity pass for one holder every long tick, and each holder's daily pass spread
+///     over the hours of the day.
 ///   - Once a day, gives anxiety back to pawns whose anxiety trait is without it (TraitAnxiety.DailyCheck).
 ///   - The date history: every completed courtship date, one DateRecord per pawn (RecordDate). Unlike the date memories
 ///     it doesn't expire; a pawn's own records are cleared when they marry (ClearDateHistory), and records of pawns the
@@ -30,6 +32,8 @@ public class PsychologyGameComponent : GameComponent
   public bool taraiSiblingsGenerated = false;
   public Dictionary<int, float> CachedCertaintyChangePerDayDict = new Dictionary<int, float>();
   private List<DateRecord> dateHistory = new List<DateRecord>();
+  // Thing ID of the holder the last relevance proximity pass looked around for (RelevanceUtility.ProximityTick).
+  private int lastRelevanceId = -1;
   // Static (not saved).
   public static int certaintyTick = 12;
 
@@ -47,6 +51,7 @@ public class PsychologyGameComponent : GameComponent
       dateHistory.RemoveAll(r => r.pawn == null || r.partner == null || r.pawn.Discarded || r.partner.Discarded);
     }
     Scribe_Collections.Look(ref dateHistory, "Psychology_DateHistory", LookMode.Deep);
+    Scribe_Values.Look(ref lastRelevanceId, "Psychology_LastRelevanceId", -1);
     if (Scribe.mode == LoadSaveMode.PostLoadInit)
     {
       dateHistory ??= new List<DateRecord>();
@@ -116,6 +121,14 @@ public class PsychologyGameComponent : GameComponent
     if (GenTicks.TicksGame % (12 * GenDate.TicksPerHour) == 1291)
     {
       FamilyUtility.UpdatePregnancyApproaches();
+    }
+    if (GenTicks.TicksGame % GenTicks.TickLongInterval == 1543)
+    {
+      lastRelevanceId = RelevanceUtility.ProximityTick(lastRelevanceId);
+    }
+    if (GenTicks.TicksGame % GenDate.TicksPerHour == 211)
+    {
+      RelevanceUtility.HourlyTick(GenTicks.TicksGame / GenDate.TicksPerHour % GenDate.HoursPerDay);
     }
     if (GenTicks.TicksGame % GenDate.TicksPerDay == 31337 % GenDate.TicksPerDay)
     {

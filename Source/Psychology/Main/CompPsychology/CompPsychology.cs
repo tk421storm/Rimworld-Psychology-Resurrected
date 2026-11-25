@@ -77,6 +77,21 @@ public class CompPsychology : ThingComp
         }
     }
 
+    // Relevance of other pawns to this one (RelevanceUtility); created on first use.
+    private Pawn_RelevanceTracker relevance;
+
+    public Pawn_RelevanceTracker Relevance
+    {
+        get
+        {
+            if (this.relevance == null && this.parent is Pawn p)
+            {
+                this.relevance = new Pawn_RelevanceTracker(p);
+            }
+            return this.relevance;
+        }
+    }
+
     public int LDRTick
     {
         get
@@ -122,6 +137,13 @@ public class CompPsychology : ThingComp
         {
             this.parent as Pawn
         });
+        if (Scribe.mode != LoadSaveMode.Saving || (this.relevance != null && this.relevance.Count > 0))
+        {
+            Scribe_Deep.Look(ref this.relevance, "relevance", new object[]
+            {
+                this.parent as Pawn
+            });
+        }
         /*Scribe_Deep.Look(ref this.recruiting, "recruiting", new object[]
         {
             this.parent as Pawn

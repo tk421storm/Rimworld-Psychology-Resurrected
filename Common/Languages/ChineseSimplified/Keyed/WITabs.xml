@@ -82,4 +82,22 @@
   <BigFiveNDescription>{0}是倾向于焦虑、恐惧、愤怒、嫉妒、内疚和悲伤等负面情绪的倾向。</BigFiveNDescription>
 	<PsycheNotYetKnown>{PAWN_labelShort}的性格还有{0}个方面尚未显现。到{2}岁时将全部显现。</PsycheNotYetKnown>
 	<PsycheNotYetSettled>{PAWN_labelShort}在这方面还在成长中。到{1}岁时将会显现。</PsycheNotYetSettled>
+	<PsychologySocialColumnRelation>关系</PsychologySocialColumnRelation>
+	<PsychologySocialColumnName>名字</PsychologySocialColumnName>
+	<PsychologySocialColumnOpinion>好感</PsychologySocialColumnOpinion>
+	<PsychologySocialColumnRelevance>重要度</PsychologySocialColumnRelevance>
+	<PsychologyRelevanceTip>重要度 {0}/100：{OTHER_labelShort}对{PAWN_labelShort}有多重要。两人在彼此附近相处或同住一间卧室时会增长，每天会略微下降。近亲、恋人和配偶始终为100。</PsychologyRelevanceTip>
+	<PsychologyRelevanceFlavor0>“谁？”</PsychologyRelevanceFlavor0>
+	<PsychologyRelevanceFlavor1Neutral>“见过几面。”</PsychologyRelevanceFlavor1Neutral>
+	<PsychologyRelevanceFlavor1Positive>“就我所见，人还不错。”</PsychologyRelevanceFlavor1Positive>
+	<PsychologyRelevanceFlavor1Negative>“这人总让我看不顺眼。”</PsychologyRelevanceFlavor1Negative>
+	<PsychologyRelevanceFlavor2Neutral>“就像屋里的摆设。”</PsychologyRelevanceFlavor2Neutral>
+	<PsychologyRelevanceFlavor2Positive>“见到总是很高兴。”</PsychologyRelevanceFlavor2Positive>
+	<PsychologyRelevanceFlavor2Negative>“老是碍手碍脚。”</PsychologyRelevanceFlavor2Negative>
+	<PsychologyRelevanceFlavor3Neutral>“很难想象没有这人的日子。”</PsychologyRelevanceFlavor3Neutral>
+	<PsychologyRelevanceFlavor3Positive>“自己人。”</PsychologyRelevanceFlavor3Positive>
+	<PsychologyRelevanceFlavor3Negative>“怎么也甩不掉。”</PsychologyRelevanceFlavor3Negative>
+	<PsychologyRelevanceFlavor4Neutral>“是我生活的一部分。”</PsychologyRelevanceFlavor4Neutral>
+	<PsychologyRelevanceFlavor4Positive>“我的一切。”</PsychologyRelevanceFlavor4Positive>
+	<PsychologyRelevanceFlavor4Negative>“我此生的克星。”</PsychologyRelevanceFlavor4Negative>
 </LanguageData>

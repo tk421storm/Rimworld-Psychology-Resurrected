@@ -106,4 +106,22 @@
 
 	<PsycheNotYetKnown>{0} facets of {PAWN_labelShort}'s personality haven't shown yet. All are known by age {2}.</PsycheNotYetKnown>
 	<PsycheNotYetSettled>{PAWN_labelShort} is still growing into this. It will show by age {1}.</PsycheNotYetSettled>
+	<PsychologySocialColumnRelation>Relation</PsychologySocialColumnRelation>
+	<PsychologySocialColumnName>Name</PsychologySocialColumnName>
+	<PsychologySocialColumnOpinion>Opinion</PsychologySocialColumnOpinion>
+	<PsychologySocialColumnRelevance>Relevance</PsychologySocialColumnRelevance>
+	<PsychologyRelevanceTip>Relevance {0}/100: how much {OTHER_labelShort} matters to {PAWN_labelShort}. It grows while they spend time near each other or share a bedroom, and fades a little every day. Close family, lovers and spouses are always 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceFlavor0>"Who?"</PsychologyRelevanceFlavor0>
+	<PsychologyRelevanceFlavor1Neutral>"I've seen them around."</PsychologyRelevanceFlavor1Neutral>
+	<PsychologyRelevanceFlavor1Positive>"They seem nice, from what I've seen."</PsychologyRelevanceFlavor1Positive>
+	<PsychologyRelevanceFlavor1Negative>"Something about them rubs me the wrong way."</PsychologyRelevanceFlavor1Negative>
+	<PsychologyRelevanceFlavor2Neutral>"Part of the furniture."</PsychologyRelevanceFlavor2Neutral>
+	<PsychologyRelevanceFlavor2Positive>"Always good to see them."</PsychologyRelevanceFlavor2Positive>
+	<PsychologyRelevanceFlavor2Negative>"Always underfoot."</PsychologyRelevanceFlavor2Negative>
+	<PsychologyRelevanceFlavor3Neutral>"Hard to picture a day without them."</PsychologyRelevanceFlavor3Neutral>
+	<PsychologyRelevanceFlavor3Positive>"One of my people."</PsychologyRelevanceFlavor3Positive>
+	<PsychologyRelevanceFlavor3Negative>"I can't get away from them."</PsychologyRelevanceFlavor3Negative>
+	<PsychologyRelevanceFlavor4Neutral>"They're part of my life."</PsychologyRelevanceFlavor4Neutral>
+	<PsychologyRelevanceFlavor4Positive>"My everything."</PsychologyRelevanceFlavor4Positive>
+	<PsychologyRelevanceFlavor4Negative>"The bane of my existence."</PsychologyRelevanceFlavor4Negative>
 </LanguageData>

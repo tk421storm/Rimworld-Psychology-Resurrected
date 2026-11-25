@@ -82,4 +82,22 @@
   <BigFiveNDescription>El {0} es la tendencia a las emociones negativas como la ansiedad, el miedo, la ira, la envidia, la culpa y la tristeza.</BigFiveNDescription>
 	<PsycheNotYetKnown>{0} facetas de la personalidad de {PAWN_labelShort} aún no se han mostrado. Todas se conocen a los {2} años.</PsycheNotYetKnown>
 	<PsycheNotYetSettled>{PAWN_labelShort} aún está creciendo en esto. Se mostrará a los {1} años.</PsycheNotYetSettled>
+	<PsychologySocialColumnRelation>Relación</PsychologySocialColumnRelation>
+	<PsychologySocialColumnName>Nombre</PsychologySocialColumnName>
+	<PsychologySocialColumnOpinion>Opinión</PsychologySocialColumnOpinion>
+	<PsychologySocialColumnRelevance>Relevancia</PsychologySocialColumnRelevance>
+	<PsychologyRelevanceTip>Relevancia {0}/100: cuánto le importa {OTHER_labelShort} a {PAWN_labelShort}. Crece mientras pasan tiempo cerca o comparten dormitorio, y baja un poco cada día. La familia cercana, los amantes y los cónyuges siempre tienen 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceFlavor0>«¿Quién?»</PsychologyRelevanceFlavor0>
+	<PsychologyRelevanceFlavor1Neutral>«Le he visto por ahí.»</PsychologyRelevanceFlavor1Neutral>
+	<PsychologyRelevanceFlavor1Positive>«Parece buena gente, por lo que he visto.»</PsychologyRelevanceFlavor1Positive>
+	<PsychologyRelevanceFlavor1Negative>«Algo de esa persona me saca de quicio.»</PsychologyRelevanceFlavor1Negative>
+	<PsychologyRelevanceFlavor2Neutral>«Parte del mobiliario.»</PsychologyRelevanceFlavor2Neutral>
+	<PsychologyRelevanceFlavor2Positive>«Siempre es un gusto verle.»</PsychologyRelevanceFlavor2Positive>
+	<PsychologyRelevanceFlavor2Negative>«Siempre en medio.»</PsychologyRelevanceFlavor2Negative>
+	<PsychologyRelevanceFlavor3Neutral>«Me cuesta imaginar un día sin esa persona.»</PsychologyRelevanceFlavor3Neutral>
+	<PsychologyRelevanceFlavor3Positive>«Es de los míos.»</PsychologyRelevanceFlavor3Positive>
+	<PsychologyRelevanceFlavor3Negative>«No hay forma de librarme de esa persona.»</PsychologyRelevanceFlavor3Negative>
+	<PsychologyRelevanceFlavor4Neutral>«Es parte de mi vida.»</PsychologyRelevanceFlavor4Neutral>
+	<PsychologyRelevanceFlavor4Positive>«Mi todo.»</PsychologyRelevanceFlavor4Positive>
+	<PsychologyRelevanceFlavor4Negative>«La cruz de mi existencia.»</PsychologyRelevanceFlavor4Negative>
 </LanguageData>

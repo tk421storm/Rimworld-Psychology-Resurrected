@@ -82,4 +82,22 @@
   <BigFiveNDescription>{0} is the tendency towards negative emotions such as anxiety, fear, anger, envy, guilt, and sadness.</BigFiveNDescription>
 	<PsycheNotYetKnown>{0} Facetten von {PAWN_labelShort}s Persönlichkeit haben sich noch nicht gezeigt. Mit {2} Jahren sind alle bekannt.</PsycheNotYetKnown>
 	<PsycheNotYetSettled>{PAWN_labelShort} wächst da noch hinein. Es zeigt sich mit {1} Jahren.</PsycheNotYetSettled>
+	<PsychologySocialColumnRelation>Beziehung</PsychologySocialColumnRelation>
+	<PsychologySocialColumnName>Name</PsychologySocialColumnName>
+	<PsychologySocialColumnOpinion>Meinung</PsychologySocialColumnOpinion>
+	<PsychologySocialColumnRelevance>Relevanz</PsychologySocialColumnRelevance>
+	<PsychologyRelevanceTip>Relevanz {0}/100: wie viel {OTHER_labelShort} {PAWN_labelShort} bedeutet. Sie wächst, wenn die beiden Zeit nahe beieinander verbringen oder ein Schlafzimmer teilen, und sinkt jeden Tag ein wenig. Enge Familie, Geliebte und Ehepartner haben immer 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceFlavor0>„Wer?“</PsychologyRelevanceFlavor0>
+	<PsychologyRelevanceFlavor1Neutral>„Hab die Person schon mal gesehen.“</PsychologyRelevanceFlavor1Neutral>
+	<PsychologyRelevanceFlavor1Positive>„Scheint nett zu sein, soweit ich das sehe.“</PsychologyRelevanceFlavor1Positive>
+	<PsychologyRelevanceFlavor1Negative>„Irgendwas an der Person stört mich.“</PsychologyRelevanceFlavor1Negative>
+	<PsychologyRelevanceFlavor2Neutral>„Gehört zum Inventar.“</PsychologyRelevanceFlavor2Neutral>
+	<PsychologyRelevanceFlavor2Positive>„Immer schön, sie zu sehen.“</PsychologyRelevanceFlavor2Positive>
+	<PsychologyRelevanceFlavor2Negative>„Ständig im Weg.“</PsychologyRelevanceFlavor2Negative>
+	<PsychologyRelevanceFlavor3Neutral>„Ein Tag ohne sie ist kaum vorstellbar.“</PsychologyRelevanceFlavor3Neutral>
+	<PsychologyRelevanceFlavor3Positive>„Eine von meinen Leuten.“</PsychologyRelevanceFlavor3Positive>
+	<PsychologyRelevanceFlavor3Negative>„Ich werde sie einfach nicht los.“</PsychologyRelevanceFlavor3Negative>
+	<PsychologyRelevanceFlavor4Neutral>„Sie gehört zu meinem Leben.“</PsychologyRelevanceFlavor4Neutral>
+	<PsychologyRelevanceFlavor4Positive>„Mein Ein und Alles.“</PsychologyRelevanceFlavor4Positive>
+	<PsychologyRelevanceFlavor4Negative>„Der Fluch meines Daseins.“</PsychologyRelevanceFlavor4Negative>
 </LanguageData>

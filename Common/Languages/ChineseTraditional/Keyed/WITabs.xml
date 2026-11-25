@@ -86,5 +86,23 @@
 	<BigFiveNDescription>{0}是對負面情緒的傾向，如焦慮、恐懼、憤怒、嫉妒、內疚和悲傷。</BigFiveNDescription>
 	<PsycheNotYetKnown>{PAWN_labelShort}的性格還有{0}個方面尚未顯現。到{2}歲時將全部顯現。</PsycheNotYetKnown>
 	<PsycheNotYetSettled>{PAWN_labelShort}在這方面還在成長中。到{1}歲時將會顯現。</PsycheNotYetSettled>
+	<PsychologySocialColumnRelation>關係</PsychologySocialColumnRelation>
+	<PsychologySocialColumnName>名字</PsychologySocialColumnName>
+	<PsychologySocialColumnOpinion>好感</PsychologySocialColumnOpinion>
+	<PsychologySocialColumnRelevance>重要度</PsychologySocialColumnRelevance>
+	<PsychologyRelevanceTip>重要度 {0}/100：{OTHER_labelShort}對{PAWN_labelShort}有多重要。兩人在彼此附近相處或同住一間臥室時會增長，每天會略微下降。近親、戀人和配偶始終為100。</PsychologyRelevanceTip>
+	<PsychologyRelevanceFlavor0>「誰？」</PsychologyRelevanceFlavor0>
+	<PsychologyRelevanceFlavor1Neutral>「見過幾面。」</PsychologyRelevanceFlavor1Neutral>
+	<PsychologyRelevanceFlavor1Positive>「就我所見，人還不錯。」</PsychologyRelevanceFlavor1Positive>
+	<PsychologyRelevanceFlavor1Negative>「這人總讓我看不順眼。」</PsychologyRelevanceFlavor1Negative>
+	<PsychologyRelevanceFlavor2Neutral>「就像屋裡的擺設。」</PsychologyRelevanceFlavor2Neutral>
+	<PsychologyRelevanceFlavor2Positive>「見到總是很高興。」</PsychologyRelevanceFlavor2Positive>
+	<PsychologyRelevanceFlavor2Negative>「老是礙手礙腳。」</PsychologyRelevanceFlavor2Negative>
+	<PsychologyRelevanceFlavor3Neutral>「很難想像沒有這人的日子。」</PsychologyRelevanceFlavor3Neutral>
+	<PsychologyRelevanceFlavor3Positive>「自己人。」</PsychologyRelevanceFlavor3Positive>
+	<PsychologyRelevanceFlavor3Negative>「怎麼也甩不掉。」</PsychologyRelevanceFlavor3Negative>
+	<PsychologyRelevanceFlavor4Neutral>「是我生活的一部分。」</PsychologyRelevanceFlavor4Neutral>
+	<PsychologyRelevanceFlavor4Positive>「我的一切。」</PsychologyRelevanceFlavor4Positive>
+	<PsychologyRelevanceFlavor4Negative>「我此生的剋星。」</PsychologyRelevanceFlavor4Negative>
 	<FamilyDrive>家庭渴望:</FamilyDrive>
 </LanguageData>

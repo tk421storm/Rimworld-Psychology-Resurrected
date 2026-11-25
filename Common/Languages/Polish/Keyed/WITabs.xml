@@ -82,4 +82,22 @@
   <BigFiveNDescription>{0} to skłonność do negatywnych emocji, takich jak lęk, strach, złość, zazdrość, poczucie winy i smutek.</BigFiveNDescription>
 	<PsycheNotYetKnown>{0} cech osobowości {PAWN_labelShort} jeszcze się nie ujawniło. Wszystkie są znane w wieku {2} lat.</PsycheNotYetKnown>
 	<PsycheNotYetSettled>{PAWN_labelShort} wciąż do tego dorasta. Ujawni się w wieku {1} lat.</PsycheNotYetSettled>
+	<PsychologySocialColumnRelation>Relacja</PsychologySocialColumnRelation>
+	<PsychologySocialColumnName>Imię</PsychologySocialColumnName>
+	<PsychologySocialColumnOpinion>Opinia</PsychologySocialColumnOpinion>
+	<PsychologySocialColumnRelevance>Ważność</PsychologySocialColumnRelevance>
+	<PsychologyRelevanceTip>Ważność {0}/100: jak bardzo {OTHER_labelShort} liczy się dla {PAWN_labelShort}. Rośnie, gdy spędzają czas blisko siebie lub dzielą sypialnię, i co dzień trochę spada. Bliska rodzina, kochankowie i małżonkowie mają zawsze 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceFlavor0>„Kto?”</PsychologyRelevanceFlavor0>
+	<PsychologyRelevanceFlavor1Neutral>„Widuję tę osobę tu i tam.”</PsychologyRelevanceFlavor1Neutral>
+	<PsychologyRelevanceFlavor1Positive>„Wydaje się w porządku, z tego co widzę.”</PsychologyRelevanceFlavor1Positive>
+	<PsychologyRelevanceFlavor1Negative>„Coś w tej osobie mnie drażni.”</PsychologyRelevanceFlavor1Negative>
+	<PsychologyRelevanceFlavor2Neutral>„Część wystroju.”</PsychologyRelevanceFlavor2Neutral>
+	<PsychologyRelevanceFlavor2Positive>„Zawsze miło ją widzieć.”</PsychologyRelevanceFlavor2Positive>
+	<PsychologyRelevanceFlavor2Negative>„Ciągle pod nogami.”</PsychologyRelevanceFlavor2Negative>
+	<PsychologyRelevanceFlavor3Neutral>„Trudno wyobrazić sobie dzień bez tej osoby.”</PsychologyRelevanceFlavor3Neutral>
+	<PsychologyRelevanceFlavor3Positive>„Jedna z moich.”</PsychologyRelevanceFlavor3Positive>
+	<PsychologyRelevanceFlavor3Negative>„Nie mogę się od niej uwolnić.”</PsychologyRelevanceFlavor3Negative>
+	<PsychologyRelevanceFlavor4Neutral>„Jest częścią mojego życia.”</PsychologyRelevanceFlavor4Neutral>
+	<PsychologyRelevanceFlavor4Positive>„Moje wszystko.”</PsychologyRelevanceFlavor4Positive>
+	<PsychologyRelevanceFlavor4Negative>„Zmora mojego istnienia.”</PsychologyRelevanceFlavor4Negative>
 </LanguageData>
