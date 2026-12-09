@@ -45,4 +45,8 @@
   <DateCancelled.stages.0.description>연인과 데이트하기로 했는데, 정착지에 일이 생겨서 취소해야 했어. 기대하고 있었는데...</DateCancelled.stages.0.description>
   <WonFight.stages.0.label>싸움에서 이김</WonFight.stages.0.label>
   <WonFight.stages.0.description>이제 나한테 함부로 덤비지 않겠지.</WonFight.stages.0.description>
+  <RivalBeatUp.stages.0.label>라이벌 {0}을(를) 때려눕힘</RivalBeatUp.stages.0.label>
+  <RivalBeatUp.stages.0.description>드디어 본때를 보여줬어.</RivalBeatUp.stages.0.description>
+  <RivalBeatMe.stages.0.label>라이벌 {0}에게 얻어맞음</RivalBeatMe.stages.0.label>
+  <RivalBeatMe.stages.0.description>하필 저 녀석한테 지다니.</RivalBeatMe.stages.0.description>
 </LanguageData>

@@ -301,6 +301,7 @@ public static class SettingsWindowUtility{
       }
       CheckboxEntry(nameof(PsychologySettings.enableDateLetters));
       CheckboxEntry(nameof(PsychologySettings.pawnsChoosePregnancyApproach));
+      CheckboxEntry(nameof(PsychologySettings.enableRelevance));
       FloatEntry(nameof(PsychologySettings.romanceChanceMultiplier), 0f, 1E+09f);
       FloatEntry(nameof(PsychologySettings.romanceOpinionThreshold), -99f, 99f);
       FloatSliderEntry(nameof(PsychologySettings.lovinFrequency), PsychologySettings.lovinFrequencyMin, PsychologySettings.lovinFrequencyMax, 2);

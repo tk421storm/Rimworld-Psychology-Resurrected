@@ -27,6 +27,8 @@
   <ConvoPersonalityEffectMultiplierTooltip>此倍率控制友善、礼貌、酷等性格特质对好感变化的影响程度。</ConvoPersonalityEffectMultiplierTooltip>
   <EnableDateLettersTitle>发送约会信件</EnableDateLettersTitle>
   <EnableDateLettersTooltip>关闭后，殖民者安排约会时你将不会收到信件。</EnableDateLettersTooltip>
+  <EnableRelevanceTitle>重要度</EnableRelevanceTitle>
+  <EnableRelevanceTooltip>记录每个小人对每个殖民者、囚犯和奴隶有多重要（0-100），来自在彼此附近相处、同住卧室、约会、亲热和打架。近亲和伴侣始终为100。显示在社交标签页中。关于其他小人的想法带来的心情会按此值调整，只有重要度达到60的讨厌之人才算宿敌（打架几率变为三倍）。关闭后不再记录，隐藏该列，心情和宿敌按原版规则；已有数值会保留。</EnableRelevanceTooltip>
   <PawnsChoosePregnancyApproachTitle>角色自行选择怀孕方式</PawnsChoosePregnancyApproachTitle>
   <PawnsChoosePregnancyApproachTooltip>安装Biotech后，每个角色都有自己的怀孕方式，对任何伴侣都一样，取决于他们有多想要孩子（家庭渴望，每多一个仍在抚养的孩子就降低一些，女家长或男家长只降低一半）：避免怀孕、顺其自然或尝试要孩子。每对伴侣采用两人中更谨慎的那种方式，因此避免怀孕的人对所有伴侣都会避孕，而只有双方都想要时伴侣才会尝试要孩子。这适用于恋人、炮友和其他模组中的伴侣。如果你在社交标签页中更改了伴侣的方式，你的选择会被保留。即使关闭此选项，丁克角色也始终避免怀孕。</PawnsChoosePregnancyApproachTooltip>
   <ImprisonedDebuffTitle>招募囚犯惩罚</ImprisonedDebuffTitle>

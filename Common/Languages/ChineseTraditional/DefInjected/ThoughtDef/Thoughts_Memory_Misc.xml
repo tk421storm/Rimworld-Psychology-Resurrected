@@ -74,6 +74,10 @@
 
   <WonFight.stages.0.label>赢得打架</WonFight.stages.0.label>
   <WonFight.stages.0.description>告诉我，现在谁是老大！？</WonFight.stages.0.description>
+  <RivalBeatUp.stages.0.label>揍了宿敵{0}</RivalBeatUp.stages.0.label>
+  <RivalBeatUp.stages.0.description>終於讓他知道自己幾斤幾兩了。</RivalBeatUp.stages.0.description>
+  <RivalBeatMe.stages.0.label>被宿敵{0}揍了</RivalBeatMe.stages.0.label>
+  <RivalBeatMe.stages.0.description>偏偏輸給了他。</RivalBeatMe.stages.0.description>
 
 
 </LanguageData>

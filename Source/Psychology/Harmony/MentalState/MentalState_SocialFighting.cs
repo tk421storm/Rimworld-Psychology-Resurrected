@@ -11,24 +11,67 @@ using HarmonyLib;
 
 namespace Psychology.Harmony;
 
-// After a social fight: whoever ended noticeably healthier (5%+ more summary health) gets a "won fight" memory about
-// the other. The transpiler also replaces the 0.5 constant in vanilla PostEnd (a 50/50 roll for the aftermath thought)
-// with 1 - Aggressive, so the outcome depends on temperament. (Which thought that roll picks was not re-checked
-// against the 1.6 code.)
+// After a social fight, once per fight (vanilla runs PostEnd for each fighter, a tick or so apart; the pair is noted so
+// the second is skipped), unless either died:
+//   - whoever ended noticeably healthier (5%+ more summary health) won. If the winner sees the loser as a rival
+//     (RelevanceUtility.IsKnownRival) they get "beat up my rival" (RivalBeatUp), otherwise "won a social fight"; if the
+//     loser sees the winner as a rival they get "got beaten up by my rival" (RivalBeatMe). A draw gives nothing.
+//   - relevance +5 both ways (RelevanceUtility.SocialFightEnded), after the rival check.
+// The transpiler also replaces the 0.5 constant in vanilla PostEnd (the 50/50 roll between a cathartic and an angering
+// fight) with 1 - Aggressive, so the outcome depends on temperament.
 [HarmonyPatch(typeof(MentalState_SocialFighting), nameof(MentalState_SocialFighting.PostEnd))]
 public static class MentalState_SocialFighting_PostEndPatches
 {
+    private const float WinMargin = 0.05f;
+    private const int SamePairTicks = 60;
+
+    private static int lastLowId = -1;
+    private static int lastHighId = -1;
+    private static int lastTick = -1;
+
     [HarmonyPostfix]
     public static void WhoWon(MentalState_SocialFighting __instance, Pawn ___pawn, Pawn ___otherPawn)
     {
-        float damage = ___pawn.health.summaryHealth.SummaryHealthPercent - ___otherPawn.health.summaryHealth.SummaryHealthPercent;
-        if (damage > 0.05f)
+        if (___pawn == null || ___otherPawn == null || ___pawn.Dead || ___otherPawn.Dead)
         {
-            ___pawn.needs.mood.thoughts.memories.TryGainMemory(ThoughtDefOfPsychology.WonFight, ___otherPawn);
+            return;
         }
-        else if (damage < -0.05f)
+        int low = System.Math.Min(___pawn.thingIDNumber, ___otherPawn.thingIDNumber);
+        int high = System.Math.Max(___pawn.thingIDNumber, ___otherPawn.thingIDNumber);
+        int now = Find.TickManager.TicksGame;
+        if (low == lastLowId && high == lastHighId && now - lastTick <= SamePairTicks)
         {
-            ___otherPawn.needs.mood.thoughts.memories.TryGainMemory(ThoughtDefOfPsychology.WonFight, ___pawn);
+            return;
+        }
+        lastLowId = low;
+        lastHighId = high;
+        lastTick = now;
+
+        float damage = ___pawn.health.summaryHealth.SummaryHealthPercent - ___otherPawn.health.summaryHealth.SummaryHealthPercent;
+        if (damage > WinMargin)
+        {
+            FightOutcome(___pawn, ___otherPawn);
+        }
+        else if (damage < -WinMargin)
+        {
+            FightOutcome(___otherPawn, ___pawn);
+        }
+        RelevanceUtility.SocialFightEnded(___pawn, ___otherPawn);
+    }
+
+    private static void FightOutcome(Pawn winner, Pawn loser)
+    {
+        MemoryThoughtHandler winnerMemories = winner.needs?.mood?.thoughts?.memories;
+        if (winnerMemories != null)
+        {
+            bool rival = RelevanceUtility.IsKnownRival(winner, loser);
+            winnerMemories.TryGainMemory(rival ? ThoughtDefOfPsychology.RivalBeatUp : ThoughtDefOfPsychology.WonFight, loser);
+            PsychologyDebug.Log($"Social fight: {winner} beat {loser}{(rival ? " (their rival)" : "")}");
+        }
+        MemoryThoughtHandler loserMemories = loser.needs?.mood?.thoughts?.memories;
+        if (loserMemories != null && RelevanceUtility.IsKnownRival(loser, winner))
+        {
+            loserMemories.TryGainMemory(ThoughtDefOfPsychology.RivalBeatMe, winner);
         }
     }
 

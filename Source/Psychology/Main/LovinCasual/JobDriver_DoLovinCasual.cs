@@ -168,6 +168,7 @@ namespace Psychology
       HistoryEventDef def = pawn.relations.DirectRelationExists(PawnRelationDefOf.Spouse, partner) ? HistoryEventDefOf.GotLovin_Spouse : HistoryEventDefOf.GotLovin_NonSpouse;
       Find.HistoryEventsManager.RecordEvent(new HistoryEvent(def, pawn.Named(HistoryEventArgsNames.Doer)));
       pawn.mindState.canLovinTick = Find.TickManager.TicksGame + nextLovinTicks(pawn);
+      RelevanceUtility.Gain(pawn, partner, RelevanceUtility.LovinGain);
       RomanceUtility.GainHookupMemory(pawn, partner);
       TryImpregnate(partner);
     }

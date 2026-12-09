@@ -45,4 +45,6 @@
 	<SocialFightCompatHigh>{MESSAGE} Обычно они ладят.</SocialFightCompatHigh>
 	<SocialFightCompatLow>{MESSAGE} Они никогда особо не ладили.</SocialFightCompatLow>
 	<SocialFightCompatVeryLow>{MESSAGE} Они терпеть друг друга не могут.</SocialFightCompatVeryLow>
+	<SocialFightRivalsMutual>{MESSAGE} Они заклятые соперники.</SocialFightRivalsMutual>
+	<SocialFightRivalOneSided>{MESSAGE} {PAWN1_labelShort} считает {PAWN2_labelShort} соперником.</SocialFightRivalOneSided>
 </LanguageData>

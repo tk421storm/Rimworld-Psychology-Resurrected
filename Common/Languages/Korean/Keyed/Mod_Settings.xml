@@ -27,6 +27,8 @@
   <ConvoPersonalityEffectMultiplierTooltip>친절함, 예의 바름, 멋짐 같은 성격 특성이 호감도 변화에 얼마나 영향을 주는지 조절하는 배수입니다.</ConvoPersonalityEffectMultiplierTooltip>
   <EnableDateLettersTitle>데이트 편지 보내기</EnableDateLettersTitle>
   <EnableDateLettersTooltip>끄면 정착민이 데이트를 잡을 때 편지를 받지 않습니다.</EnableDateLettersTooltip>
+  <EnableRelevanceTitle>중요도</EnableRelevanceTitle>
+  <EnableRelevanceTooltip>각 정착민, 죄수, 노예에게 다른 폰이 얼마나 중요한지(0-100) 추적합니다. 가까이 있는 시간, 함께 쓰는 침실, 데이트, 사랑 나누기, 싸움으로 오릅니다. 가까운 가족과 연인은 항상 100입니다. 사회 탭에 표시됩니다. 다른 폰에 대한 생각의 기분 효과가 이 값에 따라 조정되며, 싫어하는 폰은 60 이상일 때만 라이벌이 됩니다(싸움 확률 3배). 끄면 아무것도 추적하지 않고 열이 숨겨지며 기분과 라이벌은 바닐라와 같습니다. 이미 쌓인 값은 유지됩니다.</EnableRelevanceTooltip>
   <PawnsChoosePregnancyApproachTitle>인물이 임신 방침을 직접 선택</PawnsChoosePregnancyApproachTitle>
   <PawnsChoosePregnancyApproachTooltip>Biotech가 있으면 각 인물은 아이를 원하는 정도(가족 욕구. 아직 키우고 있는 자녀 한 명마다 줄어들며, 가모장/가부장은 절반만 줄어듭니다)에 따라 상대와 무관하게 자신만의 임신 방침을 갖습니다: 임신 피하기, 운에 맡기기, 아이 갖기 시도. 각 커플은 둘 중 더 신중한 쪽을 따르므로, 임신을 피하는 인물은 모든 상대와 임신을 피하고, 둘 다 원할 때만 아이를 갖기 위해 노력합니다. 연인, 불륜, 다른 모드의 커플에도 적용됩니다. 소셜 탭에서 커플의 방침을 바꾸면 그 선택이 유지됩니다. 자발적 무자녀 인물은 이 옵션이 꺼져 있어도 항상 임신을 피합니다.</PawnsChoosePregnancyApproachTooltip>
   <ImprisonedDebuffTitle>수감자 영입 페널티</ImprisonedDebuffTitle>

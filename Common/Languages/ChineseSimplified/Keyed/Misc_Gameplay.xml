@@ -45,4 +45,6 @@
 	<SocialFightCompatHigh>{MESSAGE}他们平时相处得还不错。</SocialFightCompatHigh>
 	<SocialFightCompatLow>{MESSAGE}他们一直都合不来。</SocialFightCompatLow>
 	<SocialFightCompatVeryLow>{MESSAGE}他们彼此厌恶。</SocialFightCompatVeryLow>
+	<SocialFightRivalsMutual>{MESSAGE} 他们是死对头。</SocialFightRivalsMutual>
+	<SocialFightRivalOneSided>{MESSAGE} {PAWN1_labelShort}把{PAWN2_labelShort}视为宿敌。</SocialFightRivalOneSided>
 </LanguageData>

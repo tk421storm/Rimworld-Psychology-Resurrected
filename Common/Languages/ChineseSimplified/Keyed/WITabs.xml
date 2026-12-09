@@ -86,7 +86,7 @@
 	<PsychologySocialColumnName>名字</PsychologySocialColumnName>
 	<PsychologySocialColumnOpinion>好感</PsychologySocialColumnOpinion>
 	<PsychologySocialColumnRelevance>重要度</PsychologySocialColumnRelevance>
-	<PsychologyRelevanceTip>重要度 {0}/100：{OTHER_labelShort}对{PAWN_labelShort}有多重要。两人在彼此附近相处或同住一间卧室时会增长，每天会略微下降。近亲、恋人和配偶始终为100。</PsychologyRelevanceTip>
+	<PsychologyRelevanceTip>重要度 {0}/100：{OTHER_labelShort}对{PAWN_labelShort}有多重要。两人在彼此附近相处、同住一间卧室、约会、亲热或打架时会增长，每天会略微下降。近亲、恋人和配偶不会低于100，在共同的意识形态中担任职位的人不会低于20。关系或职位结束后，会从当时的数值慢慢下降。\n\n对{OTHER_labelShort}的想法带来的心情会按重要度调整。{PAWN_labelShort}讨厌的人（好感低于-20）只有在重要度达到60时才算宿敌。</PsychologyRelevanceTip>
 	<PsychologyRelevanceFlavor0>“谁？”</PsychologyRelevanceFlavor0>
 	<PsychologyRelevanceFlavor1Neutral>“见过几面。”</PsychologyRelevanceFlavor1Neutral>
 	<PsychologyRelevanceFlavor1Positive>“就我所见，人还不错。”</PsychologyRelevanceFlavor1Positive>
@@ -100,4 +100,5 @@
 	<PsychologyRelevanceFlavor4Neutral>“是我生活的一部分。”</PsychologyRelevanceFlavor4Neutral>
 	<PsychologyRelevanceFlavor4Positive>“我的一切。”</PsychologyRelevanceFlavor4Positive>
 	<PsychologyRelevanceFlavor4Negative>“我此生的克星。”</PsychologyRelevanceFlavor4Negative>
+	<PsychologyRelevanceMoodNote>按重要度调整：{FLAVOR}（{PERCENT}）</PsychologyRelevanceMoodNote>
 </LanguageData>

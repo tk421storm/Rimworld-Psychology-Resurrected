@@ -9,6 +9,7 @@
 #   build.log        the build output
 #   git.txt          HEAD, git status, and any uncommitted source changes
 # The replaced DLL is the baseline (what you last ran), so the diff covers everything new in this test, committed or not.
+# Only the version the installed game runs is blocked while RimWorld is open; the other builds normally.
 param(
     [string]$Version = '1.6'
 )
@@ -16,11 +17,26 @@ param(
 $ErrorActionPreference = 'Stop'
 $modRoot = Split-Path $PSScriptRoot -Parent
 $rimWorldRoot = Split-Path (Split-Path $modRoot -Parent) -Parent
-$managed = Join-Path $rimWorldRoot 'RimWorldWin64_Data\Managed'
 $dll = Join-Path $modRoot "$Version\Assemblies\Psychology.dll"
 
-if (Get-Process RimWorldWin64 -ErrorAction SilentlyContinue) {
-    Write-Host 'RimWorld is running and may have the DLL locked. Close it and run this again.' -ForegroundColor Red
+# The build uses the Krafs.Rimworld.Ref package (Directory.Build.props), not the installed game, so any version builds
+# whatever the game is on. Decompile against the same package, so a 1.6 DLL isn't read against the 1.7 game binaries.
+$refVersion = ([xml](Get-Content (Join-Path $PSScriptRoot 'Directory.Build.props'))).Project.PropertyGroup |
+    Where-Object { $_.Condition -match "== '$([regex]::Escape($Version))'" } | ForEach-Object { $_.RimWorldRefVersion } |
+    Select-Object -First 1
+if (-not $refVersion) {
+    Write-Host "No RimWorldRefVersion for $Version in Directory.Build.props." -ForegroundColor Red
+    exit 1
+}
+$nugetRoot = ((dotnet nuget locals global-packages -l) -replace '^global-packages:\s*', '').Trim()
+# Filled in by the restore; checked again before decompiling.
+$managed = Get-ChildItem (Join-Path $nugetRoot "krafs.rimworld.ref\$($refVersion.ToLower())\ref") -Directory -ErrorAction SilentlyContinue |
+    Select-Object -First 1 -ExpandProperty FullName
+
+# The game only locks the DLLs of the version it runs (version.txt). 1.6 runs as RimWorldWin64, 1.7 as RimWorld.
+$installed = if ((Get-Content (Join-Path $rimWorldRoot 'version.txt') -TotalCount 1) -match '^(\d+\.\d+)') { $Matches[1] }
+if ($Version -eq $installed -and (Get-Process RimWorldWin64, RimWorld -ErrorAction SilentlyContinue)) {
+    Write-Host "RimWorld $installed is running and has this version's DLL locked. Close it and run this again." -ForegroundColor Red
     exit 1
 }
 if (-not (Get-Command ilspycmd -ErrorAction SilentlyContinue)) {
@@ -57,6 +73,11 @@ $buildFailed = $LASTEXITCODE -ne 0
 if ($buildFailed) {
     Write-Host "Build failed; see $out\build.log" -ForegroundColor Red
     exit 1
+}
+
+if (-not $managed) {
+    $managed = Get-ChildItem (Join-Path $nugetRoot "krafs.rimworld.ref\$($refVersion.ToLower())\ref") -Directory |
+        Select-Object -First 1 -ExpandProperty FullName
 }
 
 if ($hasBaseline) {

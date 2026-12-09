@@ -45,4 +45,6 @@
 	<SocialFightCompatHigh>{MESSAGE} Normalmente se llevan bien.</SocialFightCompatHigh>
 	<SocialFightCompatLow>{MESSAGE} Nunca se han llevado bien del todo.</SocialFightCompatLow>
 	<SocialFightCompatVeryLow>{MESSAGE} Se detestan.</SocialFightCompatVeryLow>
+	<SocialFightRivalsMutual>{MESSAGE} Son rivales acérrimos.</SocialFightRivalsMutual>
+	<SocialFightRivalOneSided>{MESSAGE} {PAWN1_labelShort} ve a {PAWN2_labelShort} como un rival.</SocialFightRivalOneSided>
 </LanguageData>

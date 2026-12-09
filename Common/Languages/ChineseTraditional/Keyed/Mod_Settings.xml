@@ -27,6 +27,8 @@
 
   <EnableDateLettersTitle>发送约会通知</EnableDateLettersTitle>
   <EnableDateLettersTooltip>禁用此选项后，您将不会在殖民者计划一起参加约会的时候收到通知。</EnableDateLettersTooltip>
+  <EnableRelevanceTitle>重要度</EnableRelevanceTitle>
+  <EnableRelevanceTooltip>記錄每個小人對每個殖民者、囚犯和奴隸有多重要（0-100），來自在彼此附近相處、同住臥室、約會、親熱和打架。近親和伴侶始終為100。顯示在社交標籤頁中。關於其他小人的想法帶來的心情會按此值調整，只有重要度達到60的討厭之人才算宿敵（打架機率變為三倍）。關閉後不再記錄，隱藏該欄，心情和宿敵按原版規則；已有數值會保留。</EnableRelevanceTooltip>
 
   <BenchmarkingTitle>启用性能测试</BenchmarkingTitle>
   <BenchmarkingTooltip>启用此选项，您会偶尔收到关于此心理学系统的性能测试报告，您可以提交这些报告来帮助mod作者完善这个mod， 警告: 性能测试功能本身也会影响性能。\n\n激活此选项将重启游戏。</BenchmarkingTooltip>

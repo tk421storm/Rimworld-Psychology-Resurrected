@@ -45,4 +45,8 @@
   <DateCancelled.stages.0.description>我本来要和我的伴侣约会，但殖民地出了点事，我们只好取消。我一直很期待的……</DateCancelled.stages.0.description>
   <WonFight.stages.0.label>打赢了架</WonFight.stages.0.label>
   <WonFight.stages.0.description>这下知道别惹我了吧。</WonFight.stages.0.description>
+  <RivalBeatUp.stages.0.label>揍了宿敌{0}</RivalBeatUp.stages.0.label>
+  <RivalBeatUp.stages.0.description>终于让他知道自己几斤几两了。</RivalBeatUp.stages.0.description>
+  <RivalBeatMe.stages.0.label>被宿敌{0}揍了</RivalBeatMe.stages.0.label>
+  <RivalBeatMe.stages.0.description>偏偏输给了他。</RivalBeatMe.stages.0.description>
 </LanguageData>

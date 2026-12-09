@@ -86,7 +86,7 @@
 	<PsychologySocialColumnName>Nom</PsychologySocialColumnName>
 	<PsychologySocialColumnOpinion>Opinion</PsychologySocialColumnOpinion>
 	<PsychologySocialColumnRelevance>Importance</PsychologySocialColumnRelevance>
-	<PsychologyRelevanceTip>Importance {0}/100 : à quel point {OTHER_labelShort} compte pour {PAWN_labelShort}. Elle augmente quand ils passent du temps l'un près de l'autre ou partagent une chambre, et diminue un peu chaque jour. La proche famille, les amants et les conjoints sont toujours à 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceTip>Importance {0}/100 : à quel point {OTHER_labelShort} compte pour {PAWN_labelShort}. Elle augmente quand ils passent du temps l'un près de l'autre ou partagent une chambre, ainsi qu'avec les rendez-vous, les câlins et les bagarres, et diminue un peu chaque jour. La proche famille, les amants et les conjoints ne descendent jamais sous 100, et une personne occupant un rôle dans leur idéologie commune jamais sous 20. Quand cela prend fin, elle diminue lentement depuis sa valeur.\n\nL'humeur liée aux pensées sur {OTHER_labelShort} est pondérée par l'importance. Une personne que {PAWN_labelShort} n'aime pas (opinion sous -20) n'est un rival qu'à partir de 60.</PsychologyRelevanceTip>
 	<PsychologyRelevanceFlavor0>« Qui ? »</PsychologyRelevanceFlavor0>
 	<PsychologyRelevanceFlavor1Neutral>« Un visage que j'ai déjà vu. »</PsychologyRelevanceFlavor1Neutral>
 	<PsychologyRelevanceFlavor1Positive>« Ça a l'air d'être quelqu'un de bien, d'après ce que j'ai vu. »</PsychologyRelevanceFlavor1Positive>
@@ -100,4 +100,5 @@
 	<PsychologyRelevanceFlavor4Neutral>« Elle fait partie de ma vie. »</PsychologyRelevanceFlavor4Neutral>
 	<PsychologyRelevanceFlavor4Positive>« Mon tout. »</PsychologyRelevanceFlavor4Positive>
 	<PsychologyRelevanceFlavor4Negative>« Le fléau de mon existence. »</PsychologyRelevanceFlavor4Negative>
+	<PsychologyRelevanceMoodNote>Ajusté selon l'importance : {FLAVOR} ({PERCENT})</PsychologyRelevanceMoodNote>
 </LanguageData>

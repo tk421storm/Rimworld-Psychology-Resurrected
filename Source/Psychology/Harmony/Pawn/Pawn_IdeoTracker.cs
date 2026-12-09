@@ -15,7 +15,8 @@ public static class Pawn_IdeoTracker_CertaintyChangePerDay_Patch
     [HarmonyPostfix]
     public static void CertaintyChangePerDay(ref float __result, Pawn ___pawn)
     {
-        if (!PsycheHelper.PsychologyEnabled(___pawn))
+        // Pawns Conversion Overhaul tracks get the drift hourly through OffsetCertainty instead (ConversionOverhaulCompat).
+        if (!PsycheHelper.PsychologyEnabled(___pawn) || ConversionOverhaulCompat.Tracks(___pawn))
         {
             return;
         }

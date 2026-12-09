@@ -18,4 +18,6 @@
 	<SocialFightCompatHigh>{MESSAGE}他們平時相處得還不錯。</SocialFightCompatHigh>
 	<SocialFightCompatLow>{MESSAGE}他們一直都合不來。</SocialFightCompatLow>
 	<SocialFightCompatVeryLow>{MESSAGE}他們彼此厭惡。</SocialFightCompatVeryLow>
+	<SocialFightRivalsMutual>{MESSAGE} 他們是死對頭。</SocialFightRivalsMutual>
+	<SocialFightRivalOneSided>{MESSAGE} {PAWN1_labelShort}把{PAWN2_labelShort}視為宿敵。</SocialFightRivalOneSided>
 </LanguageData>

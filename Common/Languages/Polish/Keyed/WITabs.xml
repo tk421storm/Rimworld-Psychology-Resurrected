@@ -86,7 +86,7 @@
 	<PsychologySocialColumnName>Imię</PsychologySocialColumnName>
 	<PsychologySocialColumnOpinion>Opinia</PsychologySocialColumnOpinion>
 	<PsychologySocialColumnRelevance>Ważność</PsychologySocialColumnRelevance>
-	<PsychologyRelevanceTip>Ważność {0}/100: jak bardzo {OTHER_labelShort} liczy się dla {PAWN_labelShort}. Rośnie, gdy spędzają czas blisko siebie lub dzielą sypialnię, i co dzień trochę spada. Bliska rodzina, kochankowie i małżonkowie mają zawsze 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceTip>Ważność {0}/100: jak bardzo {OTHER_labelShort} liczy się dla {PAWN_labelShort}. Rośnie, gdy spędzają czas blisko siebie lub dzielą sypialnię, a także dzięki randkom, miłości i bójkom, i co dzień trochę spada. Bliska rodzina, kochankowie i małżonkowie nigdy nie spadają poniżej 100, a osoba pełniąca rolę w ich wspólnej ideologii poniżej 20. Gdy to się skończy, powoli spada od dotychczasowej wartości.\n\nNastrój z myśli o {OTHER_labelShort} zależy od ważności. Ktoś, kogo {PAWN_labelShort} nie lubi (opinia poniżej -20), jest rywalem dopiero od 60.</PsychologyRelevanceTip>
 	<PsychologyRelevanceFlavor0>„Kto?”</PsychologyRelevanceFlavor0>
 	<PsychologyRelevanceFlavor1Neutral>„Widuję tę osobę tu i tam.”</PsychologyRelevanceFlavor1Neutral>
 	<PsychologyRelevanceFlavor1Positive>„Wydaje się w porządku, z tego co widzę.”</PsychologyRelevanceFlavor1Positive>
@@ -100,4 +100,5 @@
 	<PsychologyRelevanceFlavor4Neutral>„Jest częścią mojego życia.”</PsychologyRelevanceFlavor4Neutral>
 	<PsychologyRelevanceFlavor4Positive>„Moje wszystko.”</PsychologyRelevanceFlavor4Positive>
 	<PsychologyRelevanceFlavor4Negative>„Zmora mojego istnienia.”</PsychologyRelevanceFlavor4Negative>
+	<PsychologyRelevanceMoodNote>Dostosowane przez ważność: {FLAVOR} ({PERCENT})</PsychologyRelevanceMoodNote>
 </LanguageData>

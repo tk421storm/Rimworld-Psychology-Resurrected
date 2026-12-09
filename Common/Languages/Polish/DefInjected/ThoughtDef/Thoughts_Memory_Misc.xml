@@ -45,4 +45,8 @@
   <DateCancelled.stages.0.description>Miałem iść na randkę z partnerem, ale w kolonii coś się wydarzyło i musieliśmy ją odwołać. Tak się cieszyłem...</DateCancelled.stages.0.description>
   <WonFight.stages.0.label>wygrana bójka</WonFight.stages.0.label>
   <WonFight.stages.0.description>Następnym razem dwa razy się zastanowi, zanim zadrze ze mną.</WonFight.stages.0.description>
+  <RivalBeatUp.stages.0.label>pobity rywal: {0}</RivalBeatUp.stages.0.label>
+  <RivalBeatUp.stages.0.description>Wreszcie pokazałem mu, gdzie jego miejsce.</RivalBeatUp.stages.0.description>
+  <RivalBeatMe.stages.0.label>pobicie przez rywala: {0}</RivalBeatMe.stages.0.label>
+  <RivalBeatMe.stages.0.description>Przegrać akurat z nim!</RivalBeatMe.stages.0.description>
 </LanguageData>

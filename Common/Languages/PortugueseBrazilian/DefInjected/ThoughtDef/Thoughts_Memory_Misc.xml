@@ -45,4 +45,8 @@
   <DateCancelled.stages.0.description>Eu ia ter um encontro com meu parceiro, mas aconteceu algo na colônia e tivemos que cancelar. Eu estava ansioso...</DateCancelled.stages.0.description>
   <WonFight.stages.0.label>venceu uma briga</WonFight.stages.0.label>
   <WonFight.stages.0.description>Isso vai ensinar a não mexer comigo.</WonFight.stages.0.description>
+  <RivalBeatUp.stages.0.label>dei uma surra no meu rival {0}</RivalBeatUp.stages.0.label>
+  <RivalBeatUp.stages.0.description>Finalmente coloquei ele no lugar dele.</RivalBeatUp.stages.0.description>
+  <RivalBeatMe.stages.0.label>levei uma surra do meu rival {0}</RivalBeatMe.stages.0.label>
+  <RivalBeatMe.stages.0.description>De todas as pessoas, perder justo pra ele.</RivalBeatMe.stages.0.description>
 </LanguageData>

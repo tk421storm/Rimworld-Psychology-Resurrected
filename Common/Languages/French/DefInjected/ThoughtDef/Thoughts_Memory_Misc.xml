@@ -45,4 +45,8 @@
   <DateCancelled.stages.0.description>Je devais avoir un rendez-vous avec mon partenaire, mais un imprévu est survenu dans la colonie et nous avons dû annuler. J'avais hâte...</DateCancelled.stages.0.description>
   <WonFight.stages.0.label>a gagné une bagarre</WonFight.stages.0.label>
   <WonFight.stages.0.description>Ça lui apprendra à me chercher.</WonFight.stages.0.description>
+  <RivalBeatUp.stages.0.label>a tabassé son rival {0}</RivalBeatUp.stages.0.label>
+  <RivalBeatUp.stages.0.description>Je l'ai enfin remis à sa place.</RivalBeatUp.stages.0.description>
+  <RivalBeatMe.stages.0.label>s'est fait tabasser par son rival {0}</RivalBeatMe.stages.0.label>
+  <RivalBeatMe.stages.0.description>Perdre contre lui, entre tous.</RivalBeatMe.stages.0.description>
 </LanguageData>

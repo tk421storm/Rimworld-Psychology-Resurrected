@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Relevance scales the mood of every memory about another humanlike pawn (Psychology.RelevanceMoodExtension,
+       RelevanceUtility.MoodFactor): minimum + (1 - minimum) x relevance / 100. Without an extension the minimum is 0,
+       so a stranger's death or a distant relative's means nothing. Opinion is never scaled.
+       Most "did something to me" thoughts (insulted, rescued me, kind words...) only change opinion, so they need
+       nothing here. Missing defs (DLCs not loaded) are skipped. -->
+
+  <!-- Something the other pawn did with or to them: counts for half even from a stranger. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/ThoughtDef[defName="KindWordsMood" or defName="FailedRomanceAttemptOnMeLowOpinionMood"
+      or defName="FailedConvertIdeoAttemptResentment" or defName="GotSomeLovin" or defName="CryingBaby"
+      or defName="GigglingBaby" or defName="WonFight" or defName="Hug" or defName="HugDeclined" or defName="DateMood"]</xpath>
+    <value>
+      <li Class="Psychology.RelevanceMoodExtension">
+        <minimum>0.5</minimum>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- About the act, not the person: not scaled. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/ThoughtDef[defName="KilledHumanlikeEnemy" or defName="DefeatedHostileFactionLeader"
+      or defName="KilledChild" or defName="KnowColonistDied" or defName="ReleasedHealthyPrisoner"
+      or defName="HeardInhumanRambling" or defName="DoctorBleedingHeart" or defName="KilledPatientBleedingHeart"
+      or defName="ReplacedPartBleedingHeart" or defName="RescuedBleedingHeart" or defName="SuccessfulPlot"]</xpath>
+    <value>
+      <li Class="Psychology.RelevanceMoodExtension">
+        <exempt>true</exempt>
+      </li>
+    </value>
+  </Operation>
+</Patch>

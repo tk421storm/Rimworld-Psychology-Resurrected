@@ -118,22 +118,27 @@ public static class SocialCardUtility_Relevance
         }
     }
 
-    // Opinions at or past +-50 colour the flavor line; anything between reads as neutral.
-    public const int StrongOpinion = 50;
-
-    // A line in the pawn's own voice by relevance bracket (0-19 ... 80-100) and, past StrongOpinion, by opinion, then the
-    // explanation. 0-19 is "Who?" whatever the opinion.
+    // The flavor line in the pawn's own voice (RelevanceUtility.FlavorKey), then the explanation.
     private static string RelevanceTip(Pawn pawn, Pawn other, int relevance)
     {
-        int bracket = Mathf.Clamp(relevance / 20, 0, 4);
-        string key = "PsychologyRelevanceFlavor0";
-        if (bracket > 0)
+        return "<i>" + RelevanceUtility.FlavorKey(pawn, other, relevance).Translate() + "</i>\n\n"
+            + "PsychologyRelevanceTip".Translate(relevance, pawn.Named("PAWN"), other.Named("OTHER"));
+    }
+
+    // "Rival" (vanilla: no relation and opinion below -20) only for a rival by relevance (RelevanceUtility.IsRival); a
+    // disliked pawn they barely know is an acquaintance. Relatives keep vanilla's relation label.
+    [HarmonyPatch(typeof(SocialCardUtility), "GetRelationsString")]
+    public static class GetRelationsStringPatch
+    {
+        [HarmonyPostfix]
+        public static void Postfix(object entry, Pawn selPawnForSocialInfo, ref string __result)
         {
-            int opinion = pawn.relations?.OpinionOf(other) ?? 0;
-            string mood = opinion >= StrongOpinion ? "Positive" : opinion <= -StrongOpinion ? "Negative" : "Neutral";
-            key = "PsychologyRelevanceFlavor" + bracket + mood;
+            if (__result == "Rival".Translate().ToString() && OtherPawnField.GetValue(entry) is Pawn other
+                && !RelevanceUtility.IsRival(selPawnForSocialInfo, other))
+            {
+                __result = "Acquaintance".Translate();
+            }
         }
-        return "<i>" + key.Translate() + "</i>\n\n" + "PsychologyRelevanceTip".Translate(relevance, pawn.Named("PAWN"), other.Named("OTHER"));
     }
 
     [HarmonyPatch(typeof(SocialCardUtility), "Recache")]

@@ -61,4 +61,6 @@
 	<SocialFightCompatHigh>{MESSAGE} They usually get along.</SocialFightCompatHigh>
 	<SocialFightCompatLow>{MESSAGE} They've never really gotten along.</SocialFightCompatLow>
 	<SocialFightCompatVeryLow>{MESSAGE} They loathe each other.</SocialFightCompatVeryLow>
+	<SocialFightRivalsMutual>{MESSAGE} They're bitter rivals.</SocialFightRivalsMutual>
+	<SocialFightRivalOneSided>{MESSAGE} {PAWN1_labelShort} sees {PAWN2_labelShort} as a rival.</SocialFightRivalOneSided>
 </LanguageData>

@@ -79,6 +79,11 @@ public class PsychologySettings : ModSettings
   public const bool pawnsChoosePregnancyApproachDefault = true;
   public static bool pawnsChoosePregnancyApproach = true;
 
+  // Relevance (RelevanceUtility). Off: no tracking, nothing on the social tab, and every pawn reads as 100. Lists already
+  // built are kept as they are in the save.
+  public const bool enableRelevanceDefault = true;
+  public static bool enableRelevance = true;
+
   public const float mentalBreakAnxietyChanceDefault = 0.05f;
   public static float mentalBreakAnxietyChance = 0.05f;
 
@@ -216,6 +221,7 @@ public class PsychologySettings : ModSettings
     ScribeValueAndAddToNameList(nameof(printDebugInfo));
     ScribeValueAndAddToNameList(nameof(enableDateLetters));
     ScribeValueAndAddToNameList(nameof(pawnsChoosePregnancyApproach));
+    ScribeValueAndAddToNameList(nameof(enableRelevance));
     ScribeValueAndAddToNameList(nameof(mentalBreakAnxietyChance));
     ScribeValueAndAddToNameList(nameof(imprisonedDebuff));
     ScribeValueAndAddToNameList(nameof(adjustRapportByCompatibility));

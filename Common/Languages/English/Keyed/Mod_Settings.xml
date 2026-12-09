@@ -43,6 +43,8 @@
 	
 	<EnableDateLettersTitle>Send date letters</EnableDateLettersTitle>
 	<EnableDateLettersTooltip>Turn this off to disable receiving letters when your colonists plan a date together.</EnableDateLettersTooltip>
+	<EnableRelevanceTitle>Relevance</EnableRelevanceTitle>
+	<EnableRelevanceTooltip>Tracks how much each pawn matters to each colonist, prisoner and slave (0-100), from time spent near each other, sharing a bedroom, dates, lovin' and social fights. Close family and partners are always 100. Shown in the social tab. Mood from thoughts about another pawn is scaled by it, and only a disliked pawn at 60 or more counts as a rival (three times as likely to start a fight). When off, nothing is tracked, the column is hidden, and moods and rivals work as in vanilla; values already built are kept.</EnableRelevanceTooltip>
 	<PawnsChoosePregnancyApproachTitle>Pawns choose their pregnancy approach</PawnsChoosePregnancyApproachTitle>
 	<PawnsChoosePregnancyApproachTooltip>With Biotech, each pawn has their own pregnancy approach, the same with anyone, from how much they want children (their family drive, lowered for each child they're still raising, half as much for a matriarch or patriarch): avoid pregnancy, leave it to chance, or try for a baby. Each pair gets the more careful of the two, so a pawn who avoids pregnancy avoids it with every partner, and a pair only tries for a baby if both want to. This covers lovers, hookups and other mods' pairings. If you change a pair's approach in the social tab, they keep your choice. Child-free pawns always avoid pregnancy, even with this off.</PawnsChoosePregnancyApproachTooltip>
 	

@@ -90,7 +90,7 @@
 	<PsychologySocialColumnName>名字</PsychologySocialColumnName>
 	<PsychologySocialColumnOpinion>好感</PsychologySocialColumnOpinion>
 	<PsychologySocialColumnRelevance>重要度</PsychologySocialColumnRelevance>
-	<PsychologyRelevanceTip>重要度 {0}/100：{OTHER_labelShort}對{PAWN_labelShort}有多重要。兩人在彼此附近相處或同住一間臥室時會增長，每天會略微下降。近親、戀人和配偶始終為100。</PsychologyRelevanceTip>
+	<PsychologyRelevanceTip>重要度 {0}/100：{OTHER_labelShort}對{PAWN_labelShort}有多重要。兩人在彼此附近相處、同住一間臥室、約會、親熱或打架時會增長，每天會略微下降。近親、戀人和配偶不會低於100，在共同的意識形態中擔任職位的人不會低於20。關係或職位結束後，會從當時的數值慢慢下降。\n\n對{OTHER_labelShort}的想法帶來的心情會按重要度調整。{PAWN_labelShort}討厭的人（好感低於-20）只有在重要度達到60時才算宿敵。</PsychologyRelevanceTip>
 	<PsychologyRelevanceFlavor0>「誰？」</PsychologyRelevanceFlavor0>
 	<PsychologyRelevanceFlavor1Neutral>「見過幾面。」</PsychologyRelevanceFlavor1Neutral>
 	<PsychologyRelevanceFlavor1Positive>「就我所見，人還不錯。」</PsychologyRelevanceFlavor1Positive>
@@ -104,5 +104,6 @@
 	<PsychologyRelevanceFlavor4Neutral>「是我生活的一部分。」</PsychologyRelevanceFlavor4Neutral>
 	<PsychologyRelevanceFlavor4Positive>「我的一切。」</PsychologyRelevanceFlavor4Positive>
 	<PsychologyRelevanceFlavor4Negative>「我此生的剋星。」</PsychologyRelevanceFlavor4Negative>
+	<PsychologyRelevanceMoodNote>按重要度調整：{FLAVOR}（{PERCENT}）</PsychologyRelevanceMoodNote>
 	<FamilyDrive>家庭渴望:</FamilyDrive>
 </LanguageData>

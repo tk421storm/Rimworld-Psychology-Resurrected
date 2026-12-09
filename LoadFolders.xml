@@ -34,6 +34,7 @@
 		<li IfModActive="void.charactereditor, void.charactereditor.unofficial">1.7/Mods/CharacterEditor</li>
 		<li IfModActive="tachyonite.pawnmorpherpublic">1.7/Mods/Pawnmorpher</li>
 		<li IfModActive="VanillaExpanded.VPsycastsE">1.7/Mods/VanillaPsycastsExpanded</li>
+		<li IfModActive="EdB.PrepareCarefully">1.7/Mods/EdBPrepareCarefully</li>
 		<li IfModActive="LovelyDovey.Sex.WithEuterpe">Common/Mods/Intimacy</li>
 		<li IfModActive="VanillaExpanded.VanillaTraitsExpanded">Common/Mods/VanillaTraitsExpanded</li>
 	</v1.7>

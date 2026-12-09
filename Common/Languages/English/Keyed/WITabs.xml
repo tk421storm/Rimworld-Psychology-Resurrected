@@ -110,7 +110,7 @@
 	<PsychologySocialColumnName>Name</PsychologySocialColumnName>
 	<PsychologySocialColumnOpinion>Opinion</PsychologySocialColumnOpinion>
 	<PsychologySocialColumnRelevance>Relevance</PsychologySocialColumnRelevance>
-	<PsychologyRelevanceTip>Relevance {0}/100: how much {OTHER_labelShort} matters to {PAWN_labelShort}. It grows while they spend time near each other or share a bedroom, and fades a little every day. Close family, lovers and spouses are always 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceTip>Relevance {0}/100: how much {OTHER_labelShort} matters to {PAWN_labelShort}. It grows while they spend time near each other or share a bedroom, and from dates, lovin' and social fights, and fades a little every day. Close family, lovers and spouses never drop below 100, and someone holding a role in their shared ideoligion never below 20. When that ends, it fades slowly from where it was.\n\nMood from thoughts about {OTHER_labelShort} is scaled by relevance. Someone {PAWN_labelShort} dislikes (opinion below -20) is only a rival at 60 or more.</PsychologyRelevanceTip>
 	<PsychologyRelevanceFlavor0>"Who?"</PsychologyRelevanceFlavor0>
 	<PsychologyRelevanceFlavor1Neutral>"I've seen them around."</PsychologyRelevanceFlavor1Neutral>
 	<PsychologyRelevanceFlavor1Positive>"They seem nice, from what I've seen."</PsychologyRelevanceFlavor1Positive>
@@ -124,4 +124,5 @@
 	<PsychologyRelevanceFlavor4Neutral>"They're part of my life."</PsychologyRelevanceFlavor4Neutral>
 	<PsychologyRelevanceFlavor4Positive>"My everything."</PsychologyRelevanceFlavor4Positive>
 	<PsychologyRelevanceFlavor4Negative>"The bane of my existence."</PsychologyRelevanceFlavor4Negative>
+	<PsychologyRelevanceMoodNote>Adjusted by relevance: {FLAVOR} ({PERCENT})</PsychologyRelevanceMoodNote>
 </LanguageData>

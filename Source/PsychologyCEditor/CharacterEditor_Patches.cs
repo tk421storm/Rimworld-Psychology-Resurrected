@@ -11,14 +11,24 @@ namespace Psychology.Harmony;
 
 // Character Editor compatibility: replaces Character Editor's own Psychology dialog with this mod's psyche card plus
 // the psyche editor (EditPsycheUtility). CEditor.API.Pawn is fetched through a DynamicMethod because the CEditor type
-// is only known by name. (CE isn't installed here, so this project can't be built locally; the shipped 1.6 DLL is kept.)
+// is only known by name.
+// Character Editor only shows its Psychology button (and only copies the psyche when it saves/loads pawns, through
+// PsycheCardUtility.GetPsychology/SetPsychology) when CEditor.IsPsychologyActive, which it sets in the CEditor
+// constructor by looking for the old packageId Community.Psychology.UnofficialUpdate or a mod named "Psychology". This
+// mod matches neither, so the flag is set here: now, and after every CEditor constructor (which resets it).
 [StaticConstructorOnStartup]
 public class CharacterEditor_Patches
 {
     public static Type typeCEditor = AccessTools.TypeByName("CharacterEditor.CEditor");
     public static MethodInfo methodAPI = AccessTools.PropertyGetter(typeCEditor, "API");
     public static MethodInfo methodPawn = AccessTools.PropertyGetter(typeCEditor, "Pawn");
+    public static MethodInfo psychologyActiveSetter = AccessTools.PropertySetter(typeCEditor, "IsPsychologyActive");
     public delegate Pawn CEPawnGetter();
+
+    public static void MarkPsychologyActive()
+    {
+        psychologyActiveSetter.Invoke(null, new object[] { true });
+    }
     public static CEPawnGetter CEditor_API_Pawn;
 
     static CharacterEditor_Patches()
@@ -32,6 +42,22 @@ public class CharacterEditor_Patches
         originalInfo = AccessTools.Method(typeof(CharacterEditor.DialogPsychology), nameof(CharacterEditor.DialogPsychology.DoWindowContents));
         harmonyMethod = new HarmonyMethod(typeof(CharacterEditor_Patches), nameof(CharacterEditor_Patches.DialogPsychology_DoWindowContentsPrefix));
         harmonyInstance.Patch(originalInfo, prefix: harmonyMethod);
+
+        if (psychologyActiveSetter != null)
+        {
+            MarkPsychologyActive();
+            foreach (ConstructorInfo ctor in AccessTools.GetDeclaredConstructors(typeCEditor))
+            {
+                if (!ctor.IsStatic)
+                {
+                    harmonyInstance.Patch(ctor, postfix: new HarmonyMethod(typeof(CharacterEditor_Patches), nameof(MarkPsychologyActive)));
+                }
+            }
+        }
+        else
+        {
+            Log.Warning("Psychology: Character Editor's IsPsychologyActive wasn't found; its Psychology button may not show.");
+        }
 
         Log.Message("Psychology: completed compability patches for Character Editor");
     }

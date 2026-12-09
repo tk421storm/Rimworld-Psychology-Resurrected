@@ -86,7 +86,7 @@
 	<PsychologySocialColumnName>Имя</PsychologySocialColumnName>
 	<PsychologySocialColumnOpinion>Мнение</PsychologySocialColumnOpinion>
 	<PsychologySocialColumnRelevance>Значимость</PsychologySocialColumnRelevance>
-	<PsychologyRelevanceTip>Значимость {0}/100: насколько {OTHER_labelShort} важен(а) для {PAWN_labelShort}. Растёт, когда они проводят время рядом или делят спальню, и понемногу снижается каждый день. Близкие родственники, возлюбленные и супруги всегда 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceTip>Значимость {0}/100: насколько {OTHER_labelShort} важен(а) для {PAWN_labelShort}. Растёт, когда они проводят время рядом или делят спальню, а также от свиданий, близости и драк, и понемногу снижается каждый день. Для близких родственников, возлюбленных и супругов она не опускается ниже 100, а для занимающих роль в их общей идеологии — ниже 20. Когда это заканчивается, она медленно снижается с прежнего значения.\n\nНастроение от мыслей о {OTHER_labelShort} зависит от значимости. Тот, кто не нравится {PAWN_labelShort} (мнение ниже -20), считается соперником только при значимости от 60.</PsychologyRelevanceTip>
 	<PsychologyRelevanceFlavor0>«Кто?»</PsychologyRelevanceFlavor0>
 	<PsychologyRelevanceFlavor1Neutral>«Где-то видел(а).»</PsychologyRelevanceFlavor1Neutral>
 	<PsychologyRelevanceFlavor1Positive>«Вроде приятный человек, насколько я видел(а).»</PsychologyRelevanceFlavor1Positive>
@@ -100,4 +100,5 @@
 	<PsychologyRelevanceFlavor4Neutral>«Часть моей жизни.»</PsychologyRelevanceFlavor4Neutral>
 	<PsychologyRelevanceFlavor4Positive>«Моё всё.»</PsychologyRelevanceFlavor4Positive>
 	<PsychologyRelevanceFlavor4Negative>«Проклятие моего существования.»</PsychologyRelevanceFlavor4Negative>
+	<PsychologyRelevanceMoodNote>С учётом значимости: {FLAVOR} ({PERCENT})</PsychologyRelevanceMoodNote>
 </LanguageData>

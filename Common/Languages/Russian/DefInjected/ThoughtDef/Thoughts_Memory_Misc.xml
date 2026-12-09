@@ -45,4 +45,8 @@
   <DateCancelled.stages.0.description>У меня было запланировано свидание со своим партнёром, но в поселении что-то пошло не так и всё пришлось отменить. Такая досада...</DateCancelled.stages.0.description>
   <WonFight.stages.0.label>победа в драке</WonFight.stages.0.label>
   <WonFight.stages.0.description>Каждый теперь дважды подумает, прежде чем лезть на меня.</WonFight.stages.0.description>
+  <RivalBeatUp.stages.0.label>побил(а) соперника {0}</RivalBeatUp.stages.0.label>
+  <RivalBeatUp.stages.0.description>Наконец-то я поставил(а) его на место.</RivalBeatUp.stages.0.description>
+  <RivalBeatMe.stages.0.label>побит(а) соперником {0}</RivalBeatMe.stages.0.label>
+  <RivalBeatMe.stages.0.description>Проиграть именно ему!</RivalBeatMe.stages.0.description>
 </LanguageData>

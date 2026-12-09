@@ -75,6 +75,8 @@ public static class ThoughtDefOfPsychology
   public static ThoughtDef SuccessfulPlot;
   public static ThoughtDef HeardParanoia;
   public static ThoughtDef WonFight;
+  public static ThoughtDef RivalBeatUp;
+  public static ThoughtDef RivalBeatMe;
 
   /* Romance mood thoughts */
   public static ThoughtDef IBrokeUpWithThemMood;

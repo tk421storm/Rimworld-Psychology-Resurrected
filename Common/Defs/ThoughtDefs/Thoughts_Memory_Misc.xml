@@ -361,4 +361,46 @@
 		</stages>
 	</ThoughtDef>
 
+	<!-- Social fights between rivals (relevance 60+ and opinion below -20), given in place of "won a social fight". Not
+	     scaled by relevance: a rival always matters. -->
+	<ThoughtDef>
+		<defName>RivalBeatUp</defName>
+		<durationDays>5</durationDays>
+		<stackLimit>3</stackLimit>
+		<stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+		<stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+		<stages>
+			<li>
+				<label>beat up my rival {0}</label>
+				<description>I finally put them in their place.</description>
+				<baseMoodEffect>8</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="Psychology.RelevanceMoodExtension">
+				<exempt>true</exempt>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>RivalBeatMe</defName>
+		<durationDays>5</durationDays>
+		<stackLimit>3</stackLimit>
+		<stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+		<stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+		<stages>
+			<li>
+				<label>got beaten up by my rival {0}</label>
+				<description>Of all the people to lose to.</description>
+				<baseMoodEffect>-8</baseMoodEffect>
+			</li>
+		</stages>
+		<modExtensions>
+			<li Class="Psychology.RelevanceMoodExtension">
+				<exempt>true</exempt>
+			</li>
+		</modExtensions>
+	</ThoughtDef>
+
 </Defs>

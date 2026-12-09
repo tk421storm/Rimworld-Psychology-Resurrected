@@ -129,6 +129,7 @@ public class PsychologyGameComponent : GameComponent
     if (GenTicks.TicksGame % GenDate.TicksPerHour == 211)
     {
       RelevanceUtility.HourlyTick(GenTicks.TicksGame / GenDate.TicksPerHour % GenDate.HoursPerDay);
+      ConversionOverhaulCompat.HourlyDrift();
     }
     if (GenTicks.TicksGame % GenDate.TicksPerDay == 31337 % GenDate.TicksPerDay)
     {

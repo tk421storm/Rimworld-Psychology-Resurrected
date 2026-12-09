@@ -86,7 +86,7 @@
 	<PsychologySocialColumnName>이름</PsychologySocialColumnName>
 	<PsychologySocialColumnOpinion>의견</PsychologySocialColumnOpinion>
 	<PsychologySocialColumnRelevance>중요도</PsychologySocialColumnRelevance>
-	<PsychologyRelevanceTip>중요도 {0}/100: {PAWN_labelShort}에게 {OTHER_labelShort}이(가) 얼마나 중요한지. 가까이에서 시간을 보내거나 침실을 함께 쓰면 오르고, 매일 조금씩 줄어듭니다. 가까운 가족, 연인, 배우자는 항상 100입니다.</PsychologyRelevanceTip>
+	<PsychologyRelevanceTip>중요도 {0}/100: {PAWN_labelShort}에게 {OTHER_labelShort}이(가) 얼마나 중요한지. 가까이에서 시간을 보내거나 침실을 함께 쓰거나 데이트, 사랑 나누기, 싸움을 하면 오르고, 매일 조금씩 줄어듭니다. 가까운 가족, 연인, 배우자는 100 아래로, 같은 이념에서 직책을 맡은 사람은 20 아래로 내려가지 않습니다. 그 관계나 직책이 끝나면 그때 값에서부터 천천히 줄어듭니다.\n\n{OTHER_labelShort}에 대한 생각으로 생기는 기분은 중요도에 따라 조정됩니다. {PAWN_labelShort}이(가) 싫어하는 사람(호감도 -20 미만)은 중요도 60 이상일 때만 라이벌입니다.</PsychologyRelevanceTip>
 	<PsychologyRelevanceFlavor0>"누구?"</PsychologyRelevanceFlavor0>
 	<PsychologyRelevanceFlavor1Neutral>"오가며 본 적은 있어."</PsychologyRelevanceFlavor1Neutral>
 	<PsychologyRelevanceFlavor1Positive>"내가 본 바로는 괜찮은 사람 같아."</PsychologyRelevanceFlavor1Positive>
@@ -100,4 +100,5 @@
 	<PsychologyRelevanceFlavor4Neutral>"내 삶의 일부야."</PsychologyRelevanceFlavor4Neutral>
 	<PsychologyRelevanceFlavor4Positive>"나의 전부."</PsychologyRelevanceFlavor4Positive>
 	<PsychologyRelevanceFlavor4Negative>"내 존재의 골칫거리."</PsychologyRelevanceFlavor4Negative>
+	<PsychologyRelevanceMoodNote>중요도에 따라 조정됨: {FLAVOR} ({PERCENT})</PsychologyRelevanceMoodNote>
 </LanguageData>

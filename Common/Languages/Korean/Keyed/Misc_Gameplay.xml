@@ -45,4 +45,6 @@
 	<SocialFightCompatHigh>{MESSAGE} 평소에는 사이가 괜찮은 편입니다.</SocialFightCompatHigh>
 	<SocialFightCompatLow>{MESSAGE} 둘은 원래 잘 맞지 않았습니다.</SocialFightCompatLow>
 	<SocialFightCompatVeryLow>{MESSAGE} 둘은 서로를 몹시 싫어합니다.</SocialFightCompatVeryLow>
+	<SocialFightRivalsMutual>{MESSAGE} 둘은 앙숙 라이벌입니다.</SocialFightRivalsMutual>
+	<SocialFightRivalOneSided>{MESSAGE} {PAWN1_labelShort}은(는) {PAWN2_labelShort}을(를) 라이벌로 여깁니다.</SocialFightRivalOneSided>
 </LanguageData>

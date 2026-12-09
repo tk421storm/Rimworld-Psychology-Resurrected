@@ -24,6 +24,27 @@ public static class EdBPrepareCarefully_Patches
 [HarmonyPatch(typeof(PanelBackstory), nameof(PanelBackstory.Draw))]
 public static class PanelBackstory_Draw_Patch
 {
+    private static float? marginY;
+
+    private static float MarginY
+    {
+        get
+        {
+            if (marginY == null)
+            {
+                try
+                {
+                    marginY = Traverse.Create(typeof(PanelModule)).Field("Margin").Field("y").GetValue<float>();
+                }
+                catch
+                {
+                    marginY = 3f;
+                }
+            }
+            return marginY.Value;
+        }
+    }
+
     [HarmonyPrefix]
     public static void Prefix(PanelBackstory __instance, float y)
     {
@@ -32,8 +53,10 @@ public static class PanelBackstory_Draw_Patch
         {
             return;
         }
-        // Left of the panel's randomize button (Width - 32, header y + 9, 22x22)
-        Rect rect = new Rect(__instance.Width - 64f, y + PanelModule.Margin.y + 6f, 26f, 26f);
+        // Left of the panel's randomize button (Width - 32, header y + 9, 22x22). PanelModule.Margin.y (3) is read through
+        // Traverse: the 1.7 build compiles against Prepare Carefully's 1.6 DLL, whose Vector2 is Unity's
+        // UnityEngine.CoreModule type, which 1.7's reference assemblies don't have under that name.
+        Rect rect = new Rect(__instance.Width - 64f, y + MarginY + 6f, 26f, 26f);
         Color oldColor = GUI.color;
         GUI.color = rect.Contains(Event.current.mousePosition) ? UIAssets.ButtonLightColor : UIAssets.ButtonDarkColor;
         GUI.DrawTexture(rect, UIAssets.PsycheButton);

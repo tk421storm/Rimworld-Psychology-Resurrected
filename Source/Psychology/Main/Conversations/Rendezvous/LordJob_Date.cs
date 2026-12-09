@@ -65,6 +65,7 @@ namespace Psychology
         }
         public void Finished()
         {
+            RelevanceUtility.DateCompleted(this.initiator, this.recipient);
             if (this.courtship)
             {
                 FinishedCourtship();

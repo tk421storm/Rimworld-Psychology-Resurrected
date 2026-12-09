@@ -45,4 +45,8 @@
   <DateCancelled.stages.0.description>Ich sollte mich mit meinem Partner verabreden, aber es kam etwas unerwartetes in der Kolonie und wir mussten absagen. Ich habe mich darauf gefreut...</DateCancelled.stages.0.description>
   <WonFight.stages.0.label>gewann einen sozialen Kampf</WonFight.stages.0.label>
   <WonFight.stages.0.description>Das wird sie lehren, sich nicht mit mir anzulegen.</WonFight.stages.0.description>
+  <RivalBeatUp.stages.0.label>meinen Rivalen {0} verprügelt</RivalBeatUp.stages.0.label>
+  <RivalBeatUp.stages.0.description>Endlich habe ich es ihnen gezeigt.</RivalBeatUp.stages.0.description>
+  <RivalBeatMe.stages.0.label>von meinem Rivalen {0} verprügelt</RivalBeatMe.stages.0.label>
+  <RivalBeatMe.stages.0.description>Ausgerechnet gegen die zu verlieren.</RivalBeatMe.stages.0.description>
 </LanguageData>

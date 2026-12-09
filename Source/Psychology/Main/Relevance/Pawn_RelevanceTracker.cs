@@ -49,6 +49,16 @@ public class Pawn_RelevanceTracker : IExposable
         }
     }
 
+    // Raises other's entry to at least floor (a minimum from family or a role); never lowers it.
+    public void RaiseTo(Pawn other, float floor)
+    {
+        if (other == null || other == pawn || floor <= 0f || Get(other) >= floor)
+        {
+            return;
+        }
+        values[other] = floor > Max ? Max : floor;
+    }
+
     // Daily fade: -amount on every entry; entries at 0 are removed.
     public void DecayAll(float amount)
     {

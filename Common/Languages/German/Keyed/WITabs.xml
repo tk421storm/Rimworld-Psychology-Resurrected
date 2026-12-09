@@ -86,7 +86,7 @@
 	<PsychologySocialColumnName>Name</PsychologySocialColumnName>
 	<PsychologySocialColumnOpinion>Meinung</PsychologySocialColumnOpinion>
 	<PsychologySocialColumnRelevance>Relevanz</PsychologySocialColumnRelevance>
-	<PsychologyRelevanceTip>Relevanz {0}/100: wie viel {OTHER_labelShort} {PAWN_labelShort} bedeutet. Sie wächst, wenn die beiden Zeit nahe beieinander verbringen oder ein Schlafzimmer teilen, und sinkt jeden Tag ein wenig. Enge Familie, Geliebte und Ehepartner haben immer 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceTip>Relevanz {0}/100: wie viel {OTHER_labelShort} {PAWN_labelShort} bedeutet. Sie wächst, wenn die beiden Zeit nahe beieinander verbringen oder ein Schlafzimmer teilen, sowie durch Dates, Liebesspiel und soziale Kämpfe, und sinkt jeden Tag ein wenig. Enge Familie, Geliebte und Ehepartner fallen nie unter 100, und wer eine Rolle in ihrer gemeinsamen Ideologie innehat, nie unter 20. Endet das, sinkt sie langsam vom bisherigen Wert.\n\nStimmung aus Gedanken über {OTHER_labelShort} wird mit der Relevanz gewichtet. Wen {PAWN_labelShort} nicht mag (Meinung unter -20), ist erst ab 60 ein Rivale.</PsychologyRelevanceTip>
 	<PsychologyRelevanceFlavor0>„Wer?“</PsychologyRelevanceFlavor0>
 	<PsychologyRelevanceFlavor1Neutral>„Hab die Person schon mal gesehen.“</PsychologyRelevanceFlavor1Neutral>
 	<PsychologyRelevanceFlavor1Positive>„Scheint nett zu sein, soweit ich das sehe.“</PsychologyRelevanceFlavor1Positive>
@@ -100,4 +100,5 @@
 	<PsychologyRelevanceFlavor4Neutral>„Sie gehört zu meinem Leben.“</PsychologyRelevanceFlavor4Neutral>
 	<PsychologyRelevanceFlavor4Positive>„Mein Ein und Alles.“</PsychologyRelevanceFlavor4Positive>
 	<PsychologyRelevanceFlavor4Negative>„Der Fluch meines Daseins.“</PsychologyRelevanceFlavor4Negative>
+	<PsychologyRelevanceMoodNote>Durch Relevanz angepasst: {FLAVOR} ({PERCENT})</PsychologyRelevanceMoodNote>
 </LanguageData>

@@ -10,7 +10,7 @@ namespace Psychology.Harmony;
 // "They loathe each other." Typical pairs (-0.2 to 0.2, about 44% of pairs) get nothing, so the line stands out when it
 // shows; each extreme band (beyond +/-0.5) is about 7% of pairs. Covers every social fight, since vanilla insults,
 // Psychology's conversation fights and fights over caught dates all go through StartSocialFight. Skipped when either
-// pawn has no psyche.
+// pawn has no psyche. A further sentence says when either sees the other as a rival (by relevance).
 //
 // Vanilla sends the message from inside StartSocialFight, so the prefix there notes the pair and the prefix on
 // Messages.Message adds the sentence to the next message while the pair is noted; the finalizer clears it again even
@@ -87,6 +87,43 @@ public static class SocialFightMessage_Message
         if (key != null)
         {
             text = key.Translate(text.Named("MESSAGE"), pawn.Named("PAWN1"), other.Named("PAWN2"));
+        }
+        // Then the rivalry (RelevanceUtility.IsKnownRival): mutual, or who sees whom as a rival.
+        bool pawnRival = RelevanceUtility.IsKnownRival(pawn, other);
+        bool otherRival = RelevanceUtility.IsKnownRival(other, pawn);
+        if (pawnRival && otherRival)
+        {
+            text = "SocialFightRivalsMutual".Translate(text.Named("MESSAGE"), pawn.Named("PAWN1"), other.Named("PAWN2"));
+        }
+        else if (pawnRival || otherRival)
+        {
+            Pawn seer = pawnRival ? pawn : other;
+            Pawn seen = pawnRival ? other : pawn;
+            text = "SocialFightRivalOneSided".Translate(text.Named("MESSAGE"), seer.Named("PAWN1"), seen.Named("PAWN2"));
+        }
+    }
+}
+
+// Rivals (RelevanceUtility.IsKnownRival, either way) are RivalFightChanceFactor (x3) as likely to start a social fight
+// from an interaction that can start one (insults, slights, Psychology's conversations), on top of vanilla's opinion
+// factor. Nothing while relevance is off.
+[HarmonyPatch(typeof(Pawn_InteractionsTracker), nameof(Pawn_InteractionsTracker.SocialFightChance))]
+public static class SocialFightChance_Rivals
+{
+    private static readonly AccessTools.FieldRef<Pawn_InteractionsTracker, Pawn> PawnField =
+        AccessTools.FieldRefAccess<Pawn_InteractionsTracker, Pawn>("pawn");
+
+    [HarmonyPostfix]
+    public static void Postfix(Pawn_InteractionsTracker __instance, Pawn initiator, ref float __result)
+    {
+        if (__result <= 0f || initiator == null)
+        {
+            return;
+        }
+        Pawn pawn = PawnField(__instance);
+        if (RelevanceUtility.IsKnownRival(pawn, initiator) || RelevanceUtility.IsKnownRival(initiator, pawn))
+        {
+            __result = UnityEngine.Mathf.Clamp01(__result * RelevanceUtility.RivalFightChanceFactor);
         }
     }
 }

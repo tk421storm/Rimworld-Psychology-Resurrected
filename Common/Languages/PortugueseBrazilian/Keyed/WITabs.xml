@@ -86,7 +86,7 @@
 	<PsychologySocialColumnName>Nome</PsychologySocialColumnName>
 	<PsychologySocialColumnOpinion>Opinião</PsychologySocialColumnOpinion>
 	<PsychologySocialColumnRelevance>Relevância</PsychologySocialColumnRelevance>
-	<PsychologyRelevanceTip>Relevância {0}/100: o quanto {OTHER_labelShort} importa para {PAWN_labelShort}. Cresce enquanto passam tempo perto um do outro ou dividem um quarto, e diminui um pouco a cada dia. Família próxima, amantes e cônjuges são sempre 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceTip>Relevância {0}/100: o quanto {OTHER_labelShort} importa para {PAWN_labelShort}. Cresce enquanto passam tempo perto um do outro ou dividem um quarto, e com encontros, amor e brigas, e diminui um pouco a cada dia. Família próxima, amantes e cônjuges nunca ficam abaixo de 100, e quem tem um papel na ideologia em comum nunca abaixo de 20. Quando isso acaba, diminui aos poucos a partir de onde estava.\n\nO humor dos pensamentos sobre {OTHER_labelShort} é ajustado pela relevância. Alguém de quem {PAWN_labelShort} não gosta (opinião abaixo de -20) só é rival a partir de 60.</PsychologyRelevanceTip>
 	<PsychologyRelevanceFlavor0>“Quem?”</PsychologyRelevanceFlavor0>
 	<PsychologyRelevanceFlavor1Neutral>“Já vi por aí.”</PsychologyRelevanceFlavor1Neutral>
 	<PsychologyRelevanceFlavor1Positive>“Parece gente boa, pelo que vi.”</PsychologyRelevanceFlavor1Positive>
@@ -100,4 +100,5 @@
 	<PsychologyRelevanceFlavor4Neutral>“Faz parte da minha vida.”</PsychologyRelevanceFlavor4Neutral>
 	<PsychologyRelevanceFlavor4Positive>“Meu tudo.”</PsychologyRelevanceFlavor4Positive>
 	<PsychologyRelevanceFlavor4Negative>“A desgraça da minha existência.”</PsychologyRelevanceFlavor4Negative>
+	<PsychologyRelevanceMoodNote>Ajustado pela relevância: {FLAVOR} ({PERCENT})</PsychologyRelevanceMoodNote>
 </LanguageData>

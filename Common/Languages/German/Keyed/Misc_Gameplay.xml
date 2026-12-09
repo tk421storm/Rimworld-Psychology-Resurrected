@@ -45,4 +45,6 @@
 	<SocialFightCompatHigh>{MESSAGE} Eigentlich verstehen sie sich gut.</SocialFightCompatHigh>
 	<SocialFightCompatLow>{MESSAGE} Sie sind nie wirklich miteinander ausgekommen.</SocialFightCompatLow>
 	<SocialFightCompatVeryLow>{MESSAGE} Sie können einander nicht ausstehen.</SocialFightCompatVeryLow>
+	<SocialFightRivalsMutual>{MESSAGE} Sie sind erbitterte Rivalen.</SocialFightRivalsMutual>
+	<SocialFightRivalOneSided>{MESSAGE} {PAWN1_labelShort} sieht {PAWN2_labelShort} als Rivalen.</SocialFightRivalOneSided>
 </LanguageData>

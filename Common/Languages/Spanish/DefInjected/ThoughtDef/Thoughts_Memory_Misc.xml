@@ -45,4 +45,8 @@
   <DateCancelled.stages.0.description>Iba a tener una cita con mi pareja, pero surgió algo en la colonia y tuvimos que cancelarla. Me hacía ilusión...</DateCancelled.stages.0.description>
   <WonFight.stages.0.label>ganó una pelea</WonFight.stages.0.label>
   <WonFight.stages.0.description>Así aprenderán a no meterse conmigo.</WonFight.stages.0.description>
+  <RivalBeatUp.stages.0.label>le di una paliza a mi rival {0}</RivalBeatUp.stages.0.label>
+  <RivalBeatUp.stages.0.description>Por fin lo puse en su lugar.</RivalBeatUp.stages.0.description>
+  <RivalBeatMe.stages.0.label>mi rival {0} me dio una paliza</RivalBeatMe.stages.0.label>
+  <RivalBeatMe.stages.0.description>De toda la gente, perder contra él.</RivalBeatMe.stages.0.description>
 </LanguageData>

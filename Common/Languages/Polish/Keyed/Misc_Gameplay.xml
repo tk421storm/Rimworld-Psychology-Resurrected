@@ -45,4 +45,6 @@
 	<SocialFightCompatHigh>{MESSAGE} Zwykle się dogadują.</SocialFightCompatHigh>
 	<SocialFightCompatLow>{MESSAGE} Nigdy się specjalnie nie dogadywali.</SocialFightCompatLow>
 	<SocialFightCompatVeryLow>{MESSAGE} Nie znoszą się nawzajem.</SocialFightCompatVeryLow>
+	<SocialFightRivalsMutual>{MESSAGE} Są zaciekłymi rywalami.</SocialFightRivalsMutual>
+	<SocialFightRivalOneSided>{MESSAGE} {PAWN1_labelShort} uważa {PAWN2_labelShort} za rywala.</SocialFightRivalOneSided>
 </LanguageData>

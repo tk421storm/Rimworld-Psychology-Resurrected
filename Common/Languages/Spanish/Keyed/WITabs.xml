@@ -86,7 +86,7 @@
 	<PsychologySocialColumnName>Nombre</PsychologySocialColumnName>
 	<PsychologySocialColumnOpinion>Opinión</PsychologySocialColumnOpinion>
 	<PsychologySocialColumnRelevance>Relevancia</PsychologySocialColumnRelevance>
-	<PsychologyRelevanceTip>Relevancia {0}/100: cuánto le importa {OTHER_labelShort} a {PAWN_labelShort}. Crece mientras pasan tiempo cerca o comparten dormitorio, y baja un poco cada día. La familia cercana, los amantes y los cónyuges siempre tienen 100.</PsychologyRelevanceTip>
+	<PsychologyRelevanceTip>Relevancia {0}/100: cuánto le importa {OTHER_labelShort} a {PAWN_labelShort}. Crece mientras pasan tiempo cerca o comparten dormitorio, y con las citas, el amor y las peleas, y baja un poco cada día. La familia cercana, los amantes y los cónyuges nunca bajan de 100, y quien tiene un rol en su ideología común nunca de 20. Cuando eso termina, baja poco a poco desde donde estaba.\n\nEl ánimo de los pensamientos sobre {OTHER_labelShort} se ajusta según la relevancia. Alguien que no le cae bien a {PAWN_labelShort} (opinión por debajo de -20) solo es un rival a partir de 60.</PsychologyRelevanceTip>
 	<PsychologyRelevanceFlavor0>«¿Quién?»</PsychologyRelevanceFlavor0>
 	<PsychologyRelevanceFlavor1Neutral>«Le he visto por ahí.»</PsychologyRelevanceFlavor1Neutral>
 	<PsychologyRelevanceFlavor1Positive>«Parece buena gente, por lo que he visto.»</PsychologyRelevanceFlavor1Positive>
@@ -100,4 +100,5 @@
 	<PsychologyRelevanceFlavor4Neutral>«Es parte de mi vida.»</PsychologyRelevanceFlavor4Neutral>
 	<PsychologyRelevanceFlavor4Positive>«Mi todo.»</PsychologyRelevanceFlavor4Positive>
 	<PsychologyRelevanceFlavor4Negative>«La cruz de mi existencia.»</PsychologyRelevanceFlavor4Negative>
+	<PsychologyRelevanceMoodNote>Ajustado por relevancia: {FLAVOR} ({PERCENT})</PsychologyRelevanceMoodNote>
 </LanguageData>
